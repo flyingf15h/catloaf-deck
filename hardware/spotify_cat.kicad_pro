@@ -249,15 +249,63 @@
       },
       {
         "clearance": 0.15,
-        "diff_pair_gap": 0.15,
-        "diff_pair_width": 0.2,
-        "name": "Power",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.5,
+        "name": "High Current",
+        "pcb_color": "rgba(255, 80, 80, 0.902)",
         "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(255, 80, 80, 0.902)",
+        "track_width": 1.0,
+        "via_diameter": 1.0,
+        "via_drill": 0.5
+      },
+      {
+        "clearance": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_width": 0.3,
+        "name": "Power",
+        "pcb_color": "rgba(80, 200, 100, 0.902)",
+        "priority": 4,
+        "schematic_color": "rgba(80, 200, 100, 0.902)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.6,
+        "name": "Speaker",
+        "pcb_color": "rgba(180, 100, 255, 0.902)",
+        "priority": 3,
+        "schematic_color": "rgba(180, 100, 255, 0.902)",
         "track_width": 0.6,
         "via_diameter": 0.8,
         "via_drill": 0.4
+      },
+      {
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.6,
+        "name": "Switching",
+        "pcb_color": "rgba(255, 160, 40, 0.902)",
+        "priority": 1,
+        "schematic_color": "rgba(255, 160, 40, 0.902)",
+        "track_width": 0.8,
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      },
+      {
+        "clearance": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_width": 0.2,
+        "name": "USB",
+        "pcb_color": "rgba(80, 160, 255, 0.902)",
+        "priority": 2,
+        "schematic_color": "rgba(80, 160, 255, 0.902)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -266,6 +314,58 @@
     "net_colors": null,
     "netclass_assignments": null,
     "netclass_patterns": [
+      {
+        "netclass": "High Current",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "High Current",
+        "pattern": "/VBAT"
+      },
+      {
+        "netclass": "High Current",
+        "pattern": "VBUS"
+      },
+      {
+        "netclass": "High Current",
+        "pattern": "Net-(BT1--)"
+      },
+      {
+        "netclass": "High Current",
+        "pattern": "Net-(D2-K)"
+      },
+      {
+        "netclass": "High Current",
+        "pattern": "Net-(Q3-D)"
+      },
+      {
+        "netclass": "Switching",
+        "pattern": "Net-(U5-SW)"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/USB_D+"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/USB_D-"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "Net-(J1-D+-PadA6)"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "Net-(J1-D--PadA7)"
+      },
+      {
+        "netclass": "Speaker",
+        "pattern": "Net-(J2-*)"
+      },
+      {
+        "netclass": "Speaker",
+        "pattern": "Net-(J3-*)"
+      },
       {
         "netclass": "Power",
         "pattern": "GND"
@@ -276,35 +376,11 @@
       },
       {
         "netclass": "Power",
-        "pattern": "+5V"
+        "pattern": "Net-(Q1-D-Pad2)"
       },
       {
         "netclass": "Power",
-        "pattern": "VBUS"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "*VBAT"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "*VSYS"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "*VSW"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "Net-(U5-SW)"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "Net-(J2-*)"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "Net-(J3-*)"
+        "pattern": "Net-(U3-VCC)"
       }
     ]
   },

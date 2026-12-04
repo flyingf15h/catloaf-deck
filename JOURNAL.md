@@ -3,7 +3,7 @@ title: "Spotify Display"
 github: "https://github.com/flyingf15h/catloaf-deck"
 description: "A cat-shaped speaker that plays my Spotify music and also works offline."
 created_at: "2026-12-01"
-total_time: "15h"
+total_time: "17h"
 ---
 
 ## December 1, 2026: project vision
@@ -75,3 +75,15 @@ I imported the schematic parts to the pcb editor to start making the board and s
 I added the rest of the board, putting most of the power circuitry and both amps under the screen next to the ESP32. I put the USB protection, SD pull-ups, knob capacitors, charge LED and reset and boot buttons on the front, and moved the battery and speaker plugs to the back. After this I can route the power and signal traces.
 
 ![](https://fabricate.hackclub-assets.com/fbed2c9e959e6a9be74567500d70d240070f02e8a5551fda471ce551d71251ce/image-png/image.png)
+
+## December 4, 2026: Set routing rules and routed the boost converter
+
+Started routing the board!
+
+I checked the component placements again before starting and then set up routing rules for regular signals, USB, power + high-current power, speaker outputs and the boost converter switching node.
+
+I started routing the boost converter power paths since it has the shortest paths. I routed the load-switch output through the input capacitor and inductor to the converter and connected 5V to its capacitors. Later I'll route rest of the battery, USB and 5V distribution.
+
+![boost converter routing](images/board_routing.png)
+
+**Total time spent: 2h**
