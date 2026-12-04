@@ -1,0 +1,71 @@
+---
+title: "Spotify Display"
+github: "https://github.com/flyingf15h/catloaf-deck"
+description: "A cat-shaped speaker that plays my Spotify music and also works offline."
+created_at: "2026-12-01"
+total_time: "15h"
+---
+
+## December 1, 2026: project vision
+
+I drew a sketch of my vision for the speaker/ spotify player, researched the parts I'll need and how they'll connect and drew a sketch of how that'll look for my project
+
+![rough layout sketch](images/layout_sketch.png)
+![how it works](images/how_it_works.png)
+
+**Total time spent: 2h 30m**
+
+## December 2, 2026: Reconceptualized project idea
+
+After beginning the schematic I realized I'm missing key features like swapping between songs/ playlists and changing volume, and I would need an up and down and a volume knob which, in total, would look really bad on a case. After much brainstorming and redesigning, I decided on a speaker macropad with the following changes:
+
+- I got rid of the shuffle, escape, and loop buttons since they're now redundant
+- The board now has 4 arrow keys (+ original play key), a volume knob, an on/off switch, and LEDs
+- The board will have two speakers and a chamber between them for audio quality
+- The amps will run at 5V instead of 3v3 for audio quality
+
+![box with volume knob](images/knob_layout.png)
+
+Redesigns:
+
+![cat board layout](images/cat_layout.png)
+![front](images/cat_front.png)
+![back](images/cat_back.png)
+![how it works, cat version](images/cat_chart.png)
+
+**Total time spent: 2h**
+
+## December 3, 2026: Started the schematic
+
+I finished the first version of the schematic for the redesigned board and started a github repo with the parts list and todo list
+
+- usb-c the lipo through a TP4056
+- the on/off switch feeds a 3V3 regulator and a 5V boost for the amps
+- the amps share the same I2S pins, with resistors to pick left or right
+- the ESP32 connects to the microSD card, screen, five keys and volume knob
+
+Next one I need to add ESD protection, battery level, a charge LED and SD pull ups.
+
+![schematic v1](images/schematic_initial.png)
+
+**Total time spent: 4h**
+
+## December 3, 2026: Schematic update
+
+I added ESD protection on USB, battery protection, a power path so USB can run the board, a charge LED, battery level sensing and pull-ups on the SD card lines.
+
+I found out my old power switch was only rated for 300 mA, so I changed it to a slide switch driving an AO3401A MOSFET with a soft start, fixed the FS8205A pinout, changed the charge resistor to 2k and added footprints.
+
+I also cleaned up and organized the schematic to finish it up so I can start on the board!
+
+![schematic v2](hardware/spotify_cat.png)
+
+**Total time spent: 4h**
+
+## December 3, 2026: Set up PCB and board outline
+
+I imported the schematic parts to the pcb editor to start making the board and set down the main components like the keys, knob, screen header and ESP32 in place. I drew the outline of the board based on pusheen!!
+
+![board v1](images/board.png)
+
+**Total time spent: 2h 30m**
