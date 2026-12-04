@@ -63,3 +63,9 @@ I imported the schematic parts to the pcb editor to start making the board and s
 ![board v1](images/board.png)
 
 **Total time spent: 2h 30m**
+
+## December 4, 2026: Placed the rest of the board
+
+I added the rest of the board, putting most of the power circuitry and both amps under the screen next to the ESP32. I put the USB protection, SD pull-ups, knob capacitors, charge LED and reset and boot buttons on the front, and moved the battery and speaker plugs to the back. After this I can route the power and signal traces.
+
+![all components placed](images/components_placed.png)
