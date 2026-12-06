@@ -87,3 +87,19 @@ I started routing the boost converter power paths since it has the shortest path
 ![boost converter routing](images/board_routing.png)
 
 **Total time spent: 2h**
+
+## December 6, 2026: Continued routing
+
+I routed the main power paths
+- VBUS from the usb C port to the charger
+- the battery line from the JST connector to the charger and power path MOSFET
+- 5V from the boost converter to both amps
+- 3V3 from the LDO to the ESP32, display header and SD card pull-up
+
+I also routed the ESP32 enable and IO0 lines to the reset and boot buttons, the charge status line and the battery voltage sense line. The power section was really crowded so I split the longer runs between the two layers and ran the enable and IO0 lines together on the back.
+
+I still need to route USB data, the SD card, display, audio, keys, encoder, the battery protection and the ground pour.
+
+![](https://fabricate.hackclub-assets.com/14e47a51b71b12d62e61ba763f18fb0278a13996a9defc8159b5d7ad03a9e41d/image-png/image.png)
+
+**Total time spent: 2h**
