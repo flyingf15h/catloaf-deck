@@ -3,7 +3,7 @@ title: "Spotify Display"
 github: "https://github.com/flyingf15h/catloaf-deck"
 description: "A cat-shaped speaker that plays my Spotify music and also works offline."
 created_at: "2026-12-01"
-total_time: "17h"
+total_time: "19h 30m"
 ---
 
 ## December 1, 2026: project vision
@@ -103,3 +103,13 @@ I still need to route USB data, the SD card, display, audio, keys, encoder, the 
 ![](https://fabricate.hackclub-assets.com/14e47a51b71b12d62e61ba763f18fb0278a13996a9defc8159b5d7ad03a9e41d/image-png/image.png)
 
 **Total time spent: 2h**
+
+## December 6, 2026: Continued routing pt 2
+
+I routed the display header, SD card, USB data and audio, and cleared the old DRC errors. There were a bunch of pin order mismatches between the ESP32 and every connector except audio that I untangled with vias and moving parts around. The amps were also boxed in, so I moved them and the left speaker to the bottom edge to run the I2S bus along it as one group.
+
+Keys, encoder, a few power nets and the ground pour are left, which I can probably finish next session.
+
+![continued routing pt 2](images/board_routing_pt2.png)
+
+**Total time spent: 2h 30m**
