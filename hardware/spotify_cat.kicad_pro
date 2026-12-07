@@ -638,6 +638,10 @@
       {
         "netclass": "Power",
         "pattern": "Net-(U3-VCC)"
+      },
+      {
+        "netclass": "High Current",
+        "pattern": "/VBUS_CONN"
       }
     ]
   },

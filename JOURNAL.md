@@ -130,3 +130,14 @@ A few schematic change details:
 ![headphones schematic](images/headphones_schematic.png)
 
 **Total time spent: 3h**
+
+## December 6, 2026: Load switch and USB-C fixes
+
+I thought I would do this when I get back to my dorm but I couldn't help it. I fixed the D4 loop for the usb-c port to actually work powering earbuds. Before, when the board supplied power to earbuds the ESP32 would turn on U10 and send 5V out through D3 onto the port.
+That 5V was also on D4's input, which passed it into VBUS and the board couldn't tell the difference between that and a charger so it would turn charging on and try to charge the battery with its own power which would crash the board.
+
+I replaced D4 with a load switch whose enable is pulled up to VBUS, so it's on whenever something is plugged in. I put a MOSFET on the same pin as U10 which pulls enable low so the switch turns off while the board is sending power out. I added the new parts to the board and dropped the control line for the MOSFET to the bottom layer under the VBUS trace.
+
+![load switch schematic](images/load_switch_schematic.png)
+
+**Total time spent: 1h**
