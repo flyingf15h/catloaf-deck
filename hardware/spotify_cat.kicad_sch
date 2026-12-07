@@ -3,9 +3,1255 @@
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "775dcdbc-9782-40d5-a56d-ee86e79edd82")
-	(paper "A3")
+	(paper "A2")
 	(title_block (title "") (date "2026-12-03") (rev "2") (comment 1 "esp32-s3 player, 2x max98357a, microsd, st7789"))
 	(lib_symbols
+(symbol "Interface_USB:FUSB302BMPX"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -10.16 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "FUSB302BMPX"
+			(at 3.81 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:WQFN-14-1EP_2.5x2.5mm_P0.5mm_EP1.45x1.45mm"
+			(at 0 -12.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.onsemi.com/pub/Collateral/FUSB302B-D.PDF"
+			(at 2.54 -10.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Programmable USB Type-C Controller w/PD, I2C address 0x22, WQFN-14"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "USB USB-C PD Power Delivery PHY"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "WQFN*1EP*2.5x2.5mm*P0.5mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "FUSB302BMPX_0_1"
+			(rectangle
+				(start -10.16 7.62)
+				(end 10.16 -7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "FUSB302BMPX_1_1"
+			(pin bidirectional line
+				(at -12.7 2.54 0)
+				(length 2.54)
+				(name "SDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 0 0)
+				(length 2.54)
+				(name "SCL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "INT_N"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 10.16 270)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 10.16 270)
+				(length 2.54)
+				(hide yes)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 10.16 270)
+				(length 2.54)
+				(name "VCONN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 10.16 270)
+				(length 2.54)
+				(name "VCONN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 12.7 2.54 180)
+				(length 2.54)
+				(name "VBUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 12.7 0 180)
+				(length 2.54)
+				(name "CC1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 12.7 0 180)
+				(length 2.54)
+				(hide yes)
+				(name "CC1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 12.7 -2.54 180)
+				(length 2.54)
+				(name "CC2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 12.7 -2.54 180)
+				(length 2.54)
+				(hide yes)
+				(name "CC2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Power_Management:TPS2051CDBV"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -7.62 -6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPS2051CDBV"
+			(at -7.62 6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 1.27 -7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2051c.pdf"
+			(at 1.27 -10.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "0.5A Current limited power switch, single channel, output discharge, reverse blocking, SOT-23-5"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "Limit USB Active High"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TPS2051CDBV_0_1"
+			(rectangle
+				(start -7.62 5.08)
+				(end 7.62 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TPS2051CDBV_1_1"
+			(pin power_in line
+				(at -10.16 2.54 0)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -2.54 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 10.16 2.54 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 10.16 -2.54 180)
+				(length 2.54)
+				(name "~{FLT}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Audio:PCM5102A"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -10.16 13.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PCM5102A"
+			(at 3.81 13.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+			(at -1.27 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/pcm5100.pdf"
+			(at -1.27 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "2VRMS DirectPath, 100dB Audio Stereo DAC with 32-bit, 384kHz PCM Interface, TSSOP-20"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "audio dac 2ch 32bit 384kHz"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TSSOP*4.4x6.5mm*P0.65mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "PCM5102A_0_1"
+			(rectangle
+				(start -10.16 12.7)
+				(end 10.16 -15.24)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "PCM5102A_1_1"
+			(pin input line
+				(at -12.7 10.16 0)
+				(length 2.54)
+				(name "LRCK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 7.62 0)
+				(length 2.54)
+				(name "DIN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 5.08 0)
+				(length 2.54)
+				(name "BCK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 2.54 0)
+				(length 2.54)
+				(name "SCK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "FLT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "DEMP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -7.62 0)
+				(length 2.54)
+				(name "XSMT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -10.16 0)
+				(length 2.54)
+				(name "FMT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 15.24 270)
+				(length 2.54)
+				(name "CPVDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -17.78 90)
+				(length 2.54)
+				(name "CPGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 15.24 270)
+				(length 2.54)
+				(name "DVDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -17.78 90)
+				(length 2.54)
+				(name "DGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 15.24 270)
+				(length 2.54)
+				(name "AVDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 -17.78 90)
+				(length 2.54)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 10.16 180)
+				(length 2.54)
+				(name "OUTL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 7.62 180)
+				(length 2.54)
+				(name "OUTR"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 2.54 180)
+				(length 2.54)
+				(name "CAPP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 -5.08 180)
+				(length 2.54)
+				(name "CAPM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 -10.16 180)
+				(length 2.54)
+				(name "LDOO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 -12.7 180)
+				(length 2.54)
+				(name "VNEG"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Audio:AudioJack3_SwitchTR"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AudioJack3_SwitchTR"
+			(at 0 6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS), Switched TR Poles (Normalling)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "audio jack receptacle stereo headphones phones TRS connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Jack*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "AudioJack3_SwitchTR_0_1"
+			(rectangle
+				(start -5.08 -5.08)
+				(end -6.35 -7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 -5.08) (xy -1.27 -5.715) (xy -0.635 -5.08) (xy -0.635 0) (xy 2.54 0)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -5.08) (xy 0.635 -5.715) (xy 1.27 -5.08) (xy 2.54 -5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 -0.254) (xy 0.762 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.778 -5.334) (xy 2.032 -5.842)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.54 3.81)
+				(end -5.08 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy -2.54 2.54) (xy -2.54 -5.08) (xy -3.175 -5.715) (xy -3.81 -5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 0.508 -2.54) (xy 0.508 -0.254) (xy 0.254 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -7.62) (xy 1.778 -7.62) (xy 1.778 -5.334) (xy 1.524 -5.842)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "AudioJack3_SwitchTR_1_1"
+			(pin passive line
+				(at 5.08 2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "R"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "RN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -5.08 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "T"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -7.62 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "TN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 		(symbol "Audio:MAX98357A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -6336,26 +7582,6 @@
 		(pin "S1" (uuid "8aaf5d8d-c774-49d7-b7c7-4be2f876177a"))
 		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "J1") (unit 1))))
 	)
-	(symbol (lib_id "Device:R") (at 63.5 52.07 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1ac919e3-a30b-4918-a5fa-325cd1f5cf72")
-		(property "Reference" "R1" (at 66.04 50.8 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "5.1k" (at 66.04 53.34 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 63.5 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 63.5 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC" "C25905" (at 63.5 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "89caa79a-ca6c-4018-b6fb-495c5e43bf87"))
-		(pin "2" (uuid "cf8aa66e-e355-4a5d-8349-ce08e83e0b3f"))
-		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "R1") (unit 1))))
-	)
-	(symbol (lib_id "Device:R") (at 58.42 54.61 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "efd1c0d7-bb0f-41a3-8392-ea0882ae3f46")
-		(property "Reference" "R2" (at 55.88 53.34 0) (effects (font (size 1.27 1.27)) (justify right)))
-		(property "Value" "5.1k" (at 55.88 55.88 0) (effects (font (size 1.27 1.27)) (justify right)))
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 58.42 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 58.42 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC" "C25905" (at 58.42 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "dc0d57e9-48f2-4c37-8941-69ef4ff6f5fa"))
-		(pin "2" (uuid "ec5ad2ca-0489-4b01-af5c-7163722d45a3"))
-		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "R2") (unit 1))))
-	)
 	(symbol (lib_id "Power_Protection:USBLC6-2SC6") (at 68.58 68.58 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b1adb1c4-4e3e-439a-a615-667d6b044319")
 		(property "Reference" "U1" (at 72.39 62.23 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "Value" "USBLC6-2SC6" (at 72.39 74.93 0) (effects (font (size 1.27 1.27)) (justify left)))
@@ -7161,30 +8387,6 @@
 		(pin "8" (uuid "e8386e7d-cfdc-4f34-8669-008822e9f776"))
 		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "J5") (unit 1))))
 	)
-	(symbol (lib_id "power:GND") (at 63.5 55.88 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "d1ac185a-2b8c-4158-a7e4-ac3e51557ad8")
-		(property "Reference" "#PWR01" (at 63.5 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "GND" (at 63.5 59.69 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 63.5 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 63.5 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "74e51b24-34d5-49d9-849e-fdc871c2765e"))
-		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR01") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 58.42 58.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "d9970bbd-4a13-40ef-8e62-d522b4386a35")
-		(property "Reference" "#PWR02" (at 58.42 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "GND" (at 58.42 62.23 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 58.42 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 58.42 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "5b47676a-acc5-4ebc-9af2-c984cff1bc78"))
-		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR02") (unit 1))))
-	)
-	(symbol (lib_id "power:VBUS") (at 68.58 63.5 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "9f07b219-1173-4b26-aae1-ce78456468c8")
-		(property "Reference" "#PWR03" (at 68.58 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "VBUS" (at 68.58 60.2 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 68.58 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 68.58 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "22f2013b-c817-43e9-9959-1995b18ae009"))
-		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR03") (unit 1))))
-	)
 	(symbol (lib_id "power:GND") (at 68.58 76.2 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "fe62ecb2-358f-4355-92b3-c9154d3e5f0d")
 		(property "Reference" "#PWR04" (at 68.58 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "GND" (at 68.58 80.01 0) (effects (font (size 1.27 1.27))))
@@ -7192,14 +8394,6 @@
 		(property "Datasheet" "" (at 68.58 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "ad803d8b-9d56-4789-be21-41e50625c512"))
 		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR04") (unit 1))))
-	)
-	(symbol (lib_id "power:VBUS") (at 63.5 43.18 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "36b5eb89-7895-4bb0-83b7-45b4573308b9")
-		(property "Reference" "#PWR05" (at 63.5 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "VBUS" (at 63.5 39.88 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 63.5 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 63.5 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "a2707471-a6ae-4a51-9cbe-80ab6077321f"))
-		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR05") (unit 1))))
 	)
 	(symbol (lib_id "power:PWR_FLAG") (at 50.8 43.18 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "111988d0-7017-4c47-b19a-3c1b1642a94f")
 		(property "Reference" "#FLG06" (at 50.8 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -8058,13 +9252,9 @@
 	(no_connect (at 233.68 50.8) (uuid "8e43f4b7-74dd-4518-b550-b5b4048933f8"))
 	(no_connect (at 342.9 30.48) (uuid "6dc4eee8-d907-4170-b340-c71c610d66c8"))
 	(no_connect (at 332.74 53.34) (uuid "be3fb2fa-84af-4188-847d-5fe306239a48"))
-	(no_connect (at 68.58 144.78) (uuid "1ffff6c2-5e34-495e-91c8-6b3a0b74ee7e"))
-	(no_connect (at 99.06 132.08) (uuid "46de6f01-c569-435b-bae1-b5843a6e0474"))
 	(no_connect (at 99.06 149.86) (uuid "dd947323-b123-41e3-8943-399b0262e3b9"))
 	(no_connect (at 99.06 152.4) (uuid "7679d91b-a4d2-4075-ac8f-9df2a774bbc9"))
 	(no_connect (at 99.06 154.94) (uuid "00cf0e52-5638-408a-99b2-60c6c9ed0e56"))
-	(no_connect (at 99.06 170.18) (uuid "f6499c96-ca1e-415e-b277-7aedb2aeee87"))
-	(no_connect (at 99.06 172.72) (uuid "a2ca9c1c-496a-4774-aeae-c8b41123eb2a"))
 	(no_connect (at 154.94 157.48) (uuid "777f1091-f683-4a44-b8e1-130fa01c6e23"))
 	(no_connect (at 232.41 157.48) (uuid "2d3bf0fb-2b7c-42d3-941b-eb95b20feb1c"))
 	(text "USB-C in" (exclude_from_sim no) (at 13.97 26.16 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left bottom)) (uuid "d956d475-8949-4efd-9c82-03410d153703"))
@@ -8086,6 +9276,628 @@
 	(rectangle (start 12.7 101.6) (end 127 196.85) (stroke (width 0) (type dash)) (fill (type none)) (uuid "1dc172ac-d87f-48f5-8e28-d3ad2ba2efa9"))
 	(rectangle (start 129.54 101.6) (end 289.56 196.85) (stroke (width 0) (type dash)) (fill (type none)) (uuid "4fd7a353-0a69-4819-b473-a02d0f9dadfc"))
 	(rectangle (start 292.1 101.6) (end 407.67 196.85) (stroke (width 0) (type dash)) (fill (type none)) (uuid "f9915b3a-24d4-4783-88f8-416082c5fb61"))
+	(label "CC1" (at 63.5 48.26 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "acecf005-fefb-4009-8f2e-f92bf3a23494"))
+	(label "CC2" (at 58.42 50.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2fd7838a-ce1d-42c3-a1fa-208110776f46"))
+	(label "VBUS_CONN" (at 63.5 43.18 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "336a07bd-1f81-4601-a8c5-ddf8d6873539"))
+	(label "VBUS_CONN" (at 68.58 63.5 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d1b093c1-66a3-4f62-b1d3-2681ffc47149"))
+	(label "I2C_SDA" (at 68.58 144.78 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "2d203cb8-c730-4bc9-ab9c-35a11124011e"))
+	(label "I2C_SCL" (at 99.06 132.08 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "23b3c746-f9dd-4940-a4da-4e9c0aaee522"))
+	(label "USBC_SRC_EN" (at 99.06 170.18 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3d72e70a-a5e5-4d33-ac85-7a36ac9da507"))
+	(label "HP_DET" (at 99.06 172.72 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1e6dd0bc-de35-449e-9256-f84278910e74"))
+	(rectangle (start 411.48 22.86) (end 580.39 129.54) (stroke (width 0) (type dash)) (fill (type none)) (uuid "88cc7a0d-2fdc-44f1-8c8b-56d501c47591"))
+	(text "Headphones (3.5 mm + USB-C)" (exclude_from_sim no) (at 414.02 26.16 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left bottom)) (uuid "cd155226-505c-4576-aea5-a5af64cbe8a3"))
+	(text "USB-C : D4 feeds the charger, U10+D3 source 5V to USB headphones" (exclude_from_sim no) (at 414.02 31.75 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c57fe9bd-0514-4657-b6c0-9ca61a88016b"))
+	(text "3.5 mm DAC (PCM5102A, shares the I2S bus)" (exclude_from_sim no) (at 500.38 31.75 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a9fbd5df-69a8-4734-a157-99baa403aaa8"))
+	(symbol (lib_id "Interface_USB:FUSB302BMPX") (at 449.58 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2c3c8eeb-67f3-44a4-b937-fe8325ee7b58")
+		(property "Reference" "U9" (at 453.39 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "FUSB302BMPX" (at 453.39 73.66 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Package_DFN_QFN:WQFN-14-1EP_2.5x2.5mm_P0.5mm_EP1.45x1.45mm" (at 449.58 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 449.58 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "da51d082-a152-48ec-adf4-8271c8e38915"))
+		(pin "2" (uuid "2a8bd251-4955-4bdb-9d12-99e412e338d0"))
+		(pin "3" (uuid "5dfc8813-682a-4448-bae8-fa0deb628035"))
+		(pin "4" (uuid "65418b2b-7a78-47e4-ae72-333c60a5be4f"))
+		(pin "5" (uuid "21cf4578-83aa-4b25-a522-91f6357d0e41"))
+		(pin "6" (uuid "a1a55e81-7f27-40d4-837b-b1bf671d1024"))
+		(pin "7" (uuid "c7c84d24-e5f2-473c-abbe-f394f35f7d92"))
+		(pin "8" (uuid "79697404-ad3d-49f0-b265-0ffa4b6e445c"))
+		(pin "9" (uuid "99c77e67-5655-4a8d-8db9-1753fca1c86e"))
+		(pin "10" (uuid "688db254-05bd-4c0e-b1c4-15bd368edd6a"))
+		(pin "11" (uuid "d3dd04ea-169f-4eef-9741-f74a78a91570"))
+		(pin "12" (uuid "1e4dd8a2-3c36-4c2b-9785-478b1d62a477"))
+		(pin "13" (uuid "daa935bc-9eb3-42c3-b595-9b357e8256bf"))
+		(pin "14" (uuid "3cd8545b-61d5-4374-b107-f64c83f413d8"))
+		(pin "15" (uuid "9ee774bd-e0e0-4e5d-aa06-d87b24a9cfa1"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "U9") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 426.72 48.26 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "efc34dc5-30cc-41ed-8426-15643474aa24")
+		(property "Reference" "R24" (at 429.26 46.99 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "4.7k" (at 429.26 49.53 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 426.72 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 426.72 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "e2279f3a-1a82-450a-a2c3-3cfc019d5766"))
+		(pin "2" (uuid "5f2e2be5-88a8-4289-b20f-ad89850af4d6"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "R24") (unit 1))))
+	)
+	(symbol (lib_id "power:+3V3") (at 426.72 44.45 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "9a8d0e18-163f-43bc-a850-bc608740b24f")
+		(property "Reference" "#PWR69" (at 426.72 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3" (at 426.72 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 426.72 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 426.72 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ac8afcb7-c9be-47c4-a367-44eb1069b83c"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR69") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 416.56 48.26 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8377c70e-c4a9-4c2d-ae56-159296ccbe7b")
+		(property "Reference" "R25" (at 419.1 46.99 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "4.7k" (at 419.1 49.53 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 416.56 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 416.56 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "685c3f54-8eea-48de-a6ea-45216767d08d"))
+		(pin "2" (uuid "e33e6b08-986a-4890-9f50-4fde3f230386"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "R25") (unit 1))))
+	)
+	(symbol (lib_id "power:+3V3") (at 416.56 44.45 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "8719ba7e-4dfc-4593-b68f-55a6ebee7d07")
+		(property "Reference" "#PWR70" (at 416.56 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3" (at 416.56 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 416.56 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 416.56 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "0fbf9f8d-709a-4e98-a5ba-0b7e5e24ad0a"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR70") (unit 1))))
+	)
+	(wire (pts (xy 426.72 52.07) (xy 426.72 55.88)) (stroke (width 0) (type default)) (uuid "1cfad201-b4df-4521-b84f-c7bd5ae000db"))
+	(wire (pts (xy 426.72 55.88) (xy 436.88 55.88)) (stroke (width 0) (type default)) (uuid "53b06119-3f92-48ea-a968-3757b94d82bd"))
+	(label "I2C_SDA" (at 426.72 55.88 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "08c27b23-db3a-4951-a704-4f28bafef328"))
+	(wire (pts (xy 416.56 52.07) (xy 416.56 58.42)) (stroke (width 0) (type default)) (uuid "79e2dddd-1c3d-451a-9ec3-6be8acac4d2e"))
+	(wire (pts (xy 416.56 58.42) (xy 436.88 58.42)) (stroke (width 0) (type default)) (uuid "7ed53250-b43f-40a9-bf6c-33ac4696fb57"))
+	(label "I2C_SCL" (at 426.72 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "251adb5b-fc73-434a-b10a-5a7d03750aac"))
+	(no_connect (at 436.88 60.96) (uuid "496a288f-2332-4140-baff-97329dbcb81b"))
+	(no_connect (at 449.58 48.26) (uuid "7f2e9f99-1d4c-48e6-9e52-52da2c327c59"))
+	(no_connect (at 452.12 48.26) (uuid "0b042172-6af8-4eba-b53d-d28216e1c01f"))
+	(wire (pts (xy 447.04 48.26) (xy 447.04 40.64)) (stroke (width 0) (type default)) (uuid "c5c62263-119c-4350-8e23-bdd1c0d0d975"))
+	(wire (pts (xy 447.04 40.64) (xy 457.2 40.64)) (stroke (width 0) (type default)) (uuid "8351eaf8-2123-4537-9c95-4f143acd0025"))
+	(wire (pts (xy 457.2 40.64) (xy 467.36 40.64)) (stroke (width 0) (type default)) (uuid "91d3467a-33f4-4ebb-bfa3-aa208218da4b"))
+	(junction (at 457.2 40.64) (diameter 0) (color 0 0 0 0) (uuid "c6a3c93c-ad1a-4aae-81f3-cfa8e17e43eb"))
+	(symbol (lib_id "power:+3V3") (at 447.04 40.64 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "768ad5a9-0bcf-4e0a-8250-208e689a5534")
+		(property "Reference" "#PWR71" (at 447.04 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3" (at 447.04 36.83 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 447.04 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 447.04 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "6e0a886d-4c0b-44d0-b1cf-0055ee04cbee"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR71") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 457.2 44.45 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "205bdf33-8444-49d7-8e09-4d1f187d46fa")
+		(property "Reference" "C22" (at 459.74 43.18 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100n" (at 459.74 45.72 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 457.2 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 457.2 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "45a696a5-7500-4234-901d-026767fa6b31"))
+		(pin "2" (uuid "594c3609-1f8d-4972-acf8-e7261d5dacb0"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C22") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 457.2 48.26 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "9a1eabfa-dbd4-4d4c-93e0-f2bc4d33571c")
+		(property "Reference" "#PWR72" (at 457.2 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 457.2 52.07 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 457.2 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 457.2 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "602c4f34-34ec-4bcb-b7c1-038770d2e7b9"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR72") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 467.36 44.45 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8f7925a1-5cf4-453d-b768-584d61377efe")
+		(property "Reference" "C23" (at 469.9 43.18 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1u" (at 469.9 45.72 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 467.36 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 467.36 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "05a0cc46-4314-42ad-8aa1-903f4800c31a"))
+		(pin "2" (uuid "945d93de-2c36-4f8b-9bde-35a835e0676d"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C23") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 467.36 48.26 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "8fea130b-d5fb-42e0-9ea4-20f9e0104bf8")
+		(property "Reference" "#PWR73" (at 467.36 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 467.36 52.07 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 467.36 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 467.36 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ac3a4a8b-4746-46b1-89f7-d0bc1839787e"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR73") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 449.58 68.58 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "758741ab-5a68-4a4c-b527-0c678a42a017")
+		(property "Reference" "#PWR74" (at 449.58 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 449.58 72.39 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 449.58 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 449.58 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "7efdcd7b-2eab-4546-91eb-dfdff1d6ed50"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR74") (unit 1))))
+	)
+	(label "VBUS_CONN" (at 462.28 55.88 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b977789c-c348-4685-952c-6526587524bc"))
+	(wire (pts (xy 462.28 58.42) (xy 480.06 58.42)) (stroke (width 0) (type default)) (uuid "cad3c181-0b7f-45f2-b3f1-e71dbce7cf13"))
+	(label "CC1" (at 464.82 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2c1bdf34-ce23-41ed-919e-cfc43ca569f3"))
+	(symbol (lib_id "Device:C") (at 480.06 62.23 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3cf8e049-7587-4b75-bd27-690e50a425b5")
+		(property "Reference" "C24" (at 482.6 60.96 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "220p" (at 482.6 63.5 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 480.06 62.23 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 480.06 62.23 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "dc944558-fb33-401a-be32-a43aa6d5193f"))
+		(pin "2" (uuid "c0f248e3-c947-4830-96e5-f0c239cca7c2"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C24") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 480.06 66.04 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "ddf4b6d1-2e25-4d01-8016-b274d0845835")
+		(property "Reference" "#PWR75" (at 480.06 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 480.06 69.85 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 480.06 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 480.06 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "f5798e89-5d51-461b-8ef4-8358306e848d"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR75") (unit 1))))
+	)
+	(wire (pts (xy 462.28 60.96) (xy 469.9 60.96)) (stroke (width 0) (type default)) (uuid "f0f212d7-b8b7-43ec-8fd4-17d0a91cf3f6"))
+	(label "CC2" (at 464.82 60.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5b9dfcd3-89b5-4945-91f8-e1ff148a7ab8"))
+	(symbol (lib_id "Device:C") (at 469.9 64.77 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9a69655b-7338-4ef4-8715-f9c0d1cf2d72")
+		(property "Reference" "C25" (at 472.44 63.5 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "220p" (at 472.44 66.04 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 469.9 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 469.9 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "503c023b-9ec6-4a84-ae16-b4b36bd12bc4"))
+		(pin "2" (uuid "04f35549-75fe-436a-bbc2-b301387fd2aa"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C25") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 469.9 68.58 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "3cecb643-34d2-454b-a70c-b8ecd13f45ab")
+		(property "Reference" "#PWR76" (at 469.9 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 469.9 72.39 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 469.9 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 469.9 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "cd6b6a22-327f-4b07-8752-4d8298e16fc6"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR76") (unit 1))))
+	)
+	(symbol (lib_id "Power_Management:TPS2051CDBV") (at 449.58 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "befe683c-4961-4869-b120-3d4142b1d0c3")
+		(property "Reference" "U10" (at 441.96 102.87 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "TPS2051C" (at 441.96 105.41 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 449.58 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 449.58 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "cca61cad-5949-487c-92c9-38df2b60f1cd"))
+		(pin "2" (uuid "631be1cf-2384-42a7-8454-3b0c5264b783"))
+		(pin "3" (uuid "208a0deb-3bd9-4742-9f36-50aeee6d4d96"))
+		(pin "4" (uuid "f40c52c6-15c7-4418-9738-353f0d8e4c49"))
+		(pin "5" (uuid "b5ddb68f-64cd-4118-a218-facb5d62b644"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "U10") (unit 1))))
+	)
+	(wire (pts (xy 439.42 109.22) (xy 431.8 109.22)) (stroke (width 0) (type default)) (uuid "92d4ee10-53ad-462f-8aef-789bd73bf35e"))
+	(wire (pts (xy 431.8 109.22) (xy 431.8 99.06)) (stroke (width 0) (type default)) (uuid "f079e92f-d504-4591-9d46-374d25810a84"))
+	(wire (pts (xy 431.8 99.06) (xy 424.18 99.06)) (stroke (width 0) (type default)) (uuid "75224790-a381-43aa-a6cf-a1999615d576"))
+	(symbol (lib_id "power:+5V") (at 431.8 99.06 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "6a127aaa-4c59-49d2-bff4-5ffa14c9074a")
+		(property "Reference" "#PWR77" (at 431.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+5V" (at 431.8 95.25 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 431.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 431.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "68c57ee1-032c-4519-96d0-f0b7130ca689"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR77") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 424.18 102.87 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3de08fd4-48c0-40ef-a8eb-96d205e0d48c")
+		(property "Reference" "C26" (at 426.72 101.6 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100n" (at 426.72 104.14 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 424.18 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 424.18 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "39b3c58f-6d2d-4b08-902d-63c9dfbdee7a"))
+		(pin "2" (uuid "5c8333b9-3da0-48ec-9944-060cb68b6355"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C26") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 424.18 106.68 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "aab172b1-c6f8-4a24-8a1c-25dd151cdc24")
+		(property "Reference" "#PWR78" (at 424.18 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 424.18 110.49 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 424.18 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 424.18 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "5ea561e1-cd16-4952-ab2b-61d0953fd3f0"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR78") (unit 1))))
+	)
+	(wire (pts (xy 439.42 114.3) (xy 434.34 114.3)) (stroke (width 0) (type default)) (uuid "2e289baa-4fa0-4ad2-b1a7-0cfcf5772739"))
+	(wire (pts (xy 434.34 114.3) (xy 414.02 114.3)) (stroke (width 0) (type default)) (uuid "47fea8e0-af14-47a2-ad7a-f1dd670fc238"))
+	(junction (at 434.34 114.3) (diameter 0) (color 0 0 0 0) (uuid "eb4db854-43f8-4ec9-94a9-894c01a8684f"))
+	(label "USBC_SRC_EN" (at 414.02 114.3 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "68649830-cce9-4815-9bae-e95cd166542d"))
+	(symbol (lib_id "Device:R") (at 434.34 118.11 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "433f1c5c-4f76-4275-9d9d-10ed8b2377a7")
+		(property "Reference" "R26" (at 436.88 116.84 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10k" (at 436.88 119.38 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 434.34 118.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 434.34 118.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "d4aa7c58-bfd7-4263-b1f1-6576693593ff"))
+		(pin "2" (uuid "486cd5bc-3e7b-42eb-b616-9831eb4ec6ab"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "R26") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 434.34 121.92 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "732c7dac-54c4-49f0-90e5-953cc55c6ccd")
+		(property "Reference" "#PWR79" (at 434.34 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 434.34 125.73 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 434.34 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 434.34 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "9d9ab8f2-fecc-4daf-8f5c-4d0973f45dad"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR79") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 449.58 119.38 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "f37a81b9-3516-4233-92e8-67f3b0a811aa")
+		(property "Reference" "#PWR80" (at 449.58 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 449.58 123.19 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 449.58 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 449.58 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "cabe308a-e2b4-4d61-a5a4-75f65b4d1c91"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR80") (unit 1))))
+	)
+	(no_connect (at 459.74 114.3) (uuid "e08af024-0211-4a1b-be57-9d2ca99f5dc5"))
+	(wire (pts (xy 459.74 109.22) (xy 464.82 109.22)) (stroke (width 0) (type default)) (uuid "2c5a306b-ddf7-471f-bc34-beaeab4b467d"))
+	(wire (pts (xy 464.82 109.22) (xy 471.17 109.22)) (stroke (width 0) (type default)) (uuid "ed874cb0-b3f2-43dc-a579-2bf29272a20d"))
+	(junction (at 464.82 109.22) (diameter 0) (color 0 0 0 0) (uuid "41d4b515-5195-4cf1-bd03-14f99d15664e"))
+	(symbol (lib_id "Device:C") (at 464.82 113.03 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9e876c0a-0c4e-40a0-aea6-5ae9b299f0a1")
+		(property "Reference" "C27" (at 467.36 111.76 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10u" (at 467.36 114.3 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 464.82 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 464.82 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "07ab0723-08cf-416e-a2cd-65c1c42d8526"))
+		(pin "2" (uuid "ec175e50-454d-46b3-9dbd-a420cfc485ba"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C27") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 464.82 116.84 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "77d9c791-4361-47aa-ae06-638b33b59814")
+		(property "Reference" "#PWR81" (at 464.82 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 464.82 120.65 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 464.82 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 464.82 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "2081e58c-e566-4631-822d-53db49dea964"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR81") (unit 1))))
+	)
+	(symbol (lib_id "Device:D_Schottky") (at 474.98 109.22 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f1a2ce86-ddb8-443f-b46c-3468ff980678")
+		(property "Reference" "D3" (at 474.98 104.14 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "SS34" (at 474.98 106.68 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Diode_SMD:D_SMA" (at 474.98 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 474.98 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ac81b603-070c-4227-b3f3-142243319d4a"))
+		(pin "2" (uuid "f9d10add-6bd9-4ba9-a0c9-31ae4f3faf8a"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "D3") (unit 1))))
+	)
+	(wire (pts (xy 478.79 109.22) (xy 482.6 109.22)) (stroke (width 0) (type default)) (uuid "ab9ed512-c6ca-443c-aa29-17a92fff7b7c"))
+	(wire (pts (xy 482.6 109.22) (xy 485.14 109.22)) (stroke (width 0) (type default)) (uuid "0fafe859-5d2a-42b7-9adf-dadd609d8be4"))
+	(wire (pts (xy 482.6 109.22) (xy 482.6 106.68)) (stroke (width 0) (type default)) (uuid "b8640692-1c40-485d-a3cb-67e0bb549dcb"))
+	(junction (at 482.6 109.22) (diameter 0) (color 0 0 0 0) (uuid "065fbc68-dc8c-45eb-813d-12ada4b56733"))
+	(label "VBUS_CONN" (at 485.14 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "534ee160-7d45-4464-ba4e-4655cd22c325"))
+	(symbol (lib_id "Device:D_Schottky") (at 482.6 102.87 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1a51d7c5-fa20-4242-b94e-69766b862fff")
+		(property "Reference" "D4" (at 485.14 101.6 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "SS34" (at 485.14 104.14 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Diode_SMD:D_SMA" (at 482.6 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 482.6 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "5f99a112-2796-41de-aa0f-069a1af6cb5e"))
+		(pin "2" (uuid "821d4163-f9f0-45be-ac67-a79ff686fd8d"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "D4") (unit 1))))
+	)
+	(wire (pts (xy 482.6 99.06) (xy 482.6 96.52)) (stroke (width 0) (type default)) (uuid "caa38409-e439-478f-bbfc-d32d582e633c"))
+	(wire (pts (xy 482.6 96.52) (xy 482.6 93.98)) (stroke (width 0) (type default)) (uuid "02b50143-d325-44fa-9b6f-60b3fa61ae89"))
+	(symbol (lib_id "power:VBUS") (at 482.6 93.98 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "bc41239d-4feb-4cab-90d9-13e651580da6")
+		(property "Reference" "#PWR82" (at 482.6 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "VBUS" (at 482.6 90.17 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 482.6 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 482.6 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "3857288d-0637-4d42-a604-8bcb211b5379"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR82") (unit 1))))
+	)
+	(wire (pts (xy 482.6 96.52) (xy 490.22 96.52)) (stroke (width 0) (type default)) (uuid "7a671134-dedb-454b-be8b-d3dc56e1e5ec"))
+	(junction (at 482.6 96.52) (diameter 0) (color 0 0 0 0) (uuid "b638f769-bda6-490a-8f8a-3b598f91e045"))
+	(symbol (lib_id "power:PWR_FLAG") (at 490.22 96.52 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "59d356df-9ea6-41ea-b031-3d68e30eaf9e")
+		(property "Reference" "#FLG36" (at 490.22 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 490.22 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 490.22 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 490.22 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "4530f8ea-3b03-4242-a7e9-3083c7b8b152"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#FLG36") (unit 1))))
+	)
+	(symbol (lib_id "Audio:PCM5102A") (at 520.7 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "81680768-ac89-4ca1-898e-67729cb0d2ff")
+		(property "Reference" "U11" (at 525.78 83.82 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "PCM5102A" (at 525.78 86.36 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm" (at 520.7 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 520.7 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "22eba218-6b37-4e8e-aac0-d830c2eca73a"))
+		(pin "2" (uuid "1f37c9c1-4cc2-4095-b432-fad167cd857d"))
+		(pin "3" (uuid "15486010-bf76-4da0-a4fa-453b4e2acca0"))
+		(pin "4" (uuid "0e69bc49-de61-4b28-a04a-6f8cc6b9e47a"))
+		(pin "5" (uuid "321685ab-e10e-4bec-8207-f07f4799020c"))
+		(pin "6" (uuid "6be3f181-01ef-48b4-9f78-26caac563d95"))
+		(pin "7" (uuid "84c41dac-520e-4e64-8478-aade649ad439"))
+		(pin "8" (uuid "195c7752-b554-4ff0-b0ee-804e605cacf5"))
+		(pin "9" (uuid "4e387001-7e6d-48f2-8903-f734589ff54f"))
+		(pin "10" (uuid "29b89e05-eb54-459e-8b82-988c364385e8"))
+		(pin "11" (uuid "61f755ce-79c8-4874-9fee-416b9fa115f1"))
+		(pin "12" (uuid "c208b6ab-b5d5-461a-ad1e-0f451741cb57"))
+		(pin "13" (uuid "ef132c5e-7151-4d0e-8c97-7a75ace8ef85"))
+		(pin "14" (uuid "1fa69cec-3431-4d30-a7c6-6743df3bb3b7"))
+		(pin "15" (uuid "f5fe62d6-ade1-4081-9e14-fbb926b24436"))
+		(pin "16" (uuid "ac157fca-8b0f-456c-ad63-150b461b010f"))
+		(pin "17" (uuid "3933d9cb-81cb-4bb3-928e-109f3ee6d5d6"))
+		(pin "18" (uuid "a3ab4328-72fe-490b-aed0-6f78d3396a3f"))
+		(pin "19" (uuid "1898906f-95b5-40c7-9f49-b2dba6383c14"))
+		(pin "20" (uuid "e850d60b-a0d3-418d-bb38-f994758a80ae"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "U11") (unit 1))))
+	)
+	(label "I2S_LRC" (at 508 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "16ed4523-cd45-40b3-b306-c099a2c450a6"))
+	(label "I2S_DIN" (at 508 55.88 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1a46b0dd-eeae-4625-9f28-3160f2ece80b"))
+	(label "I2S_BCLK" (at 508 58.42 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ae8b8785-7b51-498c-a9ef-e8795adc4e98"))
+	(wire (pts (xy 518.16 48.26) (xy 520.7 48.26)) (stroke (width 0) (type default)) (uuid "17cec33a-2362-46c7-839f-9d614b64d6ba"))
+	(wire (pts (xy 520.7 48.26) (xy 523.24 48.26)) (stroke (width 0) (type default)) (uuid "467ee250-4ca2-4d1a-b992-5ba6c4f42cd5"))
+	(junction (at 520.7 48.26) (diameter 0) (color 0 0 0 0) (uuid "f6c22109-0026-489e-82f0-269e623e022b"))
+	(wire (pts (xy 520.7 48.26) (xy 520.7 38.1)) (stroke (width 0) (type default)) (uuid "c495405a-7fdf-4c80-8feb-372c5698ebfb"))
+	(wire (pts (xy 520.7 38.1) (xy 513.08 38.1)) (stroke (width 0) (type default)) (uuid "4eda0f87-02aa-40e0-8239-e8ab81efc1ed"))
+	(wire (pts (xy 513.08 38.1) (xy 502.92 38.1)) (stroke (width 0) (type default)) (uuid "884ed5c5-d350-4c1f-9703-3b0e93e82075"))
+	(wire (pts (xy 502.92 38.1) (xy 492.76 38.1)) (stroke (width 0) (type default)) (uuid "8b1912d8-7da4-4337-a824-1756db38a8c4"))
+	(symbol (lib_id "power:+3V3") (at 520.7 38.1 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "5dfd1e56-b543-4e7b-850f-a8756d191781")
+		(property "Reference" "#PWR83" (at 520.7 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3" (at 520.7 34.29 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 520.7 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 520.7 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "7189de9c-3695-402f-b8ce-2e841c478d27"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR83") (unit 1))))
+	)
+	(junction (at 513.08 38.1) (diameter 0) (color 0 0 0 0) (uuid "9de69d09-727c-4425-9f1d-e6f3683bda37"))
+	(junction (at 502.92 38.1) (diameter 0) (color 0 0 0 0) (uuid "2f4465a6-76aa-4bff-9936-95cd53b93e12"))
+	(symbol (lib_id "Device:C") (at 513.08 41.91 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8905a09c-41b5-458d-9b25-48e20dd51ad8")
+		(property "Reference" "C31" (at 515.62 40.64 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100n" (at 515.62 43.18 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 513.08 41.91 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 513.08 41.91 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "07da76d4-b3c8-4d8c-863b-85be268a078f"))
+		(pin "2" (uuid "94ea3837-94be-429f-a2f4-f9fa962b48e5"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C31") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 513.08 45.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "b8e85fc7-a620-4b81-8027-a809977d1429")
+		(property "Reference" "#PWR84" (at 513.08 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 513.08 49.53 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 513.08 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 513.08 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "9c94d100-f315-4950-ac9f-f0b932873f6d"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR84") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 502.92 41.91 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b2afa05c-906d-420d-ba51-e978b3184611")
+		(property "Reference" "C32" (at 505.46 40.64 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100n" (at 505.46 43.18 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 502.92 41.91 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 502.92 41.91 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "eeb02857-d85a-4f7e-a445-d68ddb1e585d"))
+		(pin "2" (uuid "7c13ae33-2b5d-4021-b52d-44394049b6fa"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C32") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 502.92 45.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "e9a6629c-41dd-4436-bfe6-668a363d0b42")
+		(property "Reference" "#PWR85" (at 502.92 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 502.92 49.53 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 502.92 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 502.92 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "d79c0b8e-4ab0-4a1a-a5b7-c02ad1a6a928"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR85") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 492.76 41.91 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "46b23640-35ec-4350-bbdf-1a781dfa8281")
+		(property "Reference" "C33" (at 495.3 40.64 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10u" (at 495.3 43.18 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 492.76 41.91 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 492.76 41.91 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "2f6700ed-d6b5-496a-8ed8-9e31730ea250"))
+		(pin "2" (uuid "053a80da-cd08-4a31-8486-dd94737a7965"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C33") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 492.76 45.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "cf09f14e-0551-4a34-bf18-4c3fceb57b8b")
+		(property "Reference" "#PWR86" (at 492.76 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 492.76 49.53 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 492.76 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 492.76 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "7c3ecc97-639b-4862-8450-1187f5e87693"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR86") (unit 1))))
+	)
+	(wire (pts (xy 518.16 81.28) (xy 520.7 81.28)) (stroke (width 0) (type default)) (uuid "4656a2c9-9244-491d-9a6e-4b472504003d"))
+	(wire (pts (xy 520.7 81.28) (xy 523.24 81.28)) (stroke (width 0) (type default)) (uuid "7843dc45-e2e6-444b-baf8-a2badf83e546"))
+	(symbol (lib_id "power:GND") (at 520.7 81.28 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "705894e5-5c19-4239-af24-fa024a082aec")
+		(property "Reference" "#PWR87" (at 520.7 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 520.7 85.09 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 520.7 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 520.7 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "f24b8860-2ed9-4621-b932-b2cfa5cd0d02"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR87") (unit 1))))
+	)
+	(wire (pts (xy 508 60.96) (xy 505.46 60.96)) (stroke (width 0) (type default)) (uuid "e97c4af2-b864-40aa-b353-d63737bd1e2e"))
+	(wire (pts (xy 508 66.04) (xy 505.46 66.04)) (stroke (width 0) (type default)) (uuid "2ec07c04-07f2-45bb-a008-f0b4ccaaf982"))
+	(wire (pts (xy 508 68.58) (xy 505.46 68.58)) (stroke (width 0) (type default)) (uuid "e1693e70-2ede-499a-8ece-0ba91e5c6966"))
+	(wire (pts (xy 505.46 60.96) (xy 505.46 63.5)) (stroke (width 0) (type default)) (uuid "82becee6-0496-4545-ab7e-52ba7679b254"))
+	(wire (pts (xy 505.46 63.5) (xy 505.46 66.04)) (stroke (width 0) (type default)) (uuid "2fe56b82-546a-4e31-940d-63a0d9f7de7e"))
+	(wire (pts (xy 505.46 66.04) (xy 505.46 68.58)) (stroke (width 0) (type default)) (uuid "24834ea6-70c1-4d5a-8210-3771bb4cb1b3"))
+	(junction (at 505.46 63.5) (diameter 0) (color 0 0 0 0) (uuid "339c6be4-44ce-4db3-88fb-5a02bb18cd3a"))
+	(junction (at 505.46 66.04) (diameter 0) (color 0 0 0 0) (uuid "fe78fe29-2f42-436d-9146-546020e4837d"))
+	(wire (pts (xy 505.46 63.5) (xy 497.84 63.5)) (stroke (width 0) (type default)) (uuid "89e3f005-f743-4493-a5c9-426f76dd71ce"))
+	(symbol (lib_id "power:GND") (at 497.84 63.5 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "062ac509-f4d2-4d5a-8051-2c699278c787")
+		(property "Reference" "#PWR88" (at 497.84 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 497.84 67.31 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 497.84 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 497.84 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ccbae481-4b07-4b18-b8ab-18e1c0421620"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR88") (unit 1))))
+	)
+	(wire (pts (xy 508 71.12) (xy 492.76 71.12)) (stroke (width 0) (type default)) (uuid "6cb21ea7-c9dc-4fce-b675-2735a740b7ee"))
+	(symbol (lib_id "Device:R") (at 492.76 67.31 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "18d0ccf5-0b09-4dbe-a5db-5ce4ae2f667b")
+		(property "Reference" "R27" (at 490.22 66.04 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "10k" (at 490.22 68.58 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 492.76 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 492.76 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "0d096055-280c-412a-918c-b726b8e24e51"))
+		(pin "2" (uuid "89edcc49-570a-4a89-a8b4-cf26fc144822"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "R27") (unit 1))))
+	)
+	(symbol (lib_id "power:+3V3") (at 492.76 63.5 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "63b5e7e2-1d8f-4819-8ad7-d31c616d674e")
+		(property "Reference" "#PWR89" (at 492.76 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3" (at 492.76 59.69 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 492.76 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 492.76 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "5c4c7d65-1873-4322-8e9d-813725f5e21b"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR89") (unit 1))))
+	)
+	(wire (pts (xy 508 73.66) (xy 505.46 73.66)) (stroke (width 0) (type default)) (uuid "869ca480-ddd5-40ae-83c6-2c3168d154de"))
+	(wire (pts (xy 505.46 73.66) (xy 505.46 76.2)) (stroke (width 0) (type default)) (uuid "786acedf-d6a1-4ba9-ad7a-8691e8695d6c"))
+	(symbol (lib_id "power:GND") (at 505.46 76.2 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "a2ac9f18-cfad-4a76-a2a1-beae894b6e07")
+		(property "Reference" "#PWR90" (at 505.46 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 505.46 80.01 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 505.46 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 505.46 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "78e52930-2567-48b6-b1d1-20c501410f0c"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR90") (unit 1))))
+	)
+	(wire (pts (xy 533.4 60.96) (xy 538.48 60.96)) (stroke (width 0) (type default)) (uuid "d650810f-7c05-4d75-a088-7bdf784afd72"))
+	(wire (pts (xy 533.4 68.58) (xy 538.48 68.58)) (stroke (width 0) (type default)) (uuid "3a4ce87b-272b-4711-9c13-48c6f23bfd87"))
+	(symbol (lib_id "Device:C") (at 538.48 64.77 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2a192893-8f6f-4d9a-8e62-f9223582c44e")
+		(property "Reference" "C28" (at 541.02 63.5 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2.2u" (at 541.02 66.04 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 538.48 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 538.48 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "201d4900-48f3-4f92-b77d-1a76a8a865eb"))
+		(pin "2" (uuid "92b8008e-8565-47c8-8bc6-96ae30a2e5cb"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C28") (unit 1))))
+	)
+	(wire (pts (xy 533.4 73.66) (xy 546.1 73.66)) (stroke (width 0) (type default)) (uuid "ac8deffe-dc91-46f5-b20e-7ae18da05415"))
+	(symbol (lib_id "Device:C") (at 546.1 77.47 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fbb6ad83-bd05-44d1-9100-9821c6c24fea")
+		(property "Reference" "C29" (at 548.64 76.2 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2.2u" (at 548.64 78.74 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 546.1 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 546.1 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "5a6bd59c-55c9-4d9f-86a4-7a27e7619d6d"))
+		(pin "2" (uuid "87abc75d-19c3-4767-81c4-6ba867fa571e"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C29") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 546.1 81.28 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "06dcb000-6c66-4d9d-ba99-aad1e454b9f7")
+		(property "Reference" "#PWR91" (at 546.1 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 546.1 85.09 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 546.1 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 546.1 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "760dd515-3c33-4222-8064-85e1e2add996"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR91") (unit 1))))
+	)
+	(wire (pts (xy 533.4 76.2) (xy 538.48 76.2)) (stroke (width 0) (type default)) (uuid "ce18edb3-98cc-4359-96ae-865f267e1dfb"))
+	(symbol (lib_id "Device:C") (at 538.48 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c8df455c-03df-4598-89a1-80a5e65c3049")
+		(property "Reference" "C30" (at 535.94 78.74 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "2.2u" (at 535.94 81.28 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 538.48 80.01 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 538.48 80.01 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "a29cb52d-2e8c-4380-b5ae-9639af0a0100"))
+		(pin "2" (uuid "5e0ccdd8-6d6c-4cde-8067-0c12819e09f7"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C30") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 538.48 83.82 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "ec3f1bac-916a-49d9-96ab-c9d3d4c80e1a")
+		(property "Reference" "#PWR92" (at 538.48 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 538.48 87.63 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 538.48 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 538.48 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "fa116895-0526-4e73-966b-188eedfc4f98"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR92") (unit 1))))
+	)
+	(wire (pts (xy 533.4 53.34) (xy 544.83 53.34)) (stroke (width 0) (type default)) (uuid "e8be87bf-98d7-421b-ae21-9c2dfbb4ec1b"))
+	(symbol (lib_id "Device:R") (at 548.64 53.34 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2ec53c23-0dbb-42de-8e47-66ab536ac7d1")
+		(property "Reference" "R28" (at 548.64 48.26 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "470" (at 548.64 50.8 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 548.64 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 548.64 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "5bea2aba-fc72-4b44-94c7-746ca891368a"))
+		(pin "2" (uuid "44d7389b-fd78-4a9d-b2cb-9c37e7e6df20"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "R28") (unit 1))))
+	)
+	(wire (pts (xy 533.4 55.88) (xy 537.21 55.88)) (stroke (width 0) (type default)) (uuid "2fd2bd1a-0877-4b44-a5c5-664a5d2f443a"))
+	(symbol (lib_id "Device:R") (at 541.02 55.88 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "655690c3-0c04-4539-b7b4-43f096591e24")
+		(property "Reference" "R29" (at 541.02 58.42 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "470" (at 541.02 60.96 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 548.64 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 548.64 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ea930396-71a6-4a5b-b4b8-3eecc1977083"))
+		(pin "2" (uuid "053f9a6c-9807-42c8-9d32-4c63c74db4ac"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "R29") (unit 1))))
+	)
+	(wire (pts (xy 552.45 53.34) (xy 563.88 53.34)) (stroke (width 0) (type default)) (uuid "d70eed3b-13e1-4c2a-9259-9cd6fc472772"))
+	(wire (pts (xy 563.88 53.34) (xy 563.88 60.96)) (stroke (width 0) (type default)) (uuid "9cf249d4-9f34-4da9-9679-f9422cd48277"))
+	(wire (pts (xy 563.88 60.96) (xy 563.88 91.44)) (stroke (width 0) (type default)) (uuid "5971876b-a398-430e-8afb-d28f07c58703"))
+	(wire (pts (xy 563.88 60.96) (xy 568.96 60.96)) (stroke (width 0) (type default)) (uuid "fced73a0-0d18-4afa-b01d-2e7bd7cb6f57"))
+	(junction (at 563.88 60.96) (diameter 0) (color 0 0 0 0) (uuid "651f314b-d91d-4797-a2c1-5581b1d2d3b8"))
+	(wire (pts (xy 544.83 55.88) (xy 558.8 55.88)) (stroke (width 0) (type default)) (uuid "d2a02171-991c-4a9e-bbeb-3e7be2a59ac9"))
+	(wire (pts (xy 558.8 55.88) (xy 558.8 60.96)) (stroke (width 0) (type default)) (uuid "38eea9a1-fad6-49b2-981d-5904c98b9361"))
+	(wire (pts (xy 558.8 60.96) (xy 558.8 91.44)) (stroke (width 0) (type default)) (uuid "89ae8eab-62d9-4d94-9264-5c44e162c30a"))
+	(wire (pts (xy 558.8 60.96) (xy 553.72 60.96)) (stroke (width 0) (type default)) (uuid "d341cf79-5758-4f0d-b981-eb7fd8c228e4"))
+	(junction (at 558.8 60.96) (diameter 0) (color 0 0 0 0) (uuid "6227402e-348b-4075-895d-edc27f648929"))
+	(symbol (lib_id "Device:C") (at 553.72 64.77 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "789dfb68-41d7-4369-ab13-3f709f77a5c2")
+		(property "Reference" "C35" (at 551.18 63.5 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "2.2n" (at 551.18 66.04 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 553.72 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 553.72 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "e0e2ccd6-3a84-4152-9eb4-2db466384577"))
+		(pin "2" (uuid "a8d7ac15-5027-48d1-bc2c-dc44fd61532d"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C35") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 553.72 68.58 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "88087af6-4883-475f-9f33-3ceb5c7be68d")
+		(property "Reference" "#PWR93" (at 553.72 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 553.72 72.39 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 553.72 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 553.72 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "b99e6678-fa88-47b6-ac7a-57fdc82eda65"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR93") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 568.96 64.77 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7a558b6f-5535-413a-9d0b-ad3ec013561f")
+		(property "Reference" "C34" (at 571.5 63.5 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2.2n" (at 571.5 66.04 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 568.96 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 568.96 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "364f1877-45fc-4d98-afe5-be30c22622b0"))
+		(pin "2" (uuid "d6c22da4-20f6-41ae-92e1-afd1d5476d10"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C34") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 568.96 68.58 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "3e23dfde-08f0-4a09-8677-d3c16e942745")
+		(property "Reference" "#PWR94" (at 568.96 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 568.96 72.39 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 568.96 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 568.96 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "f08be25a-535b-4cad-b5c7-febcf08f16fb"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR94") (unit 1))))
+	)
+	(symbol (lib_id "Connector_Audio:AudioJack3_SwitchTR") (at 558.8 96.52 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6d36f292-15f1-4cfa-a7a3-6e0759e46057")
+		(property "Reference" "J6" (at 558.8 106.68 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "3.5mm jack" (at 558.8 109.22 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3525N_Horizontal" (at 558.8 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 558.8 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "S" (uuid "f28774e3-7a68-4652-b552-af9e23e87899"))
+		(pin "T" (uuid "0afb7d05-070e-42b8-b40b-13fe8c68ae75"))
+		(pin "TN" (uuid "5bd55050-1702-44fd-944e-49f58590ab25"))
+		(pin "R" (uuid "54cfc9a7-a618-4b1f-a2eb-87c85b83aa21"))
+		(pin "RN" (uuid "61165583-5f31-49ea-9362-8380361ebca1"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "J6") (unit 1))))
+	)
+	(no_connect (at 561.34 91.44) (uuid "b3339f4b-96e1-49ea-925a-450ab968f2bb"))
+	(wire (pts (xy 556.26 91.44) (xy 556.26 88.9)) (stroke (width 0) (type default)) (uuid "e10bca54-e741-4ff5-a025-100e5a0c8fe3"))
+	(wire (pts (xy 556.26 88.9) (xy 551.18 88.9)) (stroke (width 0) (type default)) (uuid "cabb1b33-1f6c-4c87-9b22-da3b1a3d013e"))
+	(symbol (lib_id "power:GND") (at 551.18 88.9 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "cca78280-ee0e-4b0f-ab34-3405adf46fb5")
+		(property "Reference" "#PWR95" (at 551.18 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 551.18 92.71 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 551.18 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 551.18 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "47afd802-9c38-415b-9fd1-2b8bf229ea3b"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR95") (unit 1))))
+	)
+	(wire (pts (xy 566.42 91.44) (xy 566.42 86.36)) (stroke (width 0) (type default)) (uuid "4be1a5a9-65ea-4ef0-97ce-ae97d05ee54d"))
+	(junction (at 574.04 86.36) (diameter 0) (color 0 0 0 0) (uuid "c2b41198-9d56-47be-832b-d774c3525901"))
+	(symbol (lib_id "Device:R") (at 574.04 90.17 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8483ffb9-3b65-48fa-80a5-774bd7eb8f2e")
+		(property "Reference" "R31" (at 571.5 88.9 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "10k" (at 571.5 91.44 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 574.04 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 574.04 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "6838cb0a-855e-4a4d-b5c3-3fc59b9cfa21"))
+		(pin "2" (uuid "d98aaaf5-669d-45e5-a663-41a2d908fb99"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "R31") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 574.04 82.55 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3d2d0e3d-584a-42ac-ad24-233606a1915a")
+		(property "Reference" "R30" (at 571.5 81.28 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "100k" (at 571.5 83.82 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 574.04 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 574.04 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "94563b51-838c-42a3-89fd-0601a4abc9d5"))
+		(pin "2" (uuid "44975093-182a-4ce4-9165-c5d3b034b2ed"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "R30") (unit 1))))
+	)
+	(symbol (lib_id "power:+3V3") (at 574.04 78.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "4cde4018-33f1-48b3-8767-9ddb90c1baae")
+		(property "Reference" "#PWR96" (at 574.04 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3" (at 574.04 74.93 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 574.04 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 574.04 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "18b47540-1548-4642-ad04-ca380a0167d2"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR96") (unit 1))))
+	)
+	(wire (pts (xy 566.42 86.36) (xy 574.04 86.36)) (stroke (width 0) (type default)) (uuid "df44ec4e-74f0-4fb6-b392-30d8b902f76d"))
+	(wire (pts (xy 574.04 93.98) (xy 574.04 101.6)) (stroke (width 0) (type default)) (uuid "0b6f2a51-3c1e-4d7a-9a51-5e2f1c7d8a90"))
+	(label "HP_DET" (at 574.04 101.6 270) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ea62b90f-af37-41bd-adc0-6874406627c1"))
+	(text "HP_DET reads high when a plug is in" (exclude_from_sim no) (at 538.48 116.84 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5269d891-e2dc-45d0-9f66-c3f916850cc3"))
 	(sheet_instances (path "/" (page "1")))
 	(embedded_fonts no)
 )
