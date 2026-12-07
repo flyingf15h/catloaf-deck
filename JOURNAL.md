@@ -113,3 +113,20 @@ Keys, encoder, a few power nets and the ground pour are left, which I can probab
 ![continued routing pt 2](images/board_routing_pt2.png)
 
 **Total time spent: 2h 30m**
+
+## December 6, 2026: Added headphone jack functionality
+
+I realized it was missing a critical feature--being able to play in headphones. At first I was editing it to have bluetooth functionality, until I realized if I'm bluetooth connecting to headphones I might as well just use my phone. So I decided to add a jack for wired headphones so I can larp as a performative male.
+
+The board will have a 3.5mm headphone jack and power supply functionality on the usb-c plug (the usb c part doesn't work rn but i'll fix that later)
+
+A few schematic change details:
+- New DAC (U11 PCM5102A) on the same I2S bus as the speaker amps + setup pins, XSMT, power and charge pump caps
+- Output filters (470 ohms) from the DAC to the jack
+    - left to tip, right to ring
+- New 3.5 mm jack + plug detection on HPDET
+- USB-C connected to the TPS2051 power switch, FUSB302 for usb-c negotiation depending on if its receiving or supplying power
+
+![headphones schematic](images/headphones_schematic.png)
+
+**Total time spent: 3h**
