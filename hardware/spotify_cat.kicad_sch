@@ -6,6 +6,469 @@
 	(paper "A2")
 	(title_block (title "") (date "2026-12-03") (rev "2") (comment 1 "esp32-s3 player, 2x max98357a, microsd, st7789"))
 	(lib_symbols
+		(symbol "Power_Management:TPS2069CDBV"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -7.62 -6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPS2069CDBV"
+			(at -7.62 6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 1.27 -7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2051c.pdf"
+			(at 1.27 -10.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "0.5A Current limited power switch, single channel, output discharge, reverse blocking, SOT-23-5"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "Limit USB Active High"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TPS2069CDBV_0_1"
+			(rectangle
+				(start -7.62 5.08)
+				(end 7.62 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TPS2069CDBV_1_1"
+			(pin power_in line
+				(at -10.16 2.54 0)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -2.54 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 10.16 2.54 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 10.16 -2.54 180)
+				(length 2.54)
+				(name "~{FLT}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Transistor_FET:2N7002"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "2N7002"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "N-MOSFET transistor, gate/source/drain"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "2N7002_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "2N7002_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 (symbol "Interface_USB:FUSB302BMPX"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9284,9 +9747,9 @@
 	(label "I2C_SCL" (at 99.06 132.08 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "23b3c746-f9dd-4940-a4da-4e9c0aaee522"))
 	(label "USBC_SRC_EN" (at 99.06 170.18 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3d72e70a-a5e5-4d33-ac85-7a36ac9da507"))
 	(label "HP_DET" (at 99.06 172.72 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1e6dd0bc-de35-449e-9256-f84278910e74"))
-	(rectangle (start 411.48 22.86) (end 580.39 129.54) (stroke (width 0) (type dash)) (fill (type none)) (uuid "88cc7a0d-2fdc-44f1-8c8b-56d501c47591"))
+	(rectangle (start 411.48 22.86) (end 580.39 137.16) (stroke (width 0) (type dash)) (fill (type none)) (uuid "88cc7a0d-2fdc-44f1-8c8b-56d501c47591"))
 	(text "Headphones (3.5 mm + USB-C)" (exclude_from_sim no) (at 414.02 26.16 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left bottom)) (uuid "cd155226-505c-4576-aea5-a5af64cbe8a3"))
-	(text "USB-C : D4 feeds the charger, U10+D3 source 5V to USB headphones" (exclude_from_sim no) (at 414.02 31.75 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c57fe9bd-0514-4657-b6c0-9ca61a88016b"))
+	(text "USB-C : U12 feeds the charger and turns off while U10+D3 source 5V to USB headphones" (exclude_from_sim no) (at 414.02 31.75 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c57fe9bd-0514-4657-b6c0-9ca61a88016b"))
 	(text "3.5 mm DAC (PCM5102A, shares the I2S bus)" (exclude_from_sim no) (at 500.38 31.75 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a9fbd5df-69a8-4734-a157-99baa403aaa8"))
 	(symbol (lib_id "Interface_USB:FUSB302BMPX") (at 449.58 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2c3c8eeb-67f3-44a4-b937-fe8325ee7b58")
 		(property "Reference" "U9" (at 453.39 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
@@ -9547,37 +10010,14 @@
 	)
 	(wire (pts (xy 478.79 109.22) (xy 482.6 109.22)) (stroke (width 0) (type default)) (uuid "ab9ed512-c6ca-443c-aa29-17a92fff7b7c"))
 	(wire (pts (xy 482.6 109.22) (xy 485.14 109.22)) (stroke (width 0) (type default)) (uuid "0fafe859-5d2a-42b7-9adf-dadd609d8be4"))
-	(wire (pts (xy 482.6 109.22) (xy 482.6 106.68)) (stroke (width 0) (type default)) (uuid "b8640692-1c40-485d-a3cb-67e0bb549dcb"))
-	(junction (at 482.6 109.22) (diameter 0) (color 0 0 0 0) (uuid "065fbc68-dc8c-45eb-813d-12ada4b56733"))
 	(label "VBUS_CONN" (at 485.14 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "534ee160-7d45-4464-ba4e-4655cd22c325"))
-	(symbol (lib_id "Device:D_Schottky") (at 482.6 102.87 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1a51d7c5-fa20-4242-b94e-69766b862fff")
-		(property "Reference" "D4" (at 485.14 101.6 90) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "SS34" (at 485.14 104.14 90) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "Diode_SMD:D_SMA" (at 482.6 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 482.6 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "5f99a112-2796-41de-aa0f-069a1af6cb5e"))
-		(pin "2" (uuid "821d4163-f9f0-45be-ac67-a79ff686fd8d"))
-		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "D4") (unit 1))))
-	)
-	(wire (pts (xy 482.6 99.06) (xy 482.6 96.52)) (stroke (width 0) (type default)) (uuid "caa38409-e439-478f-bbfc-d32d582e633c"))
-	(wire (pts (xy 482.6 96.52) (xy 482.6 93.98)) (stroke (width 0) (type default)) (uuid "02b50143-d325-44fa-9b6f-60b3fa61ae89"))
-	(symbol (lib_id "power:VBUS") (at 482.6 93.98 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "bc41239d-4feb-4cab-90d9-13e651580da6")
-		(property "Reference" "#PWR82" (at 482.6 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "VBUS" (at 482.6 90.17 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 482.6 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 482.6 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	(symbol (lib_id "power:VBUS") (at 528.32 109.22 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "bc41239d-4feb-4cab-90d9-13e651580da6")
+		(property "Reference" "#PWR82" (at 528.32 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "VBUS" (at 528.32 105.41 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 528.32 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 528.32 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "3857288d-0637-4d42-a604-8bcb211b5379"))
 		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR82") (unit 1))))
-	)
-	(wire (pts (xy 482.6 96.52) (xy 490.22 96.52)) (stroke (width 0) (type default)) (uuid "7a671134-dedb-454b-be8b-d3dc56e1e5ec"))
-	(junction (at 482.6 96.52) (diameter 0) (color 0 0 0 0) (uuid "b638f769-bda6-490a-8f8a-3b598f91e045"))
-	(symbol (lib_id "power:PWR_FLAG") (at 490.22 96.52 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "59d356df-9ea6-41ea-b031-3d68e30eaf9e")
-		(property "Reference" "#FLG36" (at 490.22 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "PWR_FLAG" (at 490.22 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "" (at 490.22 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 490.22 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "4530f8ea-3b03-4242-a7e9-3083c7b8b152"))
-		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#FLG36") (unit 1))))
 	)
 	(symbol (lib_id "Audio:PCM5102A") (at 520.7 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "81680768-ac89-4ca1-898e-67729cb0d2ff")
 		(property "Reference" "U11" (at 525.78 83.82 0) (effects (font (size 1.27 1.27)) (justify left)))
@@ -9898,6 +10338,84 @@
 	(wire (pts (xy 574.04 93.98) (xy 574.04 101.6)) (stroke (width 0) (type default)) (uuid "0b6f2a51-3c1e-4d7a-9a51-5e2f1c7d8a90"))
 	(label "HP_DET" (at 574.04 101.6 270) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ea62b90f-af37-41bd-adc0-6874406627c1"))
 	(text "HP_DET reads high when a plug is in" (exclude_from_sim no) (at 538.48 116.84 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5269d891-e2dc-45d0-9f66-c3f916850cc3"))
+	(symbol (lib_id "Power_Management:TPS2069CDBV") (at 513.08 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a3500a54-8831-4b1b-873b-89465f95c8e4")
+		(property "Reference" "U12" (at 505.46 102.87 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "TPS2069C" (at 505.46 105.41 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 513.08 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 513.08 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "cc9700f1-0a95-468d-b576-79c3aca6f8e1"))
+		(pin "2" (uuid "b3c0787e-6cdf-4d18-8df8-5fb72a9d5ee0"))
+		(pin "3" (uuid "abec53ff-cc6c-4ad7-9997-2feae93c0038"))
+		(pin "4" (uuid "b0a349b6-2dda-4e65-a326-2bff226196b6"))
+		(pin "5" (uuid "b06fd7fe-63ea-46ac-b0f6-5794d9258776"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "U12") (unit 1))))
+	)
+	(symbol (lib_id "Transistor_FET:2N7002") (at 490.22 124.46 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6e5419bb-e94b-4578-a025-9d7f8d2cd8e8")
+		(property "Reference" "Q4" (at 495.3 123.19 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2N7002" (at 495.3 125.73 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 490.22 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 490.22 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "02a41aeb-18e7-447d-908e-5f5ccf68534c"))
+		(pin "2" (uuid "74846700-3448-4d69-b8e5-55a7d8130899"))
+		(pin "3" (uuid "630c31ea-23de-4912-adee-87367c0eecd2"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "Q4") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 492.76 113.03 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "26e77ef4-c394-417d-b597-0ee8bd50f58c")
+		(property "Reference" "R32" (at 494.3 112.4 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100k" (at 494.3 114.94 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 492.76 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 492.76 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "c369cf60-8303-4b05-a716-171f4f7258a2"))
+		(pin "2" (uuid "9ef83f6f-2688-4533-80be-00fb1f2a6094"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "R32") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 487.68 113.03 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "400c764c-a838-4480-9260-ffc5cbe24010")
+		(property "Reference" "C36" (at 485.09 112.4 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "100n" (at 485.09 114.94 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 487.68 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 487.68 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "a40afc1d-de95-446b-80ca-86797c6f2373"))
+		(pin "2" (uuid "309c7156-3e9b-4231-81fc-9b3e158aae4a"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C36") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 487.68 116.84 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "4aa8e985-23e7-4b07-87f0-18770cfb3a9c")
+		(property "Reference" "#PWR97" (at 487.68 123.19 0) (effects (font (size 1.27 1.27))) (hide yes))
+		(property "Value" "GND" (at 487.68 120.65 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 487.68 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 487.68 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "15fbc055-f8e3-4ffe-9e3c-cb72383a6578"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR97") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 492.76 129.54 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "df4392e1-ce9e-4b8d-9391-9304aa7f07de")
+		(property "Reference" "#PWR98" (at 492.76 135.89 0) (effects (font (size 1.27 1.27))) (hide yes))
+		(property "Value" "GND" (at 492.76 133.35 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 492.76 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 492.76 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "bd8c6fcf-7eb8-4437-b2c0-ea4fd9256da2"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR98") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 513.08 119.38 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "3ac1cb91-3afe-47d8-bf7c-ee073a363f94")
+		(property "Reference" "#PWR99" (at 513.08 125.72999999999999 0) (effects (font (size 1.27 1.27))) (hide yes))
+		(property "Value" "GND" (at 513.08 123.19 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 513.08 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 513.08 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "0bdf750c-b76c-4b1a-ad07-d262cabe2494"))
+		(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR99") (unit 1))))
+	)
+	(wire (pts (xy 485.14 109.22) (xy 487.68 109.22)) (stroke (width 0) (type default)) (uuid "9896c01f-10e9-4815-8800-1b0f51b796e5"))
+	(wire (pts (xy 487.68 109.22) (xy 492.76 109.22)) (stroke (width 0) (type default)) (uuid "388dcabc-4c26-4de3-9c6e-55da218f39d9"))
+	(wire (pts (xy 492.76 109.22) (xy 502.92 109.22)) (stroke (width 0) (type default)) (uuid "80030ca9-eadc-41a6-b44d-815ad9ecd5c4"))
+	(wire (pts (xy 502.92 114.3) (xy 501.65 114.3)) (stroke (width 0) (type default)) (uuid "85cbcee2-e50f-4d4d-b7c8-3b9f858a23fb"))
+	(wire (pts (xy 501.65 114.3) (xy 501.65 116.84)) (stroke (width 0) (type default)) (uuid "404d9be0-4224-496d-af8d-6c967c16dc8e"))
+	(wire (pts (xy 501.65 116.84) (xy 492.76 116.84)) (stroke (width 0) (type default)) (uuid "4197676a-a24d-4ef4-9888-24410c275077"))
+	(wire (pts (xy 485.14 124.46) (xy 480.06 124.46)) (stroke (width 0) (type default)) (uuid "15c882f9-4599-4f0c-b46b-24d7f1494ce8"))
+	(wire (pts (xy 523.24 109.22) (xy 528.32 109.22)) (stroke (width 0) (type default)) (uuid "a4bec960-6038-4731-a8d7-2314abd1debd"))
+	(junction (at 487.68 109.22) (diameter 0) (color 0 0 0 0) (uuid "e8474e5e-796f-4ab1-9dfb-734ab0fdc0ea"))
+	(junction (at 492.76 109.22) (diameter 0) (color 0 0 0 0) (uuid "2286eff7-912a-4b43-9e22-723a80e7bad0"))
+	(junction (at 492.76 116.84) (diameter 0) (color 0 0 0 0) (uuid "c6fc9a2a-1038-4c53-b9b1-0cffdd0d4e21"))
+	(no_connect (at 523.24 114.3) (uuid "6a6313e6-a6aa-42b5-9d03-74a4beca99bc"))
+	(label "USBC_SRC_EN" (at 480.06 124.46 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d47b34d3-50ce-46a9-8d6a-05d16fde35ba"))
+	(wire (pts (xy 492.76 116.84) (xy 492.76 119.38)) (stroke (width 0) (type default)) (uuid "58fba75f-1844-4b5f-bfcc-231fbc8e8a28"))
 	(sheet_instances (path "/" (page "1")))
 	(embedded_fonts no)
 )
