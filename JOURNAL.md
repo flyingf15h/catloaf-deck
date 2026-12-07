@@ -141,3 +141,18 @@ I replaced D4 with a load switch whose enable is pulled up to VBUS, so it's on w
 ![load switch schematic](images/load_switch_schematic.png)
 
 **Total time spent: 1h**
+
+## December 7, 2026: Routing headphone jack and power
+
+Routed everything I added for the headphone jack and the usb c power switch
+
+- I2S and I2C from the ESP32 to the DAC
+- DAC caps and output filters to the jack, and the plug detect line back to the ESP32
+- USB C CC lines, VBUS and the enable line for the power switch
+- 3V3 and 5V to the new parts
+
+It was pretty annoying since the jack is on the right of the board next to the DAC but the ESP32 on the far left, so I had to run their trace on the bottom under the buttons, then on the top past power and display, then through the display header pins. The USB-C enable line also needed two vias or it would cross the CHRG and VBAT traces + I had to keep everything out of the ESP32 antenna keepout. I also had to jiggle around a bunch of the capacitors and resistors around the DAC and USB-C switch to make room and add 27 new vias to connect everything. All in all a really annoying route.
+
+![headphone routing](images/headphone_routing.png)
+
+**Total time spent: 3h**
