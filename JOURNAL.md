@@ -156,3 +156,11 @@ It was pretty annoying since the jack is on the right of the board next to the D
 ![headphone routing](images/headphone_routing.png)
 
 **Total time spent: 3h**
+
+## December 7, 2026: Route the main power switch and battery rail
+
+I routed the power path from the battery through the switch to the regulators. The area around D2, Q2 and Q3 is really crowded, and R10 ended up halfway under D2, where it would never solder, so I moved it below D2 and rerouted its traces. I also realized 0.2mm would be way too thin for the battery rail with the current the boost pulls when the earbuds are on, so I made the rail out of D2 0.35mm. I wanted 0.4mm for the feed into the boost, but that hit the LCD via and C6, so that part is 0.35mm too.
+
+![power routing](images/power_routing.png)
+
+**Total time spent: 1h 30m**
