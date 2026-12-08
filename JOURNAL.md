@@ -164,3 +164,11 @@ I routed the power path from the battery through the switch to the regulators. T
 ![power routing](images/power_routing.png)
 
 **Total time spent: 1h 30m**
+
+## December 7, 2026: Finished routing! buttons and encoder
+
+I tried to finish routing the keys and the encoder button, but there was no space left between them and the ESP32 since the power trace was on the front and the ESP32's fanout on the back. Eventually I gave up and realized I can just make the board bigger so I increased the height 5mm and width 3mm and put the traces on the extra space. I also routed the charge LED, which was the last open net. All that's left now is decor :)
+
+![](https://fabricate.hackclub-assets.com/96ead1133af65b10da8dec973ebd0fee647d10a535fb2260e62c071255091555/image-png/image.png)
+
+**Total time spent: 2h**
