@@ -172,3 +172,15 @@ I tried to finish routing the keys and the encoder button, but there was no spac
 ![](https://fabricate.hackclub-assets.com/96ead1133af65b10da8dec973ebd0fee647d10a535fb2260e62c071255091555/image-png/image.png)
 
 **Total time spent: 2h**
+
+## December 8, 2026: LEDs, silkscreen, and big repositions
+
+After thinking I finished the routing, I moved on to considering how I would decorate this boards silkscreen. This made me realize the cat face with all the components on the front is really ugly and there is no way I can properly decorate with all the electronic parts unnecessarily on the front. I heavily considered if the time to reroute is worth the aesthetic difference and whether having electronics on the front would look cooler. After much delibaration I decided to move every non interactive component to the back of the board taking inspiration from my technova hacker badges which only have the switches and OLED on the front.
+
+I also decided to add LEDs, but I was out of ESP32 pins so I got rid of the screen reset line since lighting up is much better pin value.
+
+![back layout](images/back_layout.png)
+
+![leds schematic](images/leds_schematic.png)
+
+**Total time spent: 1h 30m**

@@ -10,6 +10,429 @@
 		(comment 1 "esp32-s3 player, 2x max98357a, microsd, st7789")
 	)
 	(lib_symbols
+(symbol "LED:WS2812B"
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 5.08 5.715 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 1.27 -5.715 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 1.27 -7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 2.54 -9.525 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "RGB LED NeoPixel addressable"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "WS2812B_0_0"
+			(text "RGB"
+				(at 2.286 -4.191 0)
+				(effects
+					(font
+						(size 0.762 0.762)
+					)
+				)
+			)
+		)
+		(symbol "WS2812B_0_1"
+			(polyline
+				(pts
+					(xy 1.27 -2.54) (xy 1.778 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -3.556) (xy 1.778 -3.556)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.699 -3.556) (xy 2.667 -3.556)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 5.08 5.08)
+				(end -5.08 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "WS2812B_1_1"
+			(pin input line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "DIN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 7.62 270)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "DOUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "D_0_1"
+			(polyline
+				(pts
+					(xy -1.27 1.27) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 		(symbol "Audio:MAX98357A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -12391,7 +12814,7 @@
 		)
 		(uuid "3d72e70a-a5e5-4d33-ac85-7a36ac9da507")
 	)
-	(label "LCD_RST"
+	(label "LED_DIN"
 		(at 63.5 172.72 180)
 		(effects
 			(font
@@ -16657,7 +17080,7 @@
 				)
 			)
 		)
-		(property "Value" "OS102011MS2Q power"
+		(property "Value" "MSK12C02 power"
 			(at 337.82 26.67 0)
 			(effects
 				(font
@@ -16665,7 +17088,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Button_Switch_SMD:SW_SPDT_Shouhan_MSK12C02"
 			(at 337.82 33.02 0)
 			(effects
 				(font
@@ -27079,7 +27502,184 @@
 			)
 		)
 	)
-	(sheet_instances
+	(symbol (lib_id "LED:WS2812B") (at 63.50 304.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "18dee910-a975-4414-b7b4-aec3d4330668")
+ (property "Reference" "LED1" (at 66.04 294.64 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "WS2812B-Mini" (at 66.04 314.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm" (at 63.50 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 63.50 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 63.50 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C527089" (at 63.50 304.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "46e63cdb-edde-446c-ba12-19096d08e5e8")) (pin "2" (uuid "c814faca-58db-48af-b08f-79e07cc8191d")) (pin "3" (uuid "3d56fcbf-79f9-4b41-b8a6-9fffa7ff66f5")) (pin "4" (uuid "db801145-a88b-4656-bd1d-0cb30efc55a1")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "LED1") (unit 1)))))
+(symbol (lib_id "power:GND") (at 63.50 312.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "bbe03e47-73d8-43af-8ca0-4ffea03d8af8")
+ (property "Reference" "#PWR100" (at 63.50 312.42 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 63.50 316.23 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 63.50 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 63.50 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 63.50 312.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "1b463aa9-9bb3-47a0-ac44-629c002bb460")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR100") (unit 1)))))
+(wire (pts (xy 63.50 297.18) (xy 63.50 284.48)) (stroke (width 0) (type default)) (uuid "3f25b715-30c6-4751-b1e1-ee26f16e23c3"))
+(symbol (lib_id "Device:C") (at 73.66 288.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ad555334-a21b-4b91-ae9c-3e56715836c8")
+ (property "Reference" "C37" (at 76.20 287.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100n" (at 76.20 289.56 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 73.66 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 73.66 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 73.66 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1525" (at 73.66 288.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "85dd68de-a832-4a5a-8417-32701f36b261")) (pin "2" (uuid "09c7a5fb-c358-4648-9522-3b468209dfbb")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C37") (unit 1)))))
+(symbol (lib_id "power:GND") (at 73.66 292.10 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "de7f4404-968c-437f-9ffc-64305c6476d1")
+ (property "Reference" "#PWR101" (at 73.66 292.10 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 73.66 295.91 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 73.66 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 73.66 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 73.66 292.10 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "0697cbee-0f8a-433c-9022-20eeb47ceb75")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR101") (unit 1)))))
+(wire (pts (xy 63.50 284.48) (xy 73.66 284.48)) (stroke (width 0) (type default)) (uuid "14b6fd83-8e41-4d63-8ccd-fb90367ae387"))
+(wire (pts (xy 71.12 304.80) (xy 86.36 304.80)) (stroke (width 0) (type default)) (uuid "ac7303be-20c5-4f7b-933e-de80916b885b"))
+(symbol (lib_id "LED:WS2812B") (at 93.98 304.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "63f44a25-d09a-430e-8f39-4d58146c66dd")
+ (property "Reference" "LED2" (at 96.52 294.64 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "WS2812B-Mini" (at 96.52 314.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm" (at 93.98 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 93.98 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 93.98 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C527089" (at 93.98 304.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "9af32d64-fece-4b58-ba64-6e4b587ebd80")) (pin "2" (uuid "b2d8c9b0-900d-45f4-8553-94271adbcc29")) (pin "3" (uuid "e51946fb-3b21-471b-b7df-308a8e57c106")) (pin "4" (uuid "71bc23e0-d745-4c92-ba74-0a118f5a8e79")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "LED2") (unit 1)))))
+(symbol (lib_id "power:GND") (at 93.98 312.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "668c8122-bb30-42ff-9502-649b04406f44")
+ (property "Reference" "#PWR102" (at 93.98 312.42 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 93.98 316.23 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 93.98 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 93.98 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 93.98 312.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "28a9ff76-27bb-48cb-8697-63fcec7fd97c")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR102") (unit 1)))))
+(wire (pts (xy 93.98 297.18) (xy 93.98 284.48)) (stroke (width 0) (type default)) (uuid "2947a133-b10b-4634-89e1-e9c1ef052210"))
+(symbol (lib_id "Device:C") (at 104.14 288.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "491f34c1-84a4-4f7e-aec1-8ecf4775e34b")
+ (property "Reference" "C38" (at 106.68 287.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100n" (at 106.68 289.56 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 104.14 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 104.14 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 104.14 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1525" (at 104.14 288.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "4f40108c-02ab-4407-87c6-a5e14a46766b")) (pin "2" (uuid "a5453ddf-a2e8-4dc7-b437-6a6d75ec0a0f")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C38") (unit 1)))))
+(symbol (lib_id "power:GND") (at 104.14 292.10 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "c7b56b02-65cf-4493-81d5-39cfe2b0eb28")
+ (property "Reference" "#PWR103" (at 104.14 292.10 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 104.14 295.91 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 104.14 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 104.14 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 104.14 292.10 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "c294868d-796f-4b0d-af58-bea75ac4552f")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR103") (unit 1)))))
+(wire (pts (xy 93.98 284.48) (xy 104.14 284.48)) (stroke (width 0) (type default)) (uuid "1c1e71f3-a415-4e0f-8572-6942f7f8e32f"))
+(junction (at 93.98 284.48) (diameter 0) (color 0 0 0 0) (uuid "a26cf57e-f6c1-4914-92d2-62608c9c2213"))
+(wire (pts (xy 101.60 304.80) (xy 116.84 304.80)) (stroke (width 0) (type default)) (uuid "cf8d730c-13f1-4243-96ca-701420479c7a"))
+(symbol (lib_id "LED:WS2812B") (at 124.46 304.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "05a76892-6d0c-46af-8127-756ed4bd18b7")
+ (property "Reference" "LED3" (at 127.00 294.64 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "WS2812B-Mini" (at 127.00 314.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm" (at 124.46 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 124.46 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 124.46 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C527089" (at 124.46 304.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "091e19be-9499-498f-9b96-2c58baa2c4da")) (pin "2" (uuid "1bbcf9cf-0419-4018-92a5-af2f3a93b0e0")) (pin "3" (uuid "fae8381c-ed64-4a46-be02-33edc1864850")) (pin "4" (uuid "7df42a52-5028-4e10-bfb1-f345da6572b9")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "LED3") (unit 1)))))
+(symbol (lib_id "power:GND") (at 124.46 312.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "e2f9b4b7-14c3-465d-aa92-606b79ff4329")
+ (property "Reference" "#PWR104" (at 124.46 312.42 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 124.46 316.23 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 124.46 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 124.46 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 124.46 312.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "cd54bd43-c513-49c1-aa41-d2af5d5b84d6")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR104") (unit 1)))))
+(wire (pts (xy 124.46 297.18) (xy 124.46 284.48)) (stroke (width 0) (type default)) (uuid "37292f48-8abf-48d1-9411-b4ceb6f2a68f"))
+(symbol (lib_id "Device:C") (at 134.62 288.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d1fd623b-325e-4d88-b868-ccba45f9e022")
+ (property "Reference" "C39" (at 137.16 287.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100n" (at 137.16 289.56 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 134.62 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 134.62 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 134.62 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1525" (at 134.62 288.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "30f0f281-6f31-4c05-9071-b951050bef29")) (pin "2" (uuid "1923842d-d5b0-4c1e-8aea-616ab15511b3")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C39") (unit 1)))))
+(symbol (lib_id "power:GND") (at 134.62 292.10 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "f26c0408-0c52-4b6b-95db-6fa8a7dde5ce")
+ (property "Reference" "#PWR105" (at 134.62 292.10 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 134.62 295.91 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 134.62 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 134.62 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 134.62 292.10 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "ebe9df2f-963c-41f5-bc49-41d21f75a135")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR105") (unit 1)))))
+(wire (pts (xy 124.46 284.48) (xy 134.62 284.48)) (stroke (width 0) (type default)) (uuid "4a49fbb7-2296-476a-bec1-37e985f60fda"))
+(junction (at 124.46 284.48) (diameter 0) (color 0 0 0 0) (uuid "cfaad9df-a1d7-4a93-9438-0dedfa495a22"))
+(wire (pts (xy 132.08 304.80) (xy 147.32 304.80)) (stroke (width 0) (type default)) (uuid "1d26358b-c714-428e-ad69-243414ca6af2"))
+(wire (pts (xy 104.14 284.48) (xy 124.46 284.48)) (stroke (width 0) (type default)) (uuid "382b2fc7-e026-4509-902c-fc116ade3dd6"))
+(symbol (lib_id "LED:WS2812B") (at 154.94 304.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ad95691d-2443-4e55-a7c6-3136faf52c75")
+ (property "Reference" "LED4" (at 157.48 294.64 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "WS2812B-Mini" (at 157.48 314.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm" (at 154.94 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 154.94 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 154.94 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C527089" (at 154.94 304.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "39135286-4716-4f39-a8b5-448afb2b6f4f")) (pin "2" (uuid "6716c192-2729-43d5-87cd-9035d518cc26")) (pin "3" (uuid "a1d3a98b-65ec-4420-9417-98c6ebf2381b")) (pin "4" (uuid "4571ae1f-76c9-470a-8f3d-e9ec1684af5f")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "LED4") (unit 1)))))
+(symbol (lib_id "power:GND") (at 154.94 312.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "ab6344c8-7616-4f88-ae51-29da72ea8f67")
+ (property "Reference" "#PWR106" (at 154.94 312.42 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 154.94 316.23 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 154.94 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 154.94 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 154.94 312.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "69dd4c00-4246-48da-8543-1dd1894f683a")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR106") (unit 1)))))
+(wire (pts (xy 154.94 297.18) (xy 154.94 284.48)) (stroke (width 0) (type default)) (uuid "30017342-72b9-4714-9b57-9ab6e31a49c0"))
+(symbol (lib_id "Device:C") (at 165.10 288.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e790384e-864a-4dd2-8dad-36d32e4da4f1")
+ (property "Reference" "C40" (at 167.64 287.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100n" (at 167.64 289.56 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 165.10 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 165.10 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 165.10 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1525" (at 165.10 288.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "3af0f451-7384-49fa-82c0-1fbfa7ec3bfa")) (pin "2" (uuid "7e3641d8-259b-4194-a463-c9b47a4d06d6")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C40") (unit 1)))))
+(symbol (lib_id "power:GND") (at 165.10 292.10 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "fb622e79-11c6-48c7-8d09-22a3b3482275")
+ (property "Reference" "#PWR107" (at 165.10 292.10 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 165.10 295.91 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 165.10 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 165.10 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 165.10 292.10 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "10e6b1bb-c3d2-4c1d-9544-934ca0006aed")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR107") (unit 1)))))
+(wire (pts (xy 154.94 284.48) (xy 165.10 284.48)) (stroke (width 0) (type default)) (uuid "5dc8fb0e-da72-4a02-9144-ed93091c0fa8"))
+(junction (at 154.94 284.48) (diameter 0) (color 0 0 0 0) (uuid "49179b5c-a64b-41a1-ad74-ee6a2ffbc9bd"))
+(wire (pts (xy 162.56 304.80) (xy 177.80 304.80)) (stroke (width 0) (type default)) (uuid "7a522c15-9eda-43a6-bd63-d8ab87f37551"))
+(wire (pts (xy 134.62 284.48) (xy 154.94 284.48)) (stroke (width 0) (type default)) (uuid "0b74f8be-b6e5-4c07-a591-b78f82ad342d"))
+(symbol (lib_id "LED:WS2812B") (at 185.42 304.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7301f337-a618-4069-bd08-08a368223746")
+ (property "Reference" "LED5" (at 187.96 294.64 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "WS2812B-Mini" (at 187.96 314.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm" (at 185.42 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 185.42 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 185.42 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C527089" (at 185.42 304.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "63b6db89-7dfb-454d-8f30-2df06fcbf66d")) (pin "2" (uuid "69fce2c7-3d64-40af-abd7-e867f421b514")) (pin "3" (uuid "f2ab6753-35cb-4500-80b1-e46816c9e920")) (pin "4" (uuid "0fba4223-294d-4f42-9a07-eb0d1fbae997")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "LED5") (unit 1)))))
+(symbol (lib_id "power:GND") (at 185.42 312.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "6642c94d-9ee7-4a4b-878f-dc3a17939caa")
+ (property "Reference" "#PWR108" (at 185.42 312.42 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 185.42 316.23 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 185.42 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 185.42 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 185.42 312.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "48b2eb6a-4939-4e8a-9212-5c8fa8e04cfc")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR108") (unit 1)))))
+(wire (pts (xy 185.42 297.18) (xy 185.42 284.48)) (stroke (width 0) (type default)) (uuid "feb8db5c-3212-4a2a-b93c-c55e39d90bc7"))
+(symbol (lib_id "Device:C") (at 195.58 288.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6bc8c439-87fc-4a03-b080-4481ad6c4829")
+ (property "Reference" "C41" (at 198.12 287.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100n" (at 198.12 289.56 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 195.58 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 195.58 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 195.58 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1525" (at 195.58 288.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "0e9ee7a0-e6d4-43be-96b5-7b74844d4f2d")) (pin "2" (uuid "721f4162-446d-4b6e-be68-051019b91379")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C41") (unit 1)))))
+(symbol (lib_id "power:GND") (at 195.58 292.10 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "37297deb-bad7-4c18-9bee-0f8be66cfd59")
+ (property "Reference" "#PWR109" (at 195.58 292.10 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 195.58 295.91 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 195.58 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 195.58 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 195.58 292.10 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "afebbfa9-d64d-44e0-ba75-3be7a2a4d26f")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR109") (unit 1)))))
+(wire (pts (xy 185.42 284.48) (xy 195.58 284.48)) (stroke (width 0) (type default)) (uuid "d3bfc20f-9385-4194-818a-80c6aa84418b"))
+(junction (at 185.42 284.48) (diameter 0) (color 0 0 0 0) (uuid "0f6a4e9d-8d08-442d-a312-9b381e6296b0"))
+(wire (pts (xy 193.04 304.80) (xy 208.28 304.80)) (stroke (width 0) (type default)) (uuid "def57a3e-6408-4a54-b3a1-e466bc4d41f8"))
+(wire (pts (xy 165.10 284.48) (xy 185.42 284.48)) (stroke (width 0) (type default)) (uuid "d66a94a9-8544-4c5d-b946-923b04630a89"))
+(symbol (lib_id "LED:WS2812B") (at 215.90 304.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c65eb485-348e-4ec9-a863-b1a81e388e1f")
+ (property "Reference" "LED6" (at 218.44 294.64 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "WS2812B-Mini" (at 218.44 314.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm" (at 215.90 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 215.90 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 215.90 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C527089" (at 215.90 304.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "1ab997e4-ac92-4cfd-a609-8f23b6803ec9")) (pin "2" (uuid "774da194-bb54-42eb-8eda-f6aa0215297b")) (pin "3" (uuid "d8dc1e46-a8b1-4311-bc97-9bf9b3b81602")) (pin "4" (uuid "359e383e-2370-456d-ac6c-302e420c5583")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "LED6") (unit 1)))))
+(symbol (lib_id "power:GND") (at 215.90 312.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "9fb03cd0-cdb6-48c1-9879-3312b7030ef7")
+ (property "Reference" "#PWR110" (at 215.90 312.42 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 215.90 316.23 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 215.90 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 215.90 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 215.90 312.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "091a77a7-3bdd-4c2a-8c49-ab9d549c041d")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR110") (unit 1)))))
+(wire (pts (xy 215.90 297.18) (xy 215.90 284.48)) (stroke (width 0) (type default)) (uuid "892dcb39-9dfb-4f88-b591-de8f774e74ff"))
+(symbol (lib_id "Device:C") (at 226.06 288.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e1fda7da-15de-47fd-bdff-22a486112e44")
+ (property "Reference" "C42" (at 228.60 287.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100n" (at 228.60 289.56 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 226.06 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 226.06 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 226.06 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1525" (at 226.06 288.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "a1eeb050-389e-4bc6-aabc-d0b6aa51f725")) (pin "2" (uuid "37314e4a-1a97-44d4-8e71-783f66b341d3")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C42") (unit 1)))))
+(symbol (lib_id "power:GND") (at 226.06 292.10 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "c98e2d43-8c91-4956-960a-33028ea53685")
+ (property "Reference" "#PWR111" (at 226.06 292.10 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 226.06 295.91 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 226.06 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 226.06 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 226.06 292.10 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "76351f07-4fa7-431d-bc79-9333d45437cf")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR111") (unit 1)))))
+(wire (pts (xy 215.90 284.48) (xy 226.06 284.48)) (stroke (width 0) (type default)) (uuid "65b4bcd1-667d-4152-89cf-ce7e5456cc69"))
+(junction (at 215.90 284.48) (diameter 0) (color 0 0 0 0) (uuid "d0b4f83f-7f76-4676-8077-71848d327e16"))
+(wire (pts (xy 223.52 304.80) (xy 238.76 304.80)) (stroke (width 0) (type default)) (uuid "2ae4bf60-9e3f-439f-bbfc-6d48d751a0d8"))
+(wire (pts (xy 195.58 284.48) (xy 215.90 284.48)) (stroke (width 0) (type default)) (uuid "531ad5fa-b217-4647-8b70-bc79cdd0de47"))
+(symbol (lib_id "LED:WS2812B") (at 246.38 304.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "453e94a4-240d-46d1-8d5e-ff903286ea72")
+ (property "Reference" "LED7" (at 248.92 294.64 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "WS2812B-Mini" (at 248.92 314.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm" (at 246.38 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 246.38 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 246.38 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C527089" (at 246.38 304.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "5cc091b1-5119-41fa-8141-38c70fe9b28e")) (pin "2" (uuid "778fa353-2374-4412-936e-9f487660e46f")) (pin "3" (uuid "73f2161a-07da-4fa6-be97-7d76555a10b3")) (pin "4" (uuid "30fbb223-fad9-4159-a404-12f211035a1b")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "LED7") (unit 1)))))
+(symbol (lib_id "power:GND") (at 246.38 312.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "656aeed1-254a-46b5-a94c-98ea2d9388f8")
+ (property "Reference" "#PWR112" (at 246.38 312.42 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 246.38 316.23 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 246.38 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 246.38 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 246.38 312.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "80fcde49-c525-4f8a-927d-948a24730aa9")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR112") (unit 1)))))
+(wire (pts (xy 246.38 297.18) (xy 246.38 284.48)) (stroke (width 0) (type default)) (uuid "5a73d63d-1adf-447c-b467-2737a2a89bc9"))
+(symbol (lib_id "Device:C") (at 256.54 288.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0cce9f7c-c58f-4370-a705-9b9221c53e77")
+ (property "Reference" "C43" (at 259.08 287.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100n" (at 259.08 289.56 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 256.54 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 256.54 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 256.54 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1525" (at 256.54 288.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "910ada74-fcb9-439b-a1ef-157efaa9181b")) (pin "2" (uuid "6012321c-f0eb-4ebd-88ff-69a78fda03d6")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C43") (unit 1)))))
+(symbol (lib_id "power:GND") (at 256.54 292.10 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "40a4dccd-48da-46dc-b3d2-9f7fa9c47907")
+ (property "Reference" "#PWR113" (at 256.54 292.10 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 256.54 295.91 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 256.54 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 256.54 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 256.54 292.10 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "79b9a241-e408-4525-ba98-1d03c3d446d9")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR113") (unit 1)))))
+(wire (pts (xy 246.38 284.48) (xy 256.54 284.48)) (stroke (width 0) (type default)) (uuid "c1d6b301-daf5-4921-bcf0-25daced68d08"))
+(junction (at 246.38 284.48) (diameter 0) (color 0 0 0 0) (uuid "d92974b3-6add-4e30-97b8-3a7f14ac7403"))
+(wire (pts (xy 254.00 304.80) (xy 269.24 304.80)) (stroke (width 0) (type default)) (uuid "d21357f1-4d23-48b9-95c1-ce78b4ba416c"))
+(wire (pts (xy 226.06 284.48) (xy 246.38 284.48)) (stroke (width 0) (type default)) (uuid "64dfc0ee-b27b-4a4f-b250-670124394201"))
+(symbol (lib_id "LED:WS2812B") (at 276.86 304.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "50840979-41df-41ed-9ef6-9e12a1bdd849")
+ (property "Reference" "LED8" (at 279.40 294.64 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "WS2812B-Mini" (at 279.40 314.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm" (at 276.86 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 276.86 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 276.86 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C527089" (at 276.86 304.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "0ab103fd-9930-4add-be79-bf70d57caa10")) (pin "2" (uuid "4ad31c53-05dd-4f43-b591-e7f289d31b3d")) (pin "3" (uuid "81c82f9f-b9d7-4d67-95ce-55cc615b074d")) (pin "4" (uuid "7f8bf742-6462-4379-89c3-faef669873b3")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "LED8") (unit 1)))))
+(symbol (lib_id "power:GND") (at 276.86 312.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "7624aeff-d88f-4fc9-99a6-f46dab109360")
+ (property "Reference" "#PWR114" (at 276.86 312.42 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 276.86 316.23 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 276.86 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 276.86 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 276.86 312.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "668c4b01-62be-42b0-be2e-e9966551ff36")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR114") (unit 1)))))
+(wire (pts (xy 276.86 297.18) (xy 276.86 284.48)) (stroke (width 0) (type default)) (uuid "9d1d4214-31d7-4801-868d-fad7595e9b7d"))
+(symbol (lib_id "Device:C") (at 287.02 288.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9b9b3ed9-3cfe-4b00-ad67-0bad84cf01f7")
+ (property "Reference" "C44" (at 289.56 287.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100n" (at 289.56 289.56 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 287.02 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 287.02 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 287.02 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1525" (at 287.02 288.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "e144e84e-8cc2-41b2-ac1f-4db5f899bbd7")) (pin "2" (uuid "41c04cd1-6177-4c2b-a2d3-47d38527c173")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C44") (unit 1)))))
+(symbol (lib_id "power:GND") (at 287.02 292.10 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "d199a566-3f09-4b62-9282-ca0279f93861")
+ (property "Reference" "#PWR115" (at 287.02 292.10 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 287.02 295.91 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 287.02 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 287.02 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 287.02 292.10 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "2540c545-f00d-4964-83f6-80a5862f3ad9")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR115") (unit 1)))))
+(wire (pts (xy 276.86 284.48) (xy 287.02 284.48)) (stroke (width 0) (type default)) (uuid "412805db-bef8-4508-a9d4-63254860a0c2"))
+(junction (at 276.86 284.48) (diameter 0) (color 0 0 0 0) (uuid "da92f280-8027-4ec9-87db-ffe7ac156651"))
+(wire (pts (xy 284.48 304.80) (xy 299.72 304.80)) (stroke (width 0) (type default)) (uuid "2228835e-9778-4625-819e-31d0d5bf45c2"))
+(wire (pts (xy 256.54 284.48) (xy 276.86 284.48)) (stroke (width 0) (type default)) (uuid "6da9612b-719e-4eda-86de-aa27ed6bb857"))
+(symbol (lib_id "LED:WS2812B") (at 307.34 304.80 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6a6639fa-f91c-43a6-8682-7ed99f3184b2")
+ (property "Reference" "LED9" (at 309.88 294.64 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "WS2812B-Mini" (at 309.88 314.96 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "LED_SMD:LED_WS2812B-Mini_PLCC4_3.5x3.5mm" (at 307.34 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 307.34 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 307.34 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C527089" (at 307.34 304.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "563a5aa1-a062-478c-9370-991d31862444")) (pin "2" (uuid "9395de15-eeed-460b-8168-ca938a985811")) (pin "3" (uuid "e410ebbf-f81b-4152-b86e-14f25e13dce9")) (pin "4" (uuid "b813a894-9b99-4e13-a62e-8f4bda223690")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "LED9") (unit 1)))))
+(symbol (lib_id "power:GND") (at 307.34 312.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "4914db88-d840-4433-bc3a-d2c6bc38207a")
+ (property "Reference" "#PWR116" (at 307.34 312.42 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 307.34 316.23 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 307.34 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 307.34 312.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 307.34 312.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "071dd4fa-fc12-4c4f-8444-352f92f8fdfc")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR116") (unit 1)))))
+(wire (pts (xy 307.34 297.18) (xy 307.34 284.48)) (stroke (width 0) (type default)) (uuid "4fb2fe16-13f7-4695-ab75-216bf2b47367"))
+(symbol (lib_id "Device:C") (at 317.50 288.29 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9672eb89-9896-41b6-85eb-a83aa52c1b71")
+ (property "Reference" "C45" (at 320.04 287.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "100n" (at 320.04 289.56 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 317.50 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 317.50 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 317.50 288.29 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1525" (at 317.50 288.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "922725d7-d98d-45fd-a85e-9b8768cf6610")) (pin "2" (uuid "9fe595b7-4b27-4581-b37c-9cfa55870b8e")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "C45") (unit 1)))))
+(symbol (lib_id "power:GND") (at 317.50 292.10 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "52194259-e3db-4b59-a5ac-cd1c2f7adcb2")
+ (property "Reference" "#PWR117" (at 317.50 292.10 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "GND" (at 317.50 295.91 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 317.50 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 317.50 292.10 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 317.50 292.10 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "3f577c61-b66b-40ee-934d-2f8fefa5b215")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR117") (unit 1)))))
+(wire (pts (xy 307.34 284.48) (xy 317.50 284.48)) (stroke (width 0) (type default)) (uuid "12f6fedc-1355-4a14-b547-1a990f02c2c6"))
+(junction (at 307.34 284.48) (diameter 0) (color 0 0 0 0) (uuid "a59c06ac-bdee-47b2-bf95-ee351e369e39"))
+(wire (pts (xy 287.02 284.48) (xy 307.34 284.48)) (stroke (width 0) (type default)) (uuid "abdcd9e0-6a1b-4911-b63f-e054d379ea45"))
+(symbol (lib_id "power:+5V") (at 93.98 284.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "cf967895-3ac0-4eb1-b542-567a97e071bd")
+ (property "Reference" "#PWR118" (at 93.98 284.48 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "+5V" (at 93.98 280.67 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 93.98 284.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 93.98 284.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 93.98 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "b08d97d1-b3fb-4fc1-a558-5c1bed81fc48")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR118") (unit 1)))))
+(symbol (lib_id "Device:D") (at 53.34 284.48 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8f2574ad-40af-4be6-ad72-283fdb13a607")
+ (property "Reference" "D4" (at 53.34 281.94 0) (effects (font (size 1.27 1.27)) (justify bottom))) (property "Value" "1N4148W" (at 53.34 287.02 0) (effects (font (size 1.27 1.27)) (justify top))) (property "Footprint" "Diode_SMD:D_SOD-123" (at 53.34 284.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 53.34 284.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 53.34 284.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C81598" (at 53.34 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "337d34fc-9358-4f88-bf8c-4d67935e02a5")) (pin "2" (uuid "459ffbe6-7de8-469f-afb1-3b9553e03aa2")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "D4") (unit 1)))))
+(wire (pts (xy 57.15 284.48) (xy 63.50 284.48)) (stroke (width 0) (type default)) (uuid "3d9482cd-40c4-4e58-85e0-c8eeb6331e11"))
+(symbol (lib_id "power:+5V") (at 43.18 284.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "0983110e-f20e-4eed-bfe4-b00c501b8f75")
+ (property "Reference" "#PWR119" (at 43.18 284.48 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Value" "+5V" (at 43.18 280.67 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 43.18 284.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 43.18 284.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 43.18 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "91713367-cb46-4ec6-9999-f9d310ff5fd5")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR119") (unit 1)))))
+(symbol (lib_id "Device:R") (at 48.26 304.80 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fda0dc88-527c-4a1f-9b6e-2d866bc98a74")
+ (property "Reference" "R33" (at 48.26 302.26 90) (effects (font (size 1.27 1.27)) (justify bottom))) (property "Value" "100R" (at 48.26 307.34 90) (effects (font (size 1.27 1.27)) (justify top))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 48.26 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 48.26 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 48.26 304.80 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C25076" (at 48.26 304.80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "511b50b6-84aa-4763-b830-4a71043ae5f4")) (pin "2" (uuid "ff451d83-a3a9-4d9b-878e-ee3c581cc8ba")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "R33") (unit 1)))))
+(wire (pts (xy 52.07 304.80) (xy 55.88 304.80)) (stroke (width 0) (type default)) (uuid "76f62265-ee74-48bd-9d4e-dbf4f28f20d3"))
+(wire (pts (xy 39.37 304.80) (xy 44.45 304.80)) (stroke (width 0) (type default)) (uuid "65da35d6-9a67-42dd-9d55-f7a350d82a62"))
+(label "LED_DIN" (at 39.37 304.80 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "edefa41a-68bd-44d7-b6cd-36665128f1bc"))
+(text "LEDs" (exclude_from_sim no) (at 13.97 270.51 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left bottom)) (uuid "ef4a4634-f475-4aa9-9c2d-ac30b058e133"))
+(text "D4 drops LED1's supply to about 4.3 V so it reads the ESP32's 3.3 V data" (exclude_from_sim no) (at 13.97 325.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "64bf5e19-90fb-4893-bcee-636ab6fd8cae"))
+(label "LCD_RST" (at 60.96 119.38 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4e677950-7b28-43bf-aa0d-23efbcc922bf"))
+(no_connect (at 314.96 304.80) (uuid "cac35c8f-3eea-4ba1-b254-a45dedcc0442"))
+(symbol (lib_id "power:PWR_FLAG") (at 63.50 284.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "62efec2c-e459-4d43-aa4d-438b51fe54e7")
+ (property "Reference" "#FLG36" (at 63.50 282.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Value" "PWR_FLAG" (at 63.50 280.67 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 63.50 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "" (at 63.50 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Description" "" (at 63.50 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "0873d049-f279-485d-ab00-dbabae1077fc")) (instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#FLG36") (unit 1)))))
+(wire (pts (xy 43.18 284.48) (xy 49.53 284.48)) (stroke (width 0) (type default)) (uuid "7a6a37ca-02b2-46df-84d8-279ad46d7644"))
+(sheet_instances
 		(path "/"
 			(page "1")
 		)
