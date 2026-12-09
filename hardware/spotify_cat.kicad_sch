@@ -10,6 +10,214 @@
 		(comment 1 "esp32-s3 player, max98357a mono, 16x9 led matrix, microsd, st7789")
 	)
 	(lib_symbols
+(symbol "cat:SKRHABE010"
+    (in_bom yes)
+    (on_board yes)
+    (property
+      "Reference"
+      "SW"
+      (id 0)
+      (at 0 12.70 0)
+      (effects (font (size 1.27 1.27) ) )
+    )
+    (property
+      "Value"
+      "SKRHABE010"
+      (id 1)
+      (at 0 -12.70 0)
+      (effects (font (size 1.27 1.27) ) )
+    )
+    (property
+      "Footprint"
+      "skrh:SW-SMD_SKRHABE010"
+      (id 2)
+      (at 0 -15.24 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    )
+    (property
+      "Datasheet"
+      "https://lcsc.com/product-detail/5-way-Tactile-Switchs_ALPS_SKRHABE010_SKRHABE010_C139794.html"
+      (id 3)
+      (at 0 -17.78 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    )
+    (property
+      "Manufacturer"
+      "ALPSALPINE(阿尔卑斯阿尔派)"
+      (id 4)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    )
+    (property
+      "MPN"
+      "SKRHABE010"
+      (id 5)
+      (at 0 -22.86 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    )
+    (property
+      "LCSC Part"
+      "C139794"
+      (id 6)
+      (at 0 -25.40 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    )
+    (property
+      "ki_keywords"
+      "Multi-Directional Switches"
+      (id 8)
+      (at 0 -27.94 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    )
+    (symbol "SKRHABE010_0_1"
+      (circle
+        (center 1.02 0.76)
+        (radius 0.25)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (circle
+        (center -1.27 0.76)
+        (radius 0.25)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (circle
+        (center -4.06 -0.00)
+        (radius 0.25)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (circle
+        (center -2.54 -0.00)
+        (radius 0.25)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (circle
+        (center 0.00 -0.00)
+        (radius 0.25)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (circle
+        (center 1.02 -0.76)
+        (radius 0.25)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (circle
+        (center -1.27 -0.76)
+        (radius 0.25)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -5.08 2.54) (xy -3.05 2.54) (xy -1.52 1.02)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 5.08 2.54) (xy 2.79 2.54) (xy 1.27 1.02)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -5.08 -0.00) (xy -4.32 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -2.54 0.25) (xy -4.06 1.02)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -2.29 -0.00) (xy 5.08 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 0.25) (xy -1.02 1.52)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -5.08 -2.54) (xy -3.05 -2.54) (xy -1.52 -1.02)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 5.08 -2.54) (xy 2.79 -2.54) (xy 1.27 -1.02)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -10.16 2.54 0)
+        (length 5.08)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -10.16 -0.00 0)
+        (length 5.08)
+        (name "CEN" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -10.16 -2.54 0)
+        (length 5.08)
+        (name "C" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 10.16 2.54 180)
+        (length 5.08)
+        (name "D" (effects (font (size 1.27 1.27))))
+        (number "4" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 10.16 -0.00 180)
+        (length 5.08)
+        (name "COM" (effects (font (size 1.27 1.27))))
+        (number "5" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 10.16 -2.54 180)
+        (length 5.08)
+        (name "B" (effects (font (size 1.27 1.27))))
+        (number "6" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 0.00 7.62 270)
+        (length 5.08)
+        (name "7" (effects (font (size 1.27 1.27))))
+        (number "7" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 0.00 -7.62 90)
+        (length 5.08)
+        (name "8" (effects (font (size 1.27 1.27))))
+        (number "8" (effects (font (size 1.27 1.27))))
+      )
+    )
+  )
 		(symbol "Audio:MAX98357A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -9821,9 +10029,15 @@
 		(at 523.24 114.3)
 		(uuid "6a6313e6-a6aa-42b5-9d03-74a4beca99bc")
 	)
-	(no_connect
-		(at 104.14 157.48)
-		(uuid "6b0bab61-cbca-4d73-a320-73f5a2fd2736")
+	(label "KEY_UP"
+		(at 104.14 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63e8374c-75d8-464c-85a5-4830bd782d1b")
 	)
 	(no_connect
 		(at 342.9 30.48)
@@ -9849,9 +10063,15 @@
 		(at 233.68 50.8)
 		(uuid "8e43f4b7-74dd-4518-b550-b5b4048933f8")
 	)
-	(no_connect
-		(at 99.06 170.18)
-		(uuid "911ed2b0-03ac-4931-a14a-a256f77f68d5")
+	(label "KEY_DOWN"
+		(at 99.06 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c7e85fe6-a78e-4480-a83d-68a1e8b616eb")
 	)
 	(no_connect
 		(at 561.34 91.44)
@@ -10933,16 +11153,7 @@
 		)
 		(uuid "5db77b9a-f326-45a9-b606-429b7396da39")
 	)
-	(wire
-		(pts
-			(xy 62.23 226.06) (xy 62.23 238.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5db89b92-4d2e-4201-a379-e2b24b115a51")
-	)
+	
 	(wire
 		(pts
 			(xy 154.94 284.48) (xy 165.1 284.48)
@@ -30017,7 +30228,19 @@
 			)
 		)
 	)
-	(sheet_instances
+	(symbol (lib_id "cat:SKRHABE010") (at 50.8 203.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c6fbc232-6d7c-432a-8aa7-da1270c54e3e")(property "Reference" "SW9" (at 50.8 193.2 0) (effects (font (size 1.27 1.27))))(property "Value" "SKRHABE010 joystick" (at 50.8 213.2 0) (effects (font (size 1.27 1.27))))(property "Footprint" "cat:SW_Alps_SKRHABE010" (at 50.8 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "5-way navigation switch" (at 50.8 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "634aeb0a-04a4-4a95-aa69-e27e7eed311b"))(pin "2" (uuid "8bba7f67-832b-4ba2-b54e-4302924fbb2f"))(pin "3" (uuid "7422cda9-2e8a-447b-8ac3-db45f04e53de"))(pin "4" (uuid "9f29e416-c3fd-4620-8399-b2bb06cdf24d"))(pin "5" (uuid "bafb28cf-bff6-4c67-814b-9d0b6e27f97c"))(pin "6" (uuid "ce6febce-7a74-49d1-84bd-295f89442e2f"))(pin "7" (uuid "05aaddf4-2ea4-4270-b0e6-3a4ac4132caa"))(pin "8" (uuid "0d13b1c7-5cd9-406e-8ae5-44e08942d066"))(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "SW9") (unit 1)))))
+(label "KEY_UP" (at 40.64 200.66 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "86abb78a-3f5b-4ed1-a3af-6f4c76f85454"))
+(label "KEY_PLAY" (at 40.64 203.20 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bdc2d9b8-e7cc-4808-8778-9c2dc1d0d49d"))
+(label "KEY_DOWN" (at 40.64 205.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "df4553ae-5996-4ff2-a966-d7093122189a"))
+(label "KEY_LEFT" (at 60.96 200.66 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "47ddb3fc-aaa6-4f3f-b2b9-b3563ec00597"))
+(label "KEY_RIGHT" (at 60.96 205.74 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "317677e2-b637-4bdf-9ba5-ebcfb2d2a402"))
+(symbol (lib_id "power:GND") (at 60.96 203.20 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "969ec550-2120-4e94-860f-5d05091c83fa")(property "Reference" "#PWR095003" (at 60.959999999999994 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 60.959999999999994 206.2 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 60.959999999999994 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 60.959999999999994 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 60.959999999999994 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "1b7b9728-6e38-45b9-8a3e-85900fb8041e"))(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR095003") (unit 1)))))
+(symbol (lib_id "power:GND") (at 50.80 210.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8f4b0d9c-2298-4bab-8f59-d8eeaf7e9023")(property "Reference" "#PWR095000" (at 50.8 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 50.8 213.82 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 50.8 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 50.8 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "07fd41de-ef34-4380-8743-b5b81ab93ad8"))(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR095000") (unit 1)))))
+(wire (pts (xy 50.8 195.57999999999998) (xy 55.879999999999995 195.57999999999998)) (stroke (width 0) (type default)) (uuid "777f62eb-3f0f-48d6-ae14-44ffce777daf"))
+(wire (pts (xy 55.879999999999995 195.57999999999998) (xy 55.879999999999995 203.2)) (stroke (width 0) (type default)) (uuid "3dd1b578-af7a-4c5e-b73d-2b2d57235892"))
+(wire (pts (xy 55.879999999999995 203.2) (xy 60.959999999999994 203.2)) (stroke (width 0) (type default)) (uuid "ea6ff63c-2606-43eb-a4be-9cf2d9427252"))
+(junction (at 55.879999999999995 203.2) (diameter 0) (color 0 0 0 0) (uuid "0152bd16-395b-45e7-a897-91c7d55cd86b"))
+(sheet_instances
 		(path "/"
 			(page "1")
 		)
