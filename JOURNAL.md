@@ -224,3 +224,26 @@ The matrix went where the USB power parts were so I had to move those then I cha
 ![matrix routing](images/matrix_routing.png)
 
 **Total time spent: 3h**
+
+## December 9, 2026: upgrade to 4 layer board to finish routing
+
+When I was searching about charlieplexing my LEDs, my untrusty friend google ai overview told me to use a 4-layer board for that many leds. Unfortunately I did not listen because I didn't want to go through the hassle. However, trying to route the remaining parts, I realized google ai overview is infinitely more wise than I am and switched to a 4 layer board to finish the routing.
+
+In1 is a solid ground plane and In2 is a 5V plane that I also run signals through when there isn't room on the outside layers. The SD lines were the hardest part since the card slot ended up boxed in by a loop of traces on the inner layer, so they had to be routed between layers to get across it. The USB-C CC1 pin and the SD pull up were too tight to get out of normally, so I gave them short stubs and a via.
+
+Some of the new traces cut ground pads off from the pour, so I added short stubs and vias to connect them to ground
+
+Components changed:
+
+- Display and microSD: SPI, SD and LCD control lines
+- Audio: I2S to the amp and DAC
+- Controls: keys, knob and joystick
+- USB-C power: moved components, CC, VBUS and D+/D- lines
+- Power rails: +3V3 and +5V, VBAT, battery and the power switch
+- Matrix driver: I2C and +5V to the IS31FL3731
+
+![4 layer routing](images/4layer_routing.png)
+
+![4 layer routing flipped](images/4layer_routing_flipped.png)
+
+**Total time spent: 3h 30m**
