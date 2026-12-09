@@ -13,7 +13,7 @@ I drew a sketch of my vision for the speaker/ spotify player, researched the par
 ![rough layout sketch](images/layout_sketch.png)
 ![how it works](images/how_it_works.png)
 
-**Total time spent: 2h 30m**
+**Total time spent: 2h**
 
 ## December 2, 2026: Reconceptualized project idea
 
@@ -33,7 +33,7 @@ Redesigns:
 ![back](images/cat_back.png)
 ![how it works, cat version](images/cat_chart.png)
 
-**Total time spent: 2h**
+**Total time spent: 1h 30m**
 
 ## December 3, 2026: Started the schematic
 
@@ -48,7 +48,7 @@ Next one I need to add ESD protection, battery level, a charge LED and SD pull u
 
 ![schematic v1](images/schematic_initial.png)
 
-**Total time spent: 4h**
+**Total time spent: 3h**
 
 ## December 3, 2026: Schematic update
 
@@ -60,21 +60,23 @@ I also cleaned up and organized the schematic to finish it up so I can start on 
 
 ![schematic v2](hardware/spotify_cat.png)
 
-**Total time spent: 4h**
+**Total time spent: 2h**
 
-## December 3, 2026: Set up PCB and board outline
+## December 4, 2026: Set up PCB and board outline
 
 I imported the schematic parts to the pcb editor to start making the board and set down the main components like the keys, knob, screen header and ESP32 in place. I drew the outline of the board based on pusheen!!
 
 ![board v1](images/board.png)
 
-**Total time spent: 2h 30m**
+**Total time spent: 1h 30m**
 
 ## December 4, 2026: Placed the rest of the board
 
 I added the rest of the board, putting most of the power circuitry and both amps under the screen next to the ESP32. I put the USB protection, SD pull-ups, knob capacitors, charge LED and reset and boot buttons on the front, and moved the battery and speaker plugs to the back. After this I can route the power and signal traces.
 
 ![](https://fabricate.hackclub-assets.com/fbed2c9e959e6a9be74567500d70d240070f02e8a5551fda471ce551d71251ce/image-png/image.png)
+
+**Total time spent: 1h**
 
 ## December 4, 2026: Set routing rules and routed the boost converter
 
@@ -86,7 +88,7 @@ I started routing the boost converter power paths since it has the shortest path
 
 ![boost converter routing](images/board_routing.png)
 
-**Total time spent: 2h**
+**Total time spent: 1h**
 
 ## December 6, 2026: Continued routing
 
@@ -163,7 +165,7 @@ I routed the power path from the battery through the switch to the regulators. T
 
 ![power routing](images/power_routing.png)
 
-**Total time spent: 1h 30m**
+**Total time spent: 1h**
 
 ## December 7, 2026: Finished routing! buttons and encoder
 
@@ -187,7 +189,7 @@ I also decided to add LEDs, but I was out of ESP32 pins so I got rid of the scre
 
 ## December 8, 2026: Moved components to the back and re-routed
 
-Moving all the parts to the back broke a whole ton of traces so I had to reroute a lot from the front to back. The ESP32 fanout was the hardest part since the buses kept crossing each other, so I reassigned the GPIOs so each bus comes out of the module in the same order as where they're going (except USB D+/D-, IO0, EN and the strapping pins).
+Moving all the parts to the back broke a whole ton of traces so I had to reroute a lot from the front to back. Long session today but it was still faster than the first time. The ESP32 fanout was the hardest part since the buses kept crossing each other, so I reassigned the GPIOs so each bus comes out of the module in the same order as where they're going (except USB D+/D-, IO0, EN and the strapping pins).
 
 I also removed the pull ups R4 and R14 because they were boxed in by power traces (I'll add them in the firmware later) and I added another LED and routed them around the edge of the board!
 
@@ -197,7 +199,7 @@ After the routing I cleaned up the front since the face is exposed copper, moved
 
 ![rerouted board](images/rerouted.png)
 
-**Total time spent: 4h 30m**
+**Total time spent: 5h**
 
 ## December 9, 2026: LED Matrix and better speaker
 
@@ -211,4 +213,14 @@ I checked 2cm speakers I could plug into the board and realized I wouldn't want 
 
 ![matrix layout](images/matrix_layout.png)
 
-**Total time spent: 2h 30m**
+**Total time spent: 3h**
+
+## December 9, 2026: joystick and LED routing
+
+I added an Alps SKRHABE010 5 way switch next to the prev key and got rid of the two extra arrow keys so I didn't need any more ESP32 pins.
+
+The matrix went where the USB power parts were so I had to move those then I charlieplexed the IS31FL3731. Each LED column changes which line it uses partway down, which made it confusing at first but I turned all the LEDs sideways so each rows anode line could run straight across on the front and put via next to every cathode to put the columns on the back. The columns split where they switch lines, so half of it jogs over to the row below.
+
+![matrix routing](images/matrix_routing.png)
+
+**Total time spent: 3h**
