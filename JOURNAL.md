@@ -198,3 +198,17 @@ After the routing I cleaned up the front since the face is exposed copper, moved
 ![rerouted board](images/rerouted.png)
 
 **Total time spent: 4h 30m**
+
+## December 9, 2026: LED Matrix and better speaker
+
+I saw a cool LED matrix PCB someone posted and realized this would be cool to have with music too. I added an IS31FL3731 to run 144 LEDs. I have absolutely no space to fit all of this along with the cat face so I replaced the face with the matrix. The matrix is on the existing I2C bus, so it doesn't use any new ESP32 pins (I don't have anymore), and it runs off the 5V rail.
+
+I also replaced the up/down arrow key idea with a joystick controller instead as I realized thats much more compact and intuitive (not sure how I didn't think of that before).
+
+![matrix schematic](images/matrix_schematic.png)
+
+I checked 2cm speakers I could plug into the board and realized I wouldn't want to listen to music from any of them, so I replaced the speakers with a Tectonic TEBM28C10 speaker and added 1mm grille holes and moved the microSD slot, reset and boot buttons to the back
+
+![matrix layout](images/matrix_layout.png)
+
+**Total time spent: 2h 30m**
