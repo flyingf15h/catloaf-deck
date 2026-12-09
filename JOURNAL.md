@@ -184,3 +184,17 @@ I also decided to add LEDs, but I was out of ESP32 pins so I got rid of the scre
 ![leds schematic](images/leds_schematic.png)
 
 **Total time spent: 1h 30m**
+
+## December 8, 2026: Moved components to the back and re-routed
+
+Moving all the parts to the back broke a whole ton of traces so I had to reroute a lot from the front to back. The ESP32 fanout was the hardest part since the buses kept crossing each other, so I reassigned the GPIOs so each bus comes out of the module in the same order as where they're going (except USB D+/D-, IO0, EN and the strapping pins).
+
+I also removed the pull ups R4 and R14 because they were boxed in by power traces (I'll add them in the firmware later) and I added another LED and routed them around the edge of the board!
+
+![esp32 pin map](images/esp32_pinmap.png)
+
+After the routing I cleaned up the front since the face is exposed copper, moved the power switch line to the back, and poured ground on both layers with stitching vias
+
+![rerouted board](images/rerouted.png)
+
+**Total time spent: 4h 30m**
