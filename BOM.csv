@@ -1,0 +1,70 @@
+Section,Part,What it's for,Qty,Unit price (USD),Total (USD),Supplier,Supplier part #,Link,Soldered by,Notes
+Main board,,,,,,,,,,
+,ESP32-S3-WROOM-1-N8R2,"main chip, wifi + bluetooth",1,4.63,4.63,LCSC,C2913204,https://www.lcsc.com/product-detail/C2913204.html,JLC,8MB flash and 2MB PSRAM is plenty for this
+,TS-1187A button,reset and boot,2,0.021,0.04,LCSC,C318884,https://www.lcsc.com/product-detail/C318884.html,JLC,
+USB-C power + battery,,,,,,,,,,
+,USB-C port (HRO TYPE-C-31-M-12),charging and flashing,1,0.187,0.19,LCSC,C165948,https://www.lcsc.com/product-detail/C165948.html,me,top side
+,5.1kΩ resistor 0402,CC pull downs so chargers give 5V,2,0.001,0.00,LCSC,C25905,https://www.lcsc.com/product-detail/C25905.html,JLC,"replaced the FUSB302, the board only takes power now"
+,USBLC6-2SC6,ESD protection on the USB lines,1,0.178,0.18,LCSC,C7519,https://www.lcsc.com/product-detail/C7519.html,JLC,
+,TP4056,LiPo charger,1,0.183,0.18,LCSC,C16581,https://www.lcsc.com/product-detail/C16581.html,JLC,
+,green LED 0603,lights up when charged,1,0.005,0.01,LCSC,C965804,https://www.lcsc.com/product-detail/C965804.html,me,top side
+,DW01A,battery protection,1,0.053,0.05,LCSC,C351410,https://www.lcsc.com/product-detail/C351410.html,JLC,
+,HJ8205,battery protection MOSFETs,1,0.037,0.04,LCSC,C20069150,https://www.lcsc.com/product-detail/C20069150.html,JLC,same pinout as the FS8205A and cheaper to assemble
+,JST PH 2 pin,battery connector,1,0.04,0.04,LCSC,C173752,https://www.lcsc.com/product-detail/C173752.html,me,through hole so JLC can't place it
+,ME6211C33M5G,3.3V regulator,1,0.062,0.06,LCSC,C82942,https://www.lcsc.com/product-detail/C82942.html,JLC,
+,TPS61023DRL,5V boost for the amp and LEDs,1,0.237,0.24,LCSC,C919459,https://www.lcsc.com/product-detail/C919459.html,JLC,
+,1uH inductor 4x4mm,for the boost,1,0.06,0.06,LCSC,C52024144,https://www.lcsc.com/product-detail/C52024144.html,JLC,
+,200kΩ resistor 0402,boost feedback,1,0.001,0.00,LCSC,C25764,https://www.lcsc.com/product-detail/C25764.html,JLC,200k/27k sets 5.04V
+,27kΩ resistor 0402,boost feedback,1,0.001,0.00,LCSC,C25771,https://www.lcsc.com/product-detail/C25771.html,JLC,
+,470kΩ resistor 0402,,1,0.001,0.00,LCSC,C25790,https://www.lcsc.com/product-detail/C25790.html,JLC,
+,SS34,diode,1,0.035,0.04,LCSC,C8678,https://www.lcsc.com/product-detail/C8678.html,JLC,
+,AO3401A,P-MOSFET,2,0.102,0.20,LCSC,C15127,https://www.lcsc.com/product-detail/C15127.html,JLC,
+,MSK12C02 slide switch,power switch,1,0.062,0.06,LCSC,C431540,https://www.lcsc.com/product-detail/C431540.html,JLC,
+Audio,,,,,,,,,,
+,PCM5102A,DAC for the headphone jack,1,1.46,1.46,LCSC,C107671,https://www.lcsc.com/product-detail/C107671.html,JLC,
+,MAX98357A,speaker amp,1,1.33,1.33,LCSC,C910544,https://www.lcsc.com/product-detail/C910544.html,JLC,
+,CUI SJ1-3525N,3.5mm headphone jack,1,1.58,1.58,LCSC,C20182915,https://www.lcsc.com/product-detail/C20182915.html,me,LCSC only has ~170
+,Molex PicoBlade 53261-0271,speaker connector,1,0.148,0.15,LCSC,C177225,https://www.lcsc.com/product-detail/C177225.html,JLC,
+,100uF 16V electrolytic,bulk cap for the amp,1,0.046,0.05,LCSC,C2904878,https://www.lcsc.com/product-detail/C2904878.html,JLC,
+LED matrix,,,,,,,,,,
+,IS31FL3731,drives the LED matrix,1,1.38,1.38,LCSC,C191206,https://www.lcsc.com/product-detail/C191206.html,JLC,
+,purple LED 0603,matrix LEDs (12 x 7),84,0.0111,0.93,LCSC,C51933300,https://www.lcsc.com/product-detail/C51933300.html,me,top side
+Screen + storage,,,,,,,,,,
+,1x8 female header 2.54mm,screen plugs in here,1,0.234,0.23,LCSC,C5159938,https://www.lcsc.com/product-detail/C5159938.html,me,
+,Hirose DM3AT microSD slot,music storage,1,1.40,1.40,LCSC,C114218,https://www.lcsc.com/product-detail/C114218.html,JLC,
+Controls,,,,,,,,,,
+,Kailh Choc hotswap socket,prev / next / play keys,1,2.50,2.50,Adafruit,5118,https://www.adafruit.com/product/5118,me,"10 pack, need 3"
+,Alps SKRHABE010,5 way joystick,1,0.777,0.78,LCSC,C139794,https://www.lcsc.com/product-detail/C139794.html,me,top side
+,EC11E encoder with push switch,volume knob,1,2.55,2.55,LCSC,C370986,https://www.lcsc.com/product-detail/C370986.html,me,
+Passives,,,,,,,,,,
+,100nF 0402,capacitor,10,0.004,0.04,LCSC,C1525,https://www.lcsc.com/product-detail/C1525.html,"JLC, 2 by me",C50 and C51 are on top
+,10uF 0805,capacitor,6,0.069,0.41,LCSC,C15850,https://www.lcsc.com/product-detail/C15850.html,JLC,
+,1uF 0402,capacitor,3,0.006,0.02,LCSC,C52923,https://www.lcsc.com/product-detail/C52923.html,"JLC, 1 by me",C52 is on top
+,22uF 0805,capacitor,4,0.238,0.95,LCSC,C45783,https://www.lcsc.com/product-detail/C45783.html,JLC,
+,10nF 0402,capacitor,2,0.004,0.01,LCSC,C15195,https://www.lcsc.com/product-detail/C15195.html,JLC,
+,2.2uF 0402,capacitor,3,0.005,0.01,LCSC,C12530,https://www.lcsc.com/product-detail/C12530.html,JLC,
+,2.2nF 0402,capacitor,2,0.003,0.01,LCSC,C1531,https://www.lcsc.com/product-detail/C1531.html,JLC,
+,2kΩ 0402,resistor,1,0.003,0.00,LCSC,C4109,https://www.lcsc.com/product-detail/C4109.html,JLC,
+,1kΩ 0402,resistor,2,0.004,0.01,LCSC,C11702,https://www.lcsc.com/product-detail/C11702.html,JLC,
+,100Ω 0402,resistor,1,0.001,0.00,LCSC,C25076,https://www.lcsc.com/product-detail/C25076.html,JLC,
+,100kΩ 0402,resistor,6,0.002,0.01,LCSC,C25741,https://www.lcsc.com/product-detail/C25741.html,"JLC, 1 by me",R50 is on top
+,10kΩ 0402,resistor,9,0.003,0.03,LCSC,C25744,https://www.lcsc.com/product-detail/C25744.html,JLC,
+,4.7kΩ 0402,resistor,2,0.002,0.00,LCSC,C25900,https://www.lcsc.com/product-detail/C25900.html,JLC,
+,470Ω 0402,resistor,2,0.003,0.01,LCSC,C25117,https://www.lcsc.com/product-detail/C25117.html,JLC,
+,20kΩ 0402,resistor,1,0.001,0.00,LCSC,C25765,https://www.lcsc.com/product-detail/C25765.html,me,top side
+Not on the board,,,,,,,,,,
+,"LiPo battery 2000mAh, 103450, JST PH 2.0",,1,2.11,2.11,AliExpress,1005008129110763,https://www.aliexpress.com/item/1005008129110763.html,,"C$2.95, check the red wire lines up with + on BT1 before plugging in"
+,Tectonic TEBM28C10-4/A,speaker,1,19.99,19.99,OCO Industrial,TEBM28C10-4/A,https://ocoindustrial.com/pair-of-tectonic-tebm28c10-4-a-bmr-full-range-speakers-4-ohm-1-1-8,,"comes as a pair, need 1"
+,"2"" ST7789 IPS screen module, 240x320, 8 pin",color screen,1,1.89,1.89,AliExpress,1005012615180387,https://www.aliexpress.com/item/1005012615180387.html,,"C$2.59, pins should read GND VCC SCL SDA RES DC CS BLK, J5 is wired for that"
+,wired earbuds 3.5mm,,1,9.30,9.30,Best Buy,14366154,https://bestbuy.ca/en-ca/product/uolo-pulse-premium-wired-earbuds-with-remote-microphone-3-5mm-in-ear-stereo-headphone-earphone-metallic-red/14366154,,"$12.99 CAD, any 3.5mm pair works"
+"JLC order (2 boards assembled, fees from jlcpcb.com/help/article/pcb-assembly-price)",,,,,,,,,,
+,4 layer PCB,5 pcs,1,33.70,33.70,JLCPCB,,https://cart.jlcpcb.com/quote,,real quote from uploading the gerbers
+,Economic PCBA setup,JLC places the bottom side,1,8.18,8.18,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,2 boards is the minimum
+,stencil,,1,1.53,1.53,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,
+,solder joints,321 per board x 2,642,0.0016,1.03,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,
+,extended part fee,,13,3.07,39.91,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,"13 extended parts on the bottom, basic and preferred parts are free"
+,parts for the spare board,,1,13.03,13.03,JLCPCB,,https://cart.jlcpcb.com/quote,,you pay for parts on both boards
+,shipping,UPS,1,25.08,25.08,JLCPCB,,https://cart.jlcpcb.com/quote,,from the quote page
+,shipping,parts I solder,1,0.00,0.00,LCSC,,https://www.lcsc.com/,,ships in the same box as the JLC order
+,shipping,"Adafruit, AliExpress, Best Buy",1,20.00,20.00,,,https://www.adafruit.com/shipping,,estimate
+Total,,,,,197.62,,,,,
