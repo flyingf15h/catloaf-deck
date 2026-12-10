@@ -3,7 +3,7 @@ title: "Spotify Display"
 github: "https://github.com/flyingf15h/catloaf-deck"
 description: "A cat-shaped speaker that plays my Spotify music and also works offline."
 created_at: "2026-12-01"
-total_time: "19h 30m"
+total_time: "44h"
 ---
 
 ## December 1, 2026: project vision
@@ -213,7 +213,7 @@ I checked 2cm speakers I could plug into the board and realized I wouldn't want 
 
 ![matrix layout](images/matrix_layout.png)
 
-**Total time spent: 3h**
+**Total time spent: 2h**
 
 ## December 9, 2026: joystick and LED routing
 
@@ -247,3 +247,16 @@ Components changed:
 ![4 layer routing flipped](images/4layer_routing_flipped.png)
 
 **Total time spent: 3h 30m**
+
+## December 10, 2026: making bom and cutting bom cost
+
+I had been adding things to the BoM while making the schematic but I gave up somewhere on the way so I went back and found the parts for everything that was missing.
+
+Trying to finish the bom made me realize it would be way too expensive, so I made some changes:
+
+- JLC assembly on only back instead of back and front (remove leds surrounding the cat and simplified led matrix to 0603 leds in a 12x7 matrix)
+- swapped ESP32 models, found cheaper aliexpress models for screen, lipo, and connectors
+- removed FUSB302 USB-PD chip, the TPS2069C and its MOSFET
+- moved usb c charger to the back so i could balance out the front parts to look more symmetric
+
+**Total time spent: 2h 30m**

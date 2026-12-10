@@ -1307,36 +1307,6 @@
 		)
 		(uuid "007bab19-ca94-4028-9d1b-2841f80363b3")
 	)
-	(label "CA3"
-		(at 242.57 52.07 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "01443d46-615f-4ea9-a895-24b0f15c0a14")
-	)
-	(label "CA3"
-		(at 139.7 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "01590b7e-4466-4c22-822b-5577f17868aa")
-	)
-	(label "CB8"
-		(at 368.3 31.75 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "038fa5a8-c1a6-40b7-95e8-5216dd79d97e")
-	)
 	(label "CB7"
 		(at 349.25 31.75 180)
 		(effects
@@ -1367,26 +1337,6 @@
 		)
 		(uuid "057d8aa0-4f38-4cef-a8a1-23bc378b056e")
 	)
-	(label "CB3"
-		(at 375.92 52.07 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "05b2718b-5e16-4d6d-a937-8b947a4f137c")
-	)
-	(label "CA1"
-		(at 101.6 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "06ff3b55-463e-453f-bf05-602bae481486")
-	)
 	(label "CA1"
 		(at 147.32 31.75 0)
 		(effects
@@ -1396,46 +1346,6 @@
 			(justify left bottom)
 		)
 		(uuid "086c166f-0c97-4e4b-b488-602f89715777")
-	)
-	(label "CB4"
-		(at 375.92 62.23 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "088b8261-e47c-45b0-a87f-f5bdf4ff8fd5")
-	)
-	(label "CB3"
-		(at 292.1 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "0a2e5d33-b50c-4f0d-80a1-b775967c5b49")
-	)
-	(label "CA9"
-		(at 147.32 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "0b090401-e636-4ad1-a88b-a14751a9ecef")
-	)
-	(label "CB8"
-		(at 337.82 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "0b3a12ce-1422-4f4a-abf8-da5cb2b6f987")
 	)
 	(label "CA1"
 		(at 73.66 57.15 0)
@@ -1447,16 +1357,6 @@
 		)
 		(uuid "0be16063-17a5-449c-98e8-f925e2934b47")
 	)
-	(label "CA5"
-		(at 242.57 72.39 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "0ee53026-4967-4c68-8530-6dbd377f74a6")
-	)
 	(label "CB4"
 		(at 73.66 90.17 0)
 		(effects
@@ -1467,16 +1367,6 @@
 		)
 		(uuid "10177094-3f91-4d9d-b636-d1ff03bcad22")
 	)
-	(label "CA9"
-		(at 234.95 62.23 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "1085c7e5-65fa-4c46-845b-0f117744187b")
-	)
 	(label "CA7"
 		(at 196.85 62.23 180)
 		(effects
@@ -1486,16 +1376,6 @@
 			(justify right bottom)
 		)
 		(uuid "108b764e-2306-4f7f-a0d4-7698b60656d7")
-	)
-	(label "CA8"
-		(at 215.9 41.91 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "10b6eb7a-6bf7-47a3-bb02-8e1da26ee4be")
 	)
 	(label "CB3"
 		(at 73.66 87.63 0)
@@ -1516,26 +1396,6 @@
 			(justify right bottom)
 		)
 		(uuid "125c6583-1c58-40eb-a072-3e9d763d0870")
-	)
-	(label "CA7"
-		(at 223.52 92.71 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "12896449-1869-477b-b311-a8298348c356")
-	)
-	(label "CA9"
-		(at 109.22 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "13ec970d-c4b2-4a3f-b66c-b599810ba333")
 	)
 	(label "CB2"
 		(at 273.05 62.23 180)
@@ -1567,26 +1427,6 @@
 		)
 		(uuid "15aa6b09-04d5-44ef-94d9-a1511fda3f2a")
 	)
-	(label "CB6"
-		(at 394.97 82.55 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "15b73c54-943c-45b5-81b4-d47eb121f22e")
-	)
-	(label "CA6"
-		(at 242.57 82.55 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "15c2b97c-ac10-42be-8fca-5b31740b98a2")
-	)
 	(label "CB4"
 		(at 292.1 52.07 180)
 		(effects
@@ -1597,16 +1437,6 @@
 		)
 		(uuid "168f1287-eb05-405c-acd5-afca623f64c8")
 	)
-	(label "CB7"
-		(at 375.92 92.71 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "1725f53d-f657-47d7-8a8d-a149895b139b")
-	)
 	(label "CA5"
 		(at 147.32 72.39 0)
 		(effects
@@ -1616,16 +1446,6 @@
 			(justify left bottom)
 		)
 		(uuid "1835f1a0-6e31-433b-bc2a-614de6c5bca7")
-	)
-	(label "CA8"
-		(at 215.9 92.71 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "18c20ad8-e545-40ea-84db-79910e8dd4fd")
 	)
 	(label "CA4"
 		(at 109.22 62.23 0)
@@ -1647,15 +1467,9 @@
 		)
 		(uuid "1a67151a-bc12-4dc8-ae15-c33b8a7f4a98")
 	)
-	(label "CA9"
-		(at 73.66 77.47 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "1aeae0b0-6dd8-4cce-b005-9fd8c1ae8a61")
+	(no_connect
+		(at 73.66 77.47)
+		(uuid "3f760c8e-46f6-42cc-ad71-f973393e7d11")
 	)
 	(label "CA1"
 		(at 101.6 72.39 180)
@@ -1687,26 +1501,6 @@
 		)
 		(uuid "1b73a97e-098c-4167-973d-02c080d03e06")
 	)
-	(label "CA9"
-		(at 223.52 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "1bee6669-4f58-4387-838d-33a3949993c9")
-	)
-	(label "CA8"
-		(at 166.37 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "1ce45d74-92ff-492d-9081-a27063a64158")
-	)
 	(label "CB5"
 		(at 311.15 52.07 180)
 		(effects
@@ -1727,56 +1521,6 @@
 		)
 		(uuid "1e17500c-1ff6-4157-a78a-68e2edd5aba0")
 	)
-	(label "CB9"
-		(at 337.82 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "1e2611aa-e609-4dba-a444-dbff535c5d73")
-	)
-	(label "CB1"
-		(at 254 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "1ecfc9db-bf96-454f-9276-f47c0cfb2372")
-	)
-	(label "CA6"
-		(at 196.85 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "20cdd2e7-3ba9-4b7a-a231-8ae2b7dc4d44")
-	)
-	(label "CB8"
-		(at 394.97 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "21653387-ee9e-4e54-89ef-1d5cb0b99d0e")
-	)
-	(label "CB6"
-		(at 375.92 82.55 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "22195e32-80cb-49eb-89d0-56c1c9442ca1")
-	)
 	(label "CB4"
 		(at 292.1 31.75 180)
 		(effects
@@ -1786,16 +1530,6 @@
 			(justify right bottom)
 		)
 		(uuid "22393acf-e37f-4253-8acd-6dda86a6217f")
-	)
-	(label "CB8"
-		(at 356.87 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "2273f81e-986a-45f6-856d-a32296ca34a2")
 	)
 	(label "CB2"
 		(at 261.62 41.91 0)
@@ -1827,15 +1561,9 @@
 		)
 		(uuid "27f7fd8f-9fda-4ec5-ac2d-73a3eb26550f")
 	)
-	(label "CB8"
-		(at 73.66 100.33 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "2888bfbc-6efb-4eda-8a88-24c2857eb9f9")
+	(no_connect
+		(at 73.66 100.33)
+		(uuid "51857d36-e67b-4346-9e08-b1cabe497334")
 	)
 	(label "CB4"
 		(at 311.15 72.39 180)
@@ -1856,16 +1584,6 @@
 			(justify right bottom)
 		)
 		(uuid "2acf814d-12d1-46b2-aab3-44a79b45d375")
-	)
-	(label "CA5"
-		(at 177.8 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "2c90d213-6100-4a53-afa4-f6775fa06a77")
 	)
 	(label "CA5"
 		(at 158.75 41.91 180)
@@ -1897,26 +1615,6 @@
 		)
 		(uuid "2dd7bb87-d826-409e-82e3-27bff3202268")
 	)
-	(label "CA9"
-		(at 242.57 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "2f2d768c-d97e-4375-afd1-1b58cef0069a")
-	)
-	(label "CA2"
-		(at 223.52 41.91 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "2fd2578a-ffb8-4bfc-880a-0836a11a69c2")
-	)
 	(label "CB6"
 		(at 330.2 31.75 180)
 		(effects
@@ -1937,26 +1635,6 @@
 		)
 		(uuid "302c3b38-356e-4769-bf39-9babd16aabf2")
 	)
-	(label "CB8"
-		(at 261.62 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "309ffaab-af62-494b-bcd9-4988b7fad690")
-	)
-	(label "CA4"
-		(at 223.52 62.23 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "30b18603-4fcf-47f1-8181-17569af3dec2")
-	)
 	(label "CB1"
 		(at 254 92.71 180)
 		(effects
@@ -1966,56 +1644,6 @@
 			(justify right bottom)
 		)
 		(uuid "316e04aa-66ff-4ac3-a3a0-98c1e42f8b06")
-	)
-	(label "CB8"
-		(at 368.3 92.71 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "33740228-1401-4193-87c8-d6c0175c74eb")
-	)
-	(label "CA7"
-		(at 242.57 92.71 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "34bf4c0f-5960-42f7-98d5-3b1098fb6f47")
-	)
-	(label "CA9"
-		(at 234.95 31.75 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "35238612-2555-42aa-ba28-87eef7b25d70")
-	)
-	(label "CB4"
-		(at 311.15 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "36cf0598-9ac0-4b70-82f7-f19bba273253")
-	)
-	(label "CA9"
-		(at 185.42 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "36d362bf-a088-4d57-9db6-cd78e9109206")
 	)
 	(label "CB3"
 		(at 292.1 72.39 180)
@@ -2036,56 +1664,6 @@
 			(justify left bottom)
 		)
 		(uuid "3a24bb99-df48-4cc2-b97b-8c0be579041d")
-	)
-	(label "CB8"
-		(at 368.3 82.55 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "3ad6bc8f-a308-4a21-97fd-ceb490b7348d")
-	)
-	(label "CA8"
-		(at 215.9 52.07 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "3babfa6d-48dd-45a3-9dcb-c8cab4e26718")
-	)
-	(label "CB9"
-		(at 387.35 31.75 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "3bacdaed-1e9c-42ef-bf55-694da1e5a68c")
-	)
-	(label "CB8"
-		(at 368.3 72.39 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "3c4197d9-01af-4f37-9116-450c4fdc8969")
-	)
-	(label "CA8"
-		(at 128.27 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "3d377ddf-0161-4c9e-9b87-0b4d034e1048")
 	)
 	(label "CB2"
 		(at 273.05 72.39 180)
@@ -2116,16 +1694,6 @@
 			(justify right bottom)
 		)
 		(uuid "3f116832-cc18-4fd2-9397-5e4d0db50970")
-	)
-	(label "CB9"
-		(at 375.92 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "3f8c25f8-c0df-4bcf-83e8-39fdee016173")
 	)
 	(label "CB5"
 		(at 280.67 72.39 0)
@@ -2177,26 +1745,6 @@
 		)
 		(uuid "42710026-4725-4b63-aa30-9827e9edbe89")
 	)
-	(label "CB9"
-		(at 356.87 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "42e4074b-8722-4d6e-82a4-3125458aea01")
-	)
-	(label "CA6"
-		(at 223.52 82.55 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "44401c0e-1ec9-47c2-9f85-68e15a230887")
-	)
 	(label "CB5"
 		(at 330.2 82.55 180)
 		(effects
@@ -2236,16 +1784,6 @@
 			(justify right bottom)
 		)
 		(uuid "4afe86d5-5c51-43d9-8a97-46bbfbf84e7a")
-	)
-	(label "CB9"
-		(at 387.35 52.07 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "4b031ea4-804d-46eb-babd-f588f9503d97")
 	)
 	(label "CA2"
 		(at 166.37 41.91 0)
@@ -2307,16 +1845,6 @@
 		)
 		(uuid "4faaf305-2018-47ab-ac7a-fd86d725d85f")
 	)
-	(label "CB8"
-		(at 280.67 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "50a0c3b9-3f78-4837-acff-39234da809a3")
-	)
 	(label "CB6"
 		(at 299.72 82.55 0)
 		(effects
@@ -2336,16 +1864,6 @@
 			(justify right bottom)
 		)
 		(uuid "53c4cb92-1df4-4341-9361-da3a50dfb5f8")
-	)
-	(label "CA8"
-		(at 242.57 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "54f860b0-8278-494a-9c03-4db994eaa0f0")
 	)
 	(label "CA5"
 		(at 158.75 62.23 180)
@@ -2367,16 +1885,6 @@
 		)
 		(uuid "55e97d6c-011b-4047-915d-4833de93c113")
 	)
-	(label "CB9"
-		(at 387.35 72.39 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "56767867-14c6-4110-8b5f-9b1d86992b0e")
-	)
 	(label "CB1"
 		(at 254 52.07 180)
 		(effects
@@ -2387,36 +1895,6 @@
 		)
 		(uuid "56bb08f9-413c-4cdb-8547-a605c93ebfe3")
 	)
-	(label "CB1"
-		(at 394.97 31.75 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "56c40843-cf5a-4c76-b98e-4ea423426ea3")
-	)
-	(label "CA5"
-		(at 177.8 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "56d92777-f63d-44f9-8320-12fd62f776ff")
-	)
-	(label "CA4"
-		(at 158.75 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "5799a492-3293-448f-bf30-5718f215df75")
-	)
 	(label "CB6"
 		(at 261.62 82.55 0)
 		(effects
@@ -2426,16 +1904,6 @@
 			(justify left bottom)
 		)
 		(uuid "59dd05a9-dab5-40f2-90d4-28054e8dca77")
-	)
-	(label "CA7"
-		(at 215.9 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "5bdff0c3-ff10-4073-8e11-c0d2487bd38b")
 	)
 	(label "CA6"
 		(at 177.8 41.91 180)
@@ -2457,16 +1925,6 @@
 		)
 		(uuid "5cbb7a3d-6063-4a74-9663-0756f7ad8dcb")
 	)
-	(label "CA9"
-		(at 234.95 41.91 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "5decfbbe-4697-4e10-83be-e912d7fad955")
-	)
 	(label "CB3"
 		(at 261.62 52.07 0)
 		(effects
@@ -2487,26 +1945,6 @@
 		)
 		(uuid "60fff2fc-ccaa-4c24-8555-2278ebc340d2")
 	)
-	(label "CB2"
-		(at 273.05 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "64e308f8-a683-431a-a271-2f30fcd6f369")
-	)
-	(label "CB9"
-		(at 318.77 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "67de5905-c00a-4a49-a716-9903a40f7d15")
-	)
 	(label "CB5"
 		(at 311.15 62.23 180)
 		(effects
@@ -2526,26 +1964,6 @@
 			(justify left bottom)
 		)
 		(uuid "69cfacc4-2639-473b-9ac1-202fceb35962")
-	)
-	(label "CA9"
-		(at 234.95 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "6a11488f-0329-433f-9a90-5b60863ae0ed")
-	)
-	(label "CB5"
-		(at 330.2 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "6a9384fb-235e-4bab-a7b0-fa70fcc93c82")
 	)
 	(label "CA3"
 		(at 166.37 52.07 0)
@@ -2597,16 +2015,6 @@
 		)
 		(uuid "6d9ebd90-8c23-4b84-8fe9-3ffa7239db23")
 	)
-	(label "CA8"
-		(at 215.9 82.55 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "6df0d8dd-deed-4b30-8f21-1d05ca37d1b7")
-	)
 	(label "CB7"
 		(at 349.25 41.91 180)
 		(effects
@@ -2637,16 +2045,6 @@
 		)
 		(uuid "6f665975-ecec-40af-857f-a7180858b242")
 	)
-	(label "CB9"
-		(at 280.67 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "6fe3d157-8412-40e1-b2b7-238891b420ea")
-	)
 	(label "CA5"
 		(at 158.75 31.75 180)
 		(effects
@@ -2666,16 +2064,6 @@
 			(justify right bottom)
 		)
 		(uuid "70a9cd9d-345e-4b71-bab3-20687bd25a0f")
-	)
-	(label "CB6"
-		(at 349.25 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "70fbf14a-d0b1-42bc-9711-f8e609371880")
 	)
 	(label "CA2"
 		(at 185.42 41.91 0)
@@ -2697,16 +2085,6 @@
 		)
 		(uuid "7300bfde-99af-4fbd-80c5-3a6f5e45185d")
 	)
-	(label "CB2"
-		(at 394.97 41.91 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "7311f6ed-2728-4ab8-a32b-cc5125181e00")
-	)
 	(label "CA3"
 		(at 147.32 52.07 0)
 		(effects
@@ -2716,16 +2094,6 @@
 			(justify left bottom)
 		)
 		(uuid "73b13d6f-abda-472e-8b52-efed4e7be9fb")
-	)
-	(label "CB8"
-		(at 368.3 62.23 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "742e3032-e485-4f01-a06a-7f1e1ffd3a92")
 	)
 	(label "SDB"
 		(at 48.26 67.31 180)
@@ -2737,26 +2105,6 @@
 		)
 		(uuid "747251cc-4bfd-4956-ba77-5287c2d55f68")
 	)
-	(label "CB8"
-		(at 299.72 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "7490244e-12e1-48d0-b3a0-0b06ebe07c29")
-	)
-	(label "CA8"
-		(at 234.95 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "760fa93d-eba7-427a-89ee-46b005c8045b")
-	)
 	(label "CA3"
 		(at 120.65 31.75 180)
 		(effects
@@ -2766,26 +2114,6 @@
 			(justify right bottom)
 		)
 		(uuid "767a1635-a37f-4dc4-872f-74b71fe47ccd")
-	)
-	(label "CB8"
-		(at 387.35 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "76973975-8fba-487b-8326-d04c0f7c8f89")
-	)
-	(label "CA2"
-		(at 242.57 41.91 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "78fdc836-1029-4ae6-9d34-122e79f32515")
 	)
 	(label "CA1"
 		(at 101.6 92.71 180)
@@ -2816,16 +2144,6 @@
 			(justify right bottom)
 		)
 		(uuid "7d63cfd0-b8c5-4d29-8123-546835d5e527")
-	)
-	(label "CB9"
-		(at 387.35 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "7e67e713-f8d9-4568-a95c-c043365ab728")
 	)
 	(label "CA3"
 		(at 73.66 62.23 0)
@@ -2877,16 +2195,6 @@
 		)
 		(uuid "8255cca9-86c8-4818-8fe4-e45029d5851e")
 	)
-	(label "CA7"
-		(at 215.9 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "82585887-cec4-4835-823a-fe43354573ce")
-	)
 	(label "CB2"
 		(at 318.77 41.91 0)
 		(effects
@@ -2927,36 +2235,6 @@
 		)
 		(uuid "848ed915-717a-413a-ba54-62b67325c6ad")
 	)
-	(label "CB9"
-		(at 387.35 41.91 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "86e2f9d3-6fb5-4dad-b425-c4c8f64ba79b")
-	)
-	(label "CA4"
-		(at 158.75 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "8797f52a-128c-4eae-8c48-b5bf6b5e91c2")
-	)
-	(label "CA9"
-		(at 166.37 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "87c49d9f-ec0b-4542-88f3-fcdbc52bd458")
-	)
 	(label "CB6"
 		(at 280.67 82.55 0)
 		(effects
@@ -2966,16 +2244,6 @@
 			(justify left bottom)
 		)
 		(uuid "8e5965ee-7d84-4413-b68b-349a8aeddeca")
-	)
-	(label "CB9"
-		(at 387.35 62.23 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "902ad8f5-9fe1-427b-afaf-7e25ef578155")
 	)
 	(label "CB6"
 		(at 330.2 72.39 180)
@@ -2997,26 +2265,6 @@
 		)
 		(uuid "917324c6-2ad6-4734-ba94-9bb3e5639da7")
 	)
-	(label "CA1"
-		(at 223.52 31.75 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "9237e58b-b4a3-412e-9f35-8b3df233d9ad")
-	)
-	(label "CA3"
-		(at 139.7 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "93ce860f-d474-4ba3-86b1-ccf2114f00a1")
-	)
 	(label "CB6"
 		(at 330.2 52.07 180)
 		(effects
@@ -3026,26 +2274,6 @@
 			(justify right bottom)
 		)
 		(uuid "93de57ac-f746-4989-a44d-f11bd39988c7")
-	)
-	(label "CB7"
-		(at 368.3 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "9489b3d6-4aa4-47fc-9534-7e2b1dd1a8a0")
-	)
-	(label "CA6"
-		(at 196.85 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "95d7b30d-cbf7-43d1-8b74-acb42490172f")
 	)
 	(label "CB7"
 		(at 337.82 92.71 0)
@@ -3077,15 +2305,9 @@
 		)
 		(uuid "9989af9d-df6c-455c-89f9-585f096bd250")
 	)
-	(label "CB9"
-		(at 73.66 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "9bb13f15-b8da-4341-a80f-14db4e4e960e")
+	(no_connect
+		(at 73.66 102.87)
+		(uuid "e5c3e118-47f5-4da7-902e-91b0687627f2")
 	)
 	(label "CB1"
 		(at 254 72.39 180)
@@ -3107,16 +2329,6 @@
 		)
 		(uuid "9d2ed6f6-ed5d-4f5a-b96d-3f17cfe8bbc1")
 	)
-	(label "CB2"
-		(at 375.92 41.91 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "9ed41786-af40-492b-9c6c-72a351987509")
-	)
 	(label "CA4"
 		(at 73.66 64.77 0)
 		(effects
@@ -3127,16 +2339,6 @@
 		)
 		(uuid "9edc6346-3a53-40a3-b2ef-75e59bdb0745")
 	)
-	(label "CA1"
-		(at 242.57 31.75 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "a0946a9a-5137-40d2-b38e-b2fefd97e507")
-	)
 	(label "CB3"
 		(at 292.1 62.23 180)
 		(effects
@@ -3146,76 +2348,6 @@
 			(justify right bottom)
 		)
 		(uuid "a1081585-d382-468a-aeb8-da66ac22b213")
-	)
-	(label "CA8"
-		(at 204.47 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "a1100475-da27-439c-8acc-a931e8be68b5")
-	)
-	(label "CA8"
-		(at 223.52 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "a1773ab5-9b02-4085-b431-7bcba55116b3")
-	)
-	(label "CA9"
-		(at 128.27 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "a2deefa9-0c30-4d2d-9416-5036327fc11d")
-	)
-	(label "CB9"
-		(at 387.35 92.71 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "a3221fa0-55fd-44f4-9351-4c4c22189692")
-	)
-	(label "CA2"
-		(at 120.65 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "a39c8920-dd9d-450b-8a04-dc5cd1266dbd")
-	)
-	(label "CA8"
-		(at 215.9 31.75 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "a489a44b-f15e-4cb7-bec9-ea31cf560045")
-	)
-	(label "CB7"
-		(at 368.3 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "a5d98ef5-3f1b-4267-b4f3-85ac5f0781f8")
 	)
 	(label "CA5"
 		(at 185.42 72.39 0)
@@ -3237,26 +2369,6 @@
 		)
 		(uuid "a676de89-adff-486b-8e61-144d2d434930")
 	)
-	(label "CB3"
-		(at 394.97 52.07 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "a6b75dfc-193f-4b05-95e1-fbcda7f497dc")
-	)
-	(label "CB5"
-		(at 330.2 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "a70fd4c8-d02b-4519-94a0-6e5bed876470")
-	)
 	(label "CB2"
 		(at 337.82 41.91 0)
 		(effects
@@ -3266,16 +2378,6 @@
 			(justify left bottom)
 		)
 		(uuid "a75ad552-b231-4ffe-8bb0-148653e86a04")
-	)
-	(label "CA9"
-		(at 234.95 52.07 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "a77cfa6c-7ff0-498b-bd02-21fef3ab3022")
 	)
 	(label "CB1"
 		(at 280.67 31.75 0)
@@ -3367,16 +2469,6 @@
 		)
 		(uuid "aaec2992-28bc-4c8e-9d34-45b5e0129848")
 	)
-	(label "CA3"
-		(at 223.52 52.07 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "ab0e842f-f1e0-42ff-a7b7-c4081ae42576")
-	)
 	(label "CA1"
 		(at 185.42 31.75 0)
 		(effects
@@ -3437,16 +2529,6 @@
 		)
 		(uuid "aef3f854-90a5-445c-a74f-37a81d3f69a9")
 	)
-	(label "CA8"
-		(at 215.9 62.23 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "b05d8935-fd43-442d-bb29-0899c768dfb8")
-	)
 	(label "CB1"
 		(at 73.66 82.55 0)
 		(effects
@@ -3487,16 +2569,6 @@
 		)
 		(uuid "b53934ef-6477-4b86-9de5-b665b852f425")
 	)
-	(label "CA9"
-		(at 234.95 82.55 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "b5b662de-e2e9-4268-a6de-019078a060ed")
-	)
 	(label "CA1"
 		(at 128.27 31.75 0)
 		(effects
@@ -3506,26 +2578,6 @@
 			(justify left bottom)
 		)
 		(uuid "b730348b-f9a1-47b8-96d7-61ec3cc94b7d")
-	)
-	(label "CA8"
-		(at 147.32 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "b8172a1b-3ceb-4307-8ddb-228baf970fd0")
-	)
-	(label "CB9"
-		(at 387.35 82.55 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "b891b316-3dc9-4264-ae42-1f5712574189")
 	)
 	(label "CA3"
 		(at 120.65 41.91 180)
@@ -3587,16 +2639,6 @@
 		)
 		(uuid "bb3fcbbf-f77f-4889-88c0-3efd363f5daa")
 	)
-	(label "CB8"
-		(at 368.3 41.91 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "bd9e4fc1-a738-4d78-8c32-9216b6691807")
-	)
 	(label "CA6"
 		(at 73.66 69.85 0)
 		(effects
@@ -3616,26 +2658,6 @@
 			(justify right bottom)
 		)
 		(uuid "be1e0780-cd51-40a8-b262-9e34bced7a56")
-	)
-	(label "CA5"
-		(at 223.52 72.39 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "be7d9ac0-7893-4387-92cc-67a7b0ab99f9")
-	)
-	(label "CB9"
-		(at 299.72 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "beb41f45-8e86-40da-8ffd-5340d4b67d3a")
 	)
 	(label "CB3"
 		(at 356.87 52.07 0)
@@ -3677,26 +2699,6 @@
 		)
 		(uuid "c2382ecb-c297-4940-97db-826d6090c741")
 	)
-	(label "CB8"
-		(at 318.77 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "c430d3dc-87dc-4a32-8d62-207754b6a877")
-	)
-	(label "CA8"
-		(at 215.9 72.39 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "c483d2c2-829f-4c52-ae1b-f6c9a3dd2043")
-	)
 	(label "CA4"
 		(at 139.7 41.91 180)
 		(effects
@@ -3706,16 +2708,6 @@
 			(justify right bottom)
 		)
 		(uuid "c4ba0591-2bf1-4bc2-807f-a57ce3f50b3c")
-	)
-	(label "CB1"
-		(at 375.92 31.75 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "c67f598d-799f-41ea-838a-d533bbfd7877")
 	)
 	(label "CB2"
 		(at 254 31.75 180)
@@ -3797,16 +2789,6 @@
 		)
 		(uuid "cd88746b-cc42-4e26-aca6-f6f10a12c089")
 	)
-	(label "CB8"
-		(at 375.92 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "cdace649-ae47-4a7b-9b7f-8ed4837f872e")
-	)
 	(label "CB3"
 		(at 318.77 52.07 0)
 		(effects
@@ -3826,16 +2808,6 @@
 			(justify left bottom)
 		)
 		(uuid "ce35c457-f4b5-4907-a6ce-09f56229d8df")
-	)
-	(label "CB2"
-		(at 273.05 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "ceee1dac-9f08-4520-95f7-aa33a509d495")
 	)
 	(label "CB4"
 		(at 299.72 62.23 0)
@@ -3867,16 +2839,6 @@
 		)
 		(uuid "d0455b01-2687-45b5-8ed0-ace2d0cd94ab")
 	)
-	(label "CB3"
-		(at 292.1 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "d0586ecd-105f-4158-a28d-6f9f27ea4070")
-	)
 	(label "CB4"
 		(at 337.82 62.23 0)
 		(effects
@@ -3886,36 +2848,6 @@
 			(justify left bottom)
 		)
 		(uuid "d073228b-368b-4222-90fe-55a652277759")
-	)
-	(label "CB6"
-		(at 349.25 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "d14837e4-632b-46b4-b02b-51bc9166127b")
-	)
-	(label "CB9"
-		(at 261.62 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "d1b751d3-c72e-49de-88dc-089cecb1bcd1")
-	)
-	(label "CA8"
-		(at 185.42 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "d20d2354-1542-4753-8576-571872142b2c")
 	)
 	(label "CB6"
 		(at 318.77 82.55 0)
@@ -3947,16 +2879,6 @@
 		)
 		(uuid "d40c1532-9f2a-4dae-b9f0-361c124d9a0f")
 	)
-	(label "CA4"
-		(at 242.57 62.23 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "d476ea59-967a-4e54-9b7a-28bd82760271")
-	)
 	(label "CB7"
 		(at 349.25 52.07 180)
 		(effects
@@ -3967,16 +2889,6 @@
 		)
 		(uuid "d4a3ff06-905e-426a-ad7a-cbedeec717d6")
 	)
-	(label "CA8"
-		(at 109.22 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "d5967aff-62d3-4442-a370-dda95e5f2bac")
-	)
 	(label "CA7"
 		(at 185.42 92.71 0)
 		(effects
@@ -3986,16 +2898,6 @@
 			(justify left bottom)
 		)
 		(uuid "d650b241-7223-429e-b5a3-c20c69a71e74")
-	)
-	(label "CA1"
-		(at 101.6 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "d75ddb15-2f23-484e-963f-b99bc843ac8a")
 	)
 	(label "CA2"
 		(at 204.47 41.91 0)
@@ -4027,16 +2929,6 @@
 		)
 		(uuid "d9e27a1a-df82-447b-8d61-e61a15ffcacd")
 	)
-	(label "CB4"
-		(at 394.97 62.23 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "dbfb870e-ff19-4f32-a411-dfba021fc3c3")
-	)
 	(label "CB7"
 		(at 299.72 92.71 0)
 		(effects
@@ -4046,26 +2938,6 @@
 			(justify left bottom)
 		)
 		(uuid "dda4ac63-eea7-42d0-9789-445693f1d6f7")
-	)
-	(label "CA9"
-		(at 234.95 72.39 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "e176cb95-7a0e-463c-abc3-98995300cca7")
-	)
-	(label "CB1"
-		(at 254 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "e178fe21-65fd-4482-904c-a9568855b6fd")
 	)
 	(label "CB6"
 		(at 337.82 82.55 0)
@@ -4087,35 +2959,9 @@
 		)
 		(uuid "e3081d90-0326-4139-affd-8b2c882b7521")
 	)
-	(label "CB5"
-		(at 394.97 72.39 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "e3615e6c-0da6-445d-afb0-ecd224a8cc31")
-	)
-	(label "CA9"
-		(at 234.95 92.71 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "e38da2ff-6575-4c3a-994b-39e95b1fa76b")
-	)
-	(label "CA8"
-		(at 73.66 74.93 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "e3e2dc51-c0cb-41a4-977d-3a84afda201d")
+	(no_connect
+		(at 73.66 74.93)
+		(uuid "56cbd787-cb1b-41dc-a751-3068d46b8ccf")
 	)
 	(label "CA3"
 		(at 185.42 52.07 0)
@@ -4137,16 +2983,6 @@
 		)
 		(uuid "e59ee91d-5923-45dd-96ff-4f3523d949bb")
 	)
-	(label "CB8"
-		(at 368.3 52.07 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "e6650bfb-a1bd-4230-a046-c07107156b3c")
-	)
 	(label "CA7"
 		(at 166.37 92.71 0)
 		(effects
@@ -4166,36 +3002,6 @@
 			(justify left bottom)
 		)
 		(uuid "e86b8db9-f6b7-458d-8d01-3de33f7a2275")
-	)
-	(label "CB4"
-		(at 311.15 113.03 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "e8919ae8-3f3f-46d0-9db7-a17e43cf16f1")
-	)
-	(label "CB5"
-		(at 375.92 72.39 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "e9b5d9e1-570e-4d1d-979e-1d16b911ed6d")
-	)
-	(label "CB9"
-		(at 394.97 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "ea028056-ce33-4148-8f05-5197c62812df")
 	)
 	(label "CB7"
 		(at 261.62 92.71 0)
@@ -4257,16 +3063,6 @@
 		)
 		(uuid "f154ea59-22f2-40ed-b3af-41e60b9089e1")
 	)
-	(label "CA9"
-		(at 204.47 113.03 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "f3c6df2b-4882-4766-9182-0d17e2597307")
-	)
 	(label "CB3"
 		(at 292.1 82.55 180)
 		(effects
@@ -4276,16 +3072,6 @@
 			(justify right bottom)
 		)
 		(uuid "f3f1e8f5-bf18-4372-9f1e-506a1be11b87")
-	)
-	(label "CA2"
-		(at 120.65 102.87 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "f43e4184-49b9-4e58-8701-0307fdc9f6aa")
 	)
 	(label "REXT"
 		(at 30.48 91.44 0)
@@ -4397,16 +3183,6 @@
 		)
 		(uuid "fe0a0859-4e9f-4ad7-82d7-d713600bd770")
 	)
-	(label "CB7"
-		(at 394.97 92.71 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "fee7df88-53a6-46a2-98ce-a4dccbb17393")
-	)
 	(label "CB1"
 		(at 254 82.55 180)
 		(effects
@@ -4441,73 +3217,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 219.71 52.07 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "013a3541-8317-474e-9702-768b552c22b6")
-		(property "Reference" "D139"
-			(at 219.71 49.57 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 219.71 54.57 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 219.71 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 219.71 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9bf55744-4c6f-491a-88f4-921fd0876446")
-		)
-		(pin "2"
-			(uuid "12ccdda2-3799-49cc-95cf-dd8c61ac44d2")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D139")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 105.41 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4523,7 +3232,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 105.41 34.25 0)
 			(effects
 				(font
@@ -4531,7 +3240,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 105.41 34.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 105.41 31.75 0)
 			(effects
 				(font
@@ -4590,7 +3308,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 295.91 95.21 0)
 			(effects
 				(font
@@ -4598,7 +3316,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 295.91 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 295.91 92.71 0)
 			(effects
 				(font
@@ -4663,6 +3390,15 @@
 				(font
 					(size 1 1)
 				)
+			)
+		)
+		(property "LCSC" "C191206"
+			(at 60.96 82.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:QFN-28-1EP_4x4mm_P0.4mm_EP2.3x2.3mm"
@@ -4790,73 +3526,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 238.76 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "090237a3-e268-4318-af03-0bbbc29e87b1")
-		(property "Reference" "D156"
-			(at 238.76 59.73 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 238.76 64.73 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 238.76 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7c711089-9aa6-4fe3-99ee-01d8c61530b8")
-		)
-		(pin "2"
-			(uuid "2e74a763-7535-4702-9f18-18ab84b755a7")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D156")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 200.66 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4872,7 +3541,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 200.66 74.89 0)
 			(effects
 				(font
@@ -4880,7 +3549,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 200.66 74.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 200.66 72.39 0)
 			(effects
 				(font
@@ -4939,7 +3617,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 105.41 85.05 0)
 			(effects
 				(font
@@ -4947,7 +3625,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 105.41 85.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 105.41 82.55 0)
 			(effects
 				(font
@@ -5006,7 +3693,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 181.61 34.25 0)
 			(effects
 				(font
@@ -5014,7 +3701,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 181.61 34.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 181.61 31.75 0)
 			(effects
 				(font
@@ -5058,73 +3754,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 200.66 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0aef23a4-15d8-4e1a-a18e-fce795697910")
-		(property "Reference" "D234"
-			(at 200.66 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 200.66 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 200.66 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f8dd5680-b66b-4f4b-8468-8f2533898774")
-		)
-		(pin "2"
-			(uuid "693420ea-dc87-4133-a763-e6e10646bc2e")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D234")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 334.01 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5140,7 +3769,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 334.01 64.73 0)
 			(effects
 				(font
@@ -5148,7 +3777,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 334.01 64.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 334.01 62.23 0)
 			(effects
 				(font
@@ -5207,7 +3845,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 105.41 74.89 0)
 			(effects
 				(font
@@ -5215,7 +3853,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 105.41 74.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 105.41 72.39 0)
 			(effects
 				(font
@@ -5259,140 +3906,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 105.41 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0cfe019d-a1b0-4703-9fc7-5326407e00a1")
-		(property "Reference" "D213"
-			(at 105.41 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 105.41 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 105.41 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "659861b1-47b7-40ec-af79-c489b92be451")
-		)
-		(pin "2"
-			(uuid "78ad7e66-1412-41d4-8853-b75a994763f4")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D213")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 238.76 31.75 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0d19d095-9c31-4c05-8b72-a2e19c5f6021")
-		(property "Reference" "D108"
-			(at 238.76 29.25 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 238.76 34.25 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 238.76 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7e836b0a-e1c7-43d0-9cb8-b01cac6576ea")
-		)
-		(pin "2"
-			(uuid "703cbbd9-d893-4986-a5f2-010b79d45736")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 181.61 92.71 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5408,7 +3921,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 181.61 95.21 0)
 			(effects
 				(font
@@ -5416,7 +3929,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 181.61 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 181.61 92.71 0)
 			(effects
 				(font
@@ -5475,7 +3997,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 295.91 64.73 0)
 			(effects
 				(font
@@ -5483,7 +4005,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 295.91 64.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 295.91 62.23 0)
 			(effects
 				(font
@@ -5527,73 +4058,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 238.76 82.55 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "136270bd-dc23-4b17-9141-8d1c44575c4b")
-		(property "Reference" "D188"
-			(at 238.76 80.05 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 238.76 85.05 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 238.76 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2da4e381-2626-47d8-b7c4-71a2743f8d9d")
-		)
-		(pin "2"
-			(uuid "e2840e22-343a-4a5a-a91b-d428b9c29912")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D188")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 257.81 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5609,7 +4073,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 257.81 64.73 0)
 			(effects
 				(font
@@ -5617,7 +4081,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 257.81 64.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 257.81 62.23 0)
 			(effects
 				(font
@@ -5676,7 +4149,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 200.66 44.41 0)
 			(effects
 				(font
@@ -5684,7 +4157,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 200.66 44.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 200.66 41.91 0)
 			(effects
 				(font
@@ -5743,7 +4225,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 124.46 54.57 0)
 			(effects
 				(font
@@ -5751,7 +4233,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 124.46 54.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 124.46 52.07 0)
 			(effects
 				(font
@@ -5876,7 +4367,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 162.56 74.89 0)
 			(effects
 				(font
@@ -5884,7 +4375,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 162.56 74.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 162.56 72.39 0)
 			(effects
 				(font
@@ -5928,341 +4428,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 219.71 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1ef583ad-db38-4009-b599-91dfbfeda507")
-		(property "Reference" "D219"
-			(at 219.71 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 219.71 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 219.71 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 219.71 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c17fd812-83b0-47b5-bac3-cc6883e7e74c")
-		)
-		(pin "2"
-			(uuid "3d6ed9b8-cf70-4f0d-ad2d-d7891e819486")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D219")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 219.71 41.91 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1f3857d1-cf92-4d3b-a334-ed5b9ca8e26f")
-		(property "Reference" "D123"
-			(at 219.71 39.41 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 219.71 44.41 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 219.71 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 219.71 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b70bd2cb-654c-4fe7-ac60-cc3282edb9f7")
-		)
-		(pin "2"
-			(uuid "21c27314-34e7-43b8-bf6e-2044540ccf84")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D123")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 181.61 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1f8cca41-b3c9-49df-bead-a7834055a007")
-		(property "Reference" "D233"
-			(at 181.61 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 181.61 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 181.61 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 181.61 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 181.61 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4729d480-4f36-4174-bbb4-d421675cba67")
-		)
-		(pin "2"
-			(uuid "b13d2c0f-622a-46e4-a1ae-9aa266ba15c1")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D233")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 238.76 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "20c82a79-444c-4a3d-b539-b62b83ab73c2")
-		(property "Reference" "D220"
-			(at 238.76 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 238.76 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 238.76 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "faabcf3a-e7f0-42e8-b37f-735d6623554a")
-		)
-		(pin "2"
-			(uuid "d40d18da-0741-458a-8a62-7e17dd84f7b1")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D220")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 219.71 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "23b7d0e3-3c96-4601-b9c9-f036b212a984")
-		(property "Reference" "D235"
-			(at 219.71 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 219.71 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 219.71 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 219.71 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3bc9d931-8f13-45cd-b1e2-e842a0e0b15a")
-		)
-		(pin "2"
-			(uuid "ab9bf750-ae58-4614-b207-781c4b8256b0")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D235")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 143.51 41.91 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6278,7 +4443,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 143.51 44.41 0)
 			(effects
 				(font
@@ -6286,7 +4451,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 143.51 44.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 143.51 41.91 0)
 			(effects
 				(font
@@ -6411,7 +4585,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 276.86 44.41 0)
 			(effects
 				(font
@@ -6419,7 +4593,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 276.86 44.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 276.86 41.91 0)
 			(effects
 				(font
@@ -6478,7 +4661,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 143.51 34.25 0)
 			(effects
 				(font
@@ -6486,7 +4669,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 143.51 34.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 143.51 31.75 0)
 			(effects
 				(font
@@ -6530,73 +4722,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 391.16 72.39 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2c62d3bf-f5dd-4283-a615-d848ee1999d2")
-		(property "Reference" "D180"
-			(at 391.16 69.89 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 391.16 74.89 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 391.16 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1d3372f4-6948-41a9-9fe1-1df7a09f8866")
-		)
-		(pin "2"
-			(uuid "7c0f4e03-d338-4b3d-877e-b61e01e88107")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D180")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 314.96 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6612,7 +4737,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 314.96 85.05 0)
 			(effects
 				(font
@@ -6620,7 +4745,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 314.96 85.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 314.96 82.55 0)
 			(effects
 				(font
@@ -6679,7 +4813,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 276.86 54.57 0)
 			(effects
 				(font
@@ -6687,7 +4821,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 276.86 54.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 276.86 52.07 0)
 			(effects
 				(font
@@ -6746,7 +4889,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 353.06 74.89 0)
 			(effects
 				(font
@@ -6754,7 +4897,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 353.06 74.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 353.06 72.39 0)
 			(effects
 				(font
@@ -6798,73 +4950,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 276.86 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "31b033ac-b4e3-4997-941b-4176e7229b93")
-		(property "Reference" "D238"
-			(at 276.86 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 276.86 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 276.86 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.86 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 276.86 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8483465d-a6ce-413d-a547-32096a20cad0")
-		)
-		(pin "2"
-			(uuid "c563eb51-3ba8-4e3c-81f1-633cf4ce5570")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D238")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 257.81 41.91 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6880,7 +4965,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 257.81 44.41 0)
 			(effects
 				(font
@@ -6888,7 +4973,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 257.81 44.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 257.81 41.91 0)
 			(effects
 				(font
@@ -6932,73 +5026,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 219.71 92.71 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "349a9e54-353c-4db5-96f3-a2b10017272a")
-		(property "Reference" "D203"
-			(at 219.71 90.21 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 219.71 95.21 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 219.71 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 219.71 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2f8f9ce0-7914-4e3a-afbb-65740165dbaa")
-		)
-		(pin "2"
-			(uuid "c97e9fd8-9dc9-4e2d-8bd6-ac25fef3550f")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D203")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 276.86 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7014,7 +5041,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 276.86 85.05 0)
 			(effects
 				(font
@@ -7022,7 +5049,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 276.86 85.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 276.86 82.55 0)
 			(effects
 				(font
@@ -7066,73 +5102,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 257.81 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "35ca1033-9040-4dd2-901c-fccd2f22ccec")
-		(property "Reference" "D237"
-			(at 257.81 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 257.81 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 257.81 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 257.81 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 257.81 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "80f69bf5-2d3a-4fc5-986e-d05710642afa")
-		)
-		(pin "2"
-			(uuid "7683fa95-aede-429f-88a9-9e3a61546539")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D237")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 105.41 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7148,7 +5117,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 105.41 54.57 0)
 			(effects
 				(font
@@ -7156,7 +5125,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 105.41 54.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 105.41 52.07 0)
 			(effects
 				(font
@@ -7215,7 +5193,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 314.96 34.25 0)
 			(effects
 				(font
@@ -7223,7 +5201,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 314.96 34.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 314.96 31.75 0)
 			(effects
 				(font
@@ -7267,73 +5254,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 143.51 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3772ee7c-317a-4ccc-864f-a089c13c49c7")
-		(property "Reference" "D215"
-			(at 143.51 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 143.51 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 143.51 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 143.51 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0a784c8d-0bfe-434a-b403-9356faafb7f2")
-		)
-		(pin "2"
-			(uuid "1b49f2e5-6b94-418f-b2ff-06fa86a109e7")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D215")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 353.06 41.91 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7349,7 +5269,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 353.06 44.41 0)
 			(effects
 				(font
@@ -7357,7 +5277,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 353.06 44.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 353.06 41.91 0)
 			(effects
 				(font
@@ -7416,7 +5345,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 105.41 95.21 0)
 			(effects
 				(font
@@ -7424,7 +5353,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 105.41 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 105.41 92.71 0)
 			(effects
 				(font
@@ -7468,207 +5406,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 391.16 92.71 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "39a83790-c9dc-4592-9e71-fa76796b412f")
-		(property "Reference" "D212"
-			(at 391.16 90.21 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 391.16 95.21 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 391.16 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3aa2df1d-3669-43c7-8e30-63e121e7ef2a")
-		)
-		(pin "2"
-			(uuid "6475ccfc-86d5-4c30-9ed8-c61adc6e9f70")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D212")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 219.71 82.55 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "41aaeaab-53ad-4cee-9676-43f0d2587f14")
-		(property "Reference" "D187"
-			(at 219.71 80.05 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 219.71 85.05 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 219.71 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 219.71 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f86b3360-62ff-40cd-a0ea-205eb4dc80ab")
-		)
-		(pin "2"
-			(uuid "23ce2ec8-33a9-41c9-b356-f12e1cd7287d")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D187")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 257.81 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4487ac11-ca50-4e81-9854-69f29b9d9ee8")
-		(property "Reference" "D221"
-			(at 257.81 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 257.81 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 257.81 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 257.81 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 257.81 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9b8f1643-9672-48d6-b449-c5f1a5f8471e")
-		)
-		(pin "2"
-			(uuid "12045179-239a-4b19-b123-e628f2b369dc")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D221")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 334.01 41.91 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7684,7 +5421,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 334.01 44.41 0)
 			(effects
 				(font
@@ -7692,7 +5429,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 334.01 44.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 334.01 41.91 0)
 			(effects
 				(font
@@ -7735,73 +5481,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 353.06 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "46f5e6da-c196-4998-ba2f-df375b4bc3dd")
-		(property "Reference" "D226"
-			(at 353.06 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 353.06 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 353.06 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 353.06 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 353.06 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6cb411e9-1d14-4a2e-84bd-c46785b50d86")
-		)
-		(pin "2"
-			(uuid "53cb57cd-f1a1-4e25-b3fa-67268928916a")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D226")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 30.48 69.85 0)
 		(unit 1)
@@ -7824,6 +5503,15 @@
 				(font
 					(size 1 1)
 				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 30.48 72.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
@@ -7951,7 +5639,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 295.91 74.89 0)
 			(effects
 				(font
@@ -7959,7 +5647,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 295.91 74.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 295.91 72.39 0)
 			(effects
 				(font
@@ -8003,140 +5700,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 391.16 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4fd01e10-19c6-4cf4-ae53-92594bd4a4ba")
-		(property "Reference" "D244"
-			(at 391.16 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 391.16 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 391.16 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6b2df53e-3395-4b9b-afee-10627152cf81")
-		)
-		(pin "2"
-			(uuid "480494f3-90de-4526-ab90-47d5271f8e98")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D244")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 372.11 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "51621039-a6a0-419d-aeb3-393a0e01421a")
-		(property "Reference" "D163"
-			(at 372.11 59.73 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 372.11 64.73 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 372.11 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 372.11 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c4008473-5a87-40fa-90e7-c0779bc6152a")
-		)
-		(pin "2"
-			(uuid "04c6bfa3-f678-4cc2-a7f9-90403b7201a1")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D163")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 257.81 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8152,7 +5715,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 257.81 54.57 0)
 			(effects
 				(font
@@ -8160,7 +5723,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 257.81 54.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 257.81 52.07 0)
 			(effects
 				(font
@@ -8204,207 +5776,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 334.01 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "555856bd-1b85-49a6-9bba-e26f83ecc722")
-		(property "Reference" "D241"
-			(at 334.01 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 334.01 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 334.01 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 334.01 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 334.01 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5a55eb13-bf5e-4285-975f-241b7059c80f")
-		)
-		(pin "2"
-			(uuid "7eb8b9c6-3e09-4755-a316-bfb7b0b42db4")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D241")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 219.71 72.39 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "56d39c96-5daa-4e0c-bd2a-2a6f57e348a2")
-		(property "Reference" "D171"
-			(at 219.71 69.89 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 219.71 74.89 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 219.71 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 219.71 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "217e6ebd-d22e-49e7-a941-41e94e77514b")
-		)
-		(pin "2"
-			(uuid "bd47c3ac-3494-435d-ba58-20a90085dbd5")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D171")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 238.76 52.07 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "59555595-f265-4d0e-be2d-a04704f085d9")
-		(property "Reference" "D140"
-			(at 238.76 49.57 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 238.76 54.57 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 238.76 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c692aae8-ade4-4fdf-a9e1-e18e50123b19")
-		)
-		(pin "2"
-			(uuid "5f124d2a-bb41-43a6-b9be-342d0c854b50")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D140")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 353.06 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8420,7 +5791,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 353.06 34.25 0)
 			(effects
 				(font
@@ -8428,7 +5799,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 353.06 34.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 353.06 31.75 0)
 			(effects
 				(font
@@ -8487,7 +5867,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 334.01 34.25 0)
 			(effects
 				(font
@@ -8495,7 +5875,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 334.01 34.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 334.01 31.75 0)
 			(effects
 				(font
@@ -8539,73 +5928,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 238.76 72.39 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5e0e23d1-3716-4c63-b3e2-3881c30731d7")
-		(property "Reference" "D172"
-			(at 238.76 69.89 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 238.76 74.89 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 238.76 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2272216c-7a54-4480-96ef-c006206af1ed")
-		)
-		(pin "2"
-			(uuid "bbd8c578-ef63-4c22-894a-d4f3ce4e6398")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D172")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 257.81 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8621,7 +5943,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 257.81 34.25 0)
 			(effects
 				(font
@@ -8629,7 +5951,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 257.81 34.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 257.81 31.75 0)
 			(effects
 				(font
@@ -8688,7 +6019,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 353.06 85.05 0)
 			(effects
 				(font
@@ -8696,7 +6027,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 353.06 85.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 353.06 82.55 0)
 			(effects
 				(font
@@ -8755,7 +6095,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 314.96 64.73 0)
 			(effects
 				(font
@@ -8763,7 +6103,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 314.96 64.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 314.96 62.23 0)
 			(effects
 				(font
@@ -8822,7 +6171,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 162.56 64.73 0)
 			(effects
 				(font
@@ -8830,7 +6179,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 162.56 64.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 162.56 62.23 0)
 			(effects
 				(font
@@ -8889,7 +6247,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 181.61 54.57 0)
 			(effects
 				(font
@@ -8897,7 +6255,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 181.61 54.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 181.61 52.07 0)
 			(effects
 				(font
@@ -8941,73 +6308,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 372.11 72.39 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "650a0dc8-75ba-4e59-afb3-d5447da6c4a4")
-		(property "Reference" "D179"
-			(at 372.11 69.89 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 372.11 74.89 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 372.11 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 372.11 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "67fcb33a-3d8c-4bd0-bbaf-6ec143a887e2")
-		)
-		(pin "2"
-			(uuid "f66541f5-8e61-47c9-89a0-a5d5dd0578c7")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D179")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 143.51 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9023,7 +6323,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 143.51 74.89 0)
 			(effects
 				(font
@@ -9031,7 +6331,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 143.51 74.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 143.51 72.39 0)
 			(effects
 				(font
@@ -9075,73 +6384,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 162.56 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "66d25e3b-c9d5-4c34-9af7-63029af442c9")
-		(property "Reference" "D216"
-			(at 162.56 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 162.56 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 162.56 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 162.56 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5bc54932-65a7-4004-80ab-3eb35f263ca6")
-		)
-		(pin "2"
-			(uuid "f4556b7a-4de0-4202-a438-27a8a25f5b1e")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D216")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 162.56 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9157,7 +6399,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 162.56 85.05 0)
 			(effects
 				(font
@@ -9165,7 +6407,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 162.56 85.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 162.56 82.55 0)
 			(effects
 				(font
@@ -9209,207 +6460,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 391.16 82.55 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "66f903e7-d9bc-4ad9-8b9e-89d8c6345c01")
-		(property "Reference" "D196"
-			(at 391.16 80.05 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 391.16 85.05 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 391.16 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d60fc970-3d24-4398-901f-aa6f1e6ae629")
-		)
-		(pin "2"
-			(uuid "82e52ce9-cc75-40cf-81a3-c79f76681b81")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D196")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 238.76 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6754c228-fa68-4c23-8621-e2294c599481")
-		(property "Reference" "D236"
-			(at 238.76 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 238.76 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 238.76 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2c74350b-e093-4c48-b49b-94d6c9b5074b")
-		)
-		(pin "2"
-			(uuid "dc161a13-2247-478b-89e8-907a1111fbe7")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D236")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 276.86 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6d89dbf3-fed8-413c-bd06-6063041af0b8")
-		(property "Reference" "D222"
-			(at 276.86 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 276.86 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 276.86 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.86 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 276.86 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "73b63597-4d7d-4308-aee7-b459e32592bb")
-		)
-		(pin "2"
-			(uuid "7a6e3809-927a-4486-bfad-81b2d08aaca9")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D222")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 143.51 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9425,7 +6475,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 143.51 85.05 0)
 			(effects
 				(font
@@ -9433,7 +6483,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 143.51 85.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 143.51 82.55 0)
 			(effects
 				(font
@@ -9558,7 +6617,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 143.51 54.57 0)
 			(effects
 				(font
@@ -9566,7 +6625,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 143.51 54.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 143.51 52.07 0)
 			(effects
 				(font
@@ -9625,7 +6693,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 162.56 34.25 0)
 			(effects
 				(font
@@ -9633,7 +6701,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 162.56 34.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 162.56 31.75 0)
 			(effects
 				(font
@@ -9692,7 +6769,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 181.61 74.89 0)
 			(effects
 				(font
@@ -9700,7 +6777,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 181.61 74.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 181.61 72.39 0)
 			(effects
 				(font
@@ -9759,7 +6845,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 334.01 95.21 0)
 			(effects
 				(font
@@ -9767,7 +6853,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 334.01 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 334.01 92.71 0)
 			(effects
 				(font
@@ -9826,7 +6921,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 124.46 74.89 0)
 			(effects
 				(font
@@ -9834,7 +6929,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 124.46 74.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 124.46 72.39 0)
 			(effects
 				(font
@@ -9893,7 +6997,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 124.46 64.73 0)
 			(effects
 				(font
@@ -9901,7 +7005,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 124.46 64.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 124.46 62.23 0)
 			(effects
 				(font
@@ -9938,73 +7051,6 @@
 			(project "spotify_cat"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D150")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 219.71 31.75 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "75126f32-0363-44ed-a91c-daf55ff78eaa")
-		(property "Reference" "D107"
-			(at 219.71 29.25 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 219.71 34.25 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 219.71 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 219.71 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "98968d06-0a58-4066-bae7-f4da0ee56d3f")
-		)
-		(pin "2"
-			(uuid "8b78be5d-623a-48ae-97ca-29a6b4307cca")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D107")
 					(unit 1)
 				)
 			)
@@ -10159,7 +7205,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 257.81 85.05 0)
 			(effects
 				(font
@@ -10167,7 +7213,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 257.81 85.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 257.81 82.55 0)
 			(effects
 				(font
@@ -10226,7 +7281,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 181.61 85.05 0)
 			(effects
 				(font
@@ -10234,7 +7289,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 181.61 85.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 181.61 82.55 0)
 			(effects
 				(font
@@ -10359,7 +7423,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 200.66 54.57 0)
 			(effects
 				(font
@@ -10367,7 +7431,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 200.66 54.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 200.66 52.07 0)
 			(effects
 				(font
@@ -10426,7 +7499,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 162.56 54.57 0)
 			(effects
 				(font
@@ -10434,7 +7507,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 162.56 54.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 162.56 52.07 0)
 			(effects
 				(font
@@ -10544,73 +7626,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 391.16 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8d9dc504-eebd-47f0-a97d-8a0fd62ce6e1")
-		(property "Reference" "D228"
-			(at 391.16 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 391.16 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 391.16 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4dc37ae4-5789-467d-b35e-89edb90b8677")
-		)
-		(pin "2"
-			(uuid "76995da4-4c07-4012-ac0b-d2e872ce0ff7")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D228")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 200.66 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10626,7 +7641,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 200.66 85.05 0)
 			(effects
 				(font
@@ -10634,7 +7649,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 200.66 85.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 200.66 82.55 0)
 			(effects
 				(font
@@ -10693,7 +7717,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 353.06 54.57 0)
 			(effects
 				(font
@@ -10701,7 +7725,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 353.06 54.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 353.06 52.07 0)
 			(effects
 				(font
@@ -10760,7 +7793,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 276.86 34.25 0)
 			(effects
 				(font
@@ -10768,7 +7801,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 276.86 34.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 276.86 31.75 0)
 			(effects
 				(font
@@ -10812,73 +7854,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 143.51 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "98742a45-c6df-4711-b458-05c8cbde871f")
-		(property "Reference" "D231"
-			(at 143.51 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 143.51 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 143.51 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 143.51 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "548b83d1-d5f0-4fe3-8ab4-8e505a031150")
-		)
-		(pin "2"
-			(uuid "fc944b24-684a-4fb5-9143-1d2f97afc0ea")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D231")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 105.41 41.91 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10894,7 +7869,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 105.41 44.41 0)
 			(effects
 				(font
@@ -10902,7 +7877,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 105.41 44.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 105.41 41.91 0)
 			(effects
 				(font
@@ -10961,7 +7945,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 105.41 64.73 0)
 			(effects
 				(font
@@ -10969,7 +7953,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 105.41 64.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 105.41 62.23 0)
 			(effects
 				(font
@@ -11036,6 +8029,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C25765"
+			(at 30.48 97.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 30.48 95.25 0)
 			(effects
@@ -11095,7 +8097,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 276.86 64.73 0)
 			(effects
 				(font
@@ -11103,7 +8105,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 276.86 64.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 276.86 62.23 0)
 			(effects
 				(font
@@ -11162,7 +8173,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 353.06 64.73 0)
 			(effects
 				(font
@@ -11170,7 +8181,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 353.06 64.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 353.06 62.23 0)
 			(effects
 				(font
@@ -11229,7 +8249,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 276.86 95.21 0)
 			(effects
 				(font
@@ -11237,7 +8257,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 276.86 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 276.86 92.71 0)
 			(effects
 				(font
@@ -11281,207 +8310,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 295.91 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a1b8b716-1dac-4dc1-b67d-66927bbc2ab1")
-		(property "Reference" "D239"
-			(at 295.91 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 295.91 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 295.91 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 295.91 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 295.91 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "dda7e01a-4e4e-4b88-ae59-78e2bbb0529f")
-		)
-		(pin "2"
-			(uuid "a040c4d0-f58b-43f7-a1b4-9bdc98f9265e")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D239")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 238.76 41.91 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a3cbf4ca-3079-410d-8cb0-e025695a4a61")
-		(property "Reference" "D124"
-			(at 238.76 39.41 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 238.76 44.41 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 238.76 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "33e8c2cc-ac5e-455d-86dd-0c0f5450b752")
-		)
-		(pin "2"
-			(uuid "2f20da50-03ce-4c5e-bb7b-0b1a4307273a")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D124")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 162.56 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a56802a1-7e4b-47a6-aefa-44b7d09f0a75")
-		(property "Reference" "D232"
-			(at 162.56 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 162.56 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 162.56 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 162.56 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "56133dfd-e3e4-4bcf-8e92-50226c5ba636")
-		)
-		(pin "2"
-			(uuid "29f7d69f-e52f-44d0-b880-cd0be5b255bd")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D232")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 200.66 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11497,7 +8325,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 200.66 34.25 0)
 			(effects
 				(font
@@ -11505,7 +8333,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 200.66 34.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 200.66 31.75 0)
 			(effects
 				(font
@@ -11630,7 +8467,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 162.56 44.41 0)
 			(effects
 				(font
@@ -11638,7 +8475,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 162.56 44.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 162.56 41.91 0)
 			(effects
 				(font
@@ -11682,73 +8528,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 295.91 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a86864df-39e7-433e-8c45-377768b011d0")
-		(property "Reference" "D223"
-			(at 295.91 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 295.91 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 295.91 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 295.91 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 295.91 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fed36dc0-f32c-420e-a868-d660cf61db6c")
-		)
-		(pin "2"
-			(uuid "831a3083-a726-4e8e-97c6-41ebaa1a8a55")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D223")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 143.51 92.71 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11764,7 +8543,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 143.51 95.21 0)
 			(effects
 				(font
@@ -11772,7 +8551,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 143.51 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 143.51 92.71 0)
 			(effects
 				(font
@@ -11831,7 +8619,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 124.46 34.25 0)
 			(effects
 				(font
@@ -11839,7 +8627,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 124.46 34.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 124.46 31.75 0)
 			(effects
 				(font
@@ -11883,73 +8680,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 124.46 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ac2b7470-c778-4cac-b51c-d1a8c96d98ae")
-		(property "Reference" "D214"
-			(at 124.46 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 124.46 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 124.46 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 124.46 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b43ad9cb-33e5-47fc-bfd0-4ee3e627f4d1")
-		)
-		(pin "2"
-			(uuid "262b46be-5d46-4cfd-887e-f542dcb2f8d0")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D214")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 295.91 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11965,7 +8695,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 295.91 85.05 0)
 			(effects
 				(font
@@ -11973,7 +8703,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 295.91 85.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 295.91 82.55 0)
 			(effects
 				(font
@@ -12032,7 +8771,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 334.01 54.57 0)
 			(effects
 				(font
@@ -12040,7 +8779,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 334.01 54.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 334.01 52.07 0)
 			(effects
 				(font
@@ -12099,7 +8847,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 276.86 74.89 0)
 			(effects
 				(font
@@ -12107,7 +8855,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 276.86 74.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 276.86 72.39 0)
 			(effects
 				(font
@@ -12151,207 +8908,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 372.11 82.55 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "bc71f0cd-0a9d-45d0-98f8-60b2f9a9e6b6")
-		(property "Reference" "D195"
-			(at 372.11 80.05 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 372.11 85.05 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 372.11 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 372.11 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "26519b01-4638-4f1a-8385-fdfb5ec82a9a")
-		)
-		(pin "2"
-			(uuid "fae9ebdb-2eba-49fb-9660-a605b84fa066")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D195")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 391.16 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "bd0368f2-1f6e-4fd3-846f-45b1cb69430b")
-		(property "Reference" "D164"
-			(at 391.16 59.73 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 391.16 64.73 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 391.16 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9855ce13-6ff3-401c-ba2c-a407eb0dad73")
-		)
-		(pin "2"
-			(uuid "8feebd26-16d2-4cc8-9e52-aa8451de12fe")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D164")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 334.01 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "bf391053-e43f-4ba1-96ba-bbe87425d4a2")
-		(property "Reference" "D225"
-			(at 334.01 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 334.01 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 334.01 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 334.01 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 334.01 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5c3a2057-c5c0-4e3f-8253-9c2b4950a961")
-		)
-		(pin "2"
-			(uuid "8ae93b68-293d-4588-8c83-a1eb5f162d8c")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D225")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 181.61 41.91 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12367,7 +8923,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 181.61 44.41 0)
 			(effects
 				(font
@@ -12375,7 +8931,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 181.61 44.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 181.61 41.91 0)
 			(effects
 				(font
@@ -12419,73 +8984,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 372.11 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c02a1487-d7ce-4907-85c8-4d38873e9c3e")
-		(property "Reference" "D227"
-			(at 372.11 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 372.11 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 372.11 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 372.11 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9fe34fbe-0966-480e-9a62-0dd3ca79353b")
-		)
-		(pin "2"
-			(uuid "e4bb36e4-b605-488d-ae3c-8b6bc6619a22")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D227")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 124.46 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12501,7 +8999,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 124.46 85.05 0)
 			(effects
 				(font
@@ -12509,7 +9007,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 124.46 85.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 124.46 82.55 0)
 			(effects
 				(font
@@ -12552,140 +9059,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 391.16 52.07 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c4450bb5-e51b-416c-82fc-bef403e9d975")
-		(property "Reference" "D148"
-			(at 391.16 49.57 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 391.16 54.57 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 391.16 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b4ede704-2ecf-428d-b2d2-e832ae3a6d1d")
-		)
-		(pin "2"
-			(uuid "b911c3ce-3f9d-49cf-8e15-884e5f34547a")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D148")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 181.61 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c61310f6-12a5-4f55-8e3a-2eb2d64dba5c")
-		(property "Reference" "D217"
-			(at 181.61 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 181.61 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 181.61 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 181.61 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 181.61 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4ffc3e4e-9bd7-4acb-a391-acba44bbbdc1")
-		)
-		(pin "2"
-			(uuid "5ebc3d4e-5c18-4ffe-a288-a66c86615368")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D217")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 80.01 40.64 0)
 		(unit 1)
@@ -12708,6 +9081,15 @@
 				(font
 					(size 1 1)
 				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 80.01 43.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
@@ -12769,7 +9151,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 314.96 54.57 0)
 			(effects
 				(font
@@ -12777,7 +9159,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 314.96 54.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 314.96 52.07 0)
 			(effects
 				(font
@@ -12844,6 +9235,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 20.32 97.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 20.32 95.25 0)
 			(effects
@@ -12888,73 +9288,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 372.11 41.91 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "cb697583-1b1f-4ad1-830a-78d81c351077")
-		(property "Reference" "D131"
-			(at 372.11 39.41 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 372.11 44.41 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 372.11 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 372.11 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c6638496-f9eb-41b5-ba02-680bd423a0ee")
-		)
-		(pin "2"
-			(uuid "b88d42a5-c83e-4364-8777-fcd7c266fc18")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D131")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 181.61 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12970,7 +9303,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 181.61 64.73 0)
 			(effects
 				(font
@@ -12978,7 +9311,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 181.61 64.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 181.61 62.23 0)
 			(effects
 				(font
@@ -13037,7 +9379,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 295.91 44.41 0)
 			(effects
 				(font
@@ -13045,7 +9387,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 295.91 44.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 295.91 41.91 0)
 			(effects
 				(font
@@ -13104,7 +9455,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 257.81 95.21 0)
 			(effects
 				(font
@@ -13112,7 +9463,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 257.81 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 257.81 92.71 0)
 			(effects
 				(font
@@ -13171,7 +9531,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 200.66 64.73 0)
 			(effects
 				(font
@@ -13179,7 +9539,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 200.66 64.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 200.66 62.23 0)
 			(effects
 				(font
@@ -13223,140 +9592,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 105.41 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d03dc547-a7b3-490b-8ea0-de0a44a5997c")
-		(property "Reference" "D229"
-			(at 105.41 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 105.41 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 105.41 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "86c2a71d-9364-4347-9431-4e552dc5d34f")
-		)
-		(pin "2"
-			(uuid "ea8725eb-c984-4e18-9a9e-41c74e0bfc31")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D229")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 372.11 52.07 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d0d30af6-3c81-42c5-9b05-0f14980f3a21")
-		(property "Reference" "D147"
-			(at 372.11 49.57 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 372.11 54.57 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 372.11 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 372.11 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "82af678f-ab4f-471c-ac5e-446f5adbd90b")
-		)
-		(pin "2"
-			(uuid "4f1acf88-5638-48cd-a915-fd5aa87da400")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D147")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 314.96 92.71 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13372,7 +9607,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 314.96 95.21 0)
 			(effects
 				(font
@@ -13380,7 +9615,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 314.96 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 314.96 92.71 0)
 			(effects
 				(font
@@ -13439,7 +9683,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 314.96 44.41 0)
 			(effects
 				(font
@@ -13447,7 +9691,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 314.96 44.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 314.96 41.91 0)
 			(effects
 				(font
@@ -13491,73 +9744,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 391.16 41.91 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d5314ff8-276b-4ec0-afa8-a85c6a853750")
-		(property "Reference" "D132"
-			(at 391.16 39.41 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 391.16 44.41 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 391.16 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b0347041-2f4d-4cc9-a7a3-3c7fbd7bae2a")
-		)
-		(pin "2"
-			(uuid "dc75d248-be41-429c-bc74-65c1462207e0")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D132")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 334.01 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13573,7 +9759,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 334.01 85.05 0)
 			(effects
 				(font
@@ -13581,7 +9767,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 334.01 85.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 334.01 82.55 0)
 			(effects
 				(font
@@ -13625,73 +9820,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 314.96 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "dc9a504b-bae3-4b8a-b867-e72bb1063b8c")
-		(property "Reference" "D240"
-			(at 314.96 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 314.96 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 314.96 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 314.96 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 314.96 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d1bbf9e2-7d25-4429-b21f-7f5b59e8bdc4")
-		)
-		(pin "2"
-			(uuid "b719a890-df7b-4709-b123-e1aca042b15e")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D240")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 295.91 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13707,7 +9835,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 295.91 54.57 0)
 			(effects
 				(font
@@ -13715,7 +9843,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 295.91 54.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 295.91 52.07 0)
 			(effects
 				(font
@@ -13759,73 +9896,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 372.11 92.71 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "df87eea4-37d1-46bd-bff9-ad8aa44bfd27")
-		(property "Reference" "D211"
-			(at 372.11 90.21 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 372.11 95.21 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 372.11 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 372.11 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b9608191-7d75-4470-adda-d71b8f63708c")
-		)
-		(pin "2"
-			(uuid "ac897237-4716-4903-a49f-dc6c7a9de1b6")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D211")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 295.91 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13841,7 +9911,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 295.91 34.25 0)
 			(effects
 				(font
@@ -13849,7 +9919,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 295.91 34.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 295.91 31.75 0)
 			(effects
 				(font
@@ -13908,7 +9987,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 334.01 74.89 0)
 			(effects
 				(font
@@ -13916,7 +9995,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 334.01 74.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 334.01 72.39 0)
 			(effects
 				(font
@@ -13960,73 +10048,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 372.11 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e49c1d1e-06d2-4e84-99ac-3d5a33f8ef83")
-		(property "Reference" "D243"
-			(at 372.11 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 372.11 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 372.11 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 372.11 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "24377e09-6f39-4cf2-b8cb-56749961f829")
-		)
-		(pin "2"
-			(uuid "e8a5303d-5f4b-4f5d-892f-33d0c109fb00")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D243")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 353.06 92.71 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14042,7 +10063,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 353.06 95.21 0)
 			(effects
 				(font
@@ -14050,7 +10071,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 353.06 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 353.06 92.71 0)
 			(effects
 				(font
@@ -14087,140 +10117,6 @@
 			(project "spotify_cat"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D210")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 238.76 92.71 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e76675be-affb-40bd-9f48-57a29ad10cc9")
-		(property "Reference" "D204"
-			(at 238.76 90.21 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 238.76 95.21 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 238.76 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1144b5c9-0552-4661-9970-a79438bbb6c8")
-		)
-		(pin "2"
-			(uuid "80ef3dc9-127e-4fea-a4b5-861e55d59b3c")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D204")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 314.96 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e7c20611-b5d9-48e9-b184-89ee065c72c3")
-		(property "Reference" "D224"
-			(at 314.96 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 314.96 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 314.96 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 314.96 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 314.96 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "950c1e89-7964-4ef8-b1dc-543d48112a94")
-		)
-		(pin "2"
-			(uuid "dec5a42d-3e11-44bd-9630-fea6065a9335")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D224")
 					(unit 1)
 				)
 			)
@@ -14309,7 +10205,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 124.46 44.41 0)
 			(effects
 				(font
@@ -14317,7 +10213,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 124.46 44.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 124.46 41.91 0)
 			(effects
 				(font
@@ -14360,73 +10265,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 219.71 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "eb03df94-c80c-460b-b0ab-df69b64efa5b")
-		(property "Reference" "D155"
-			(at 219.71 59.73 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 219.71 64.73 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 219.71 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 219.71 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9b5ffca6-948e-4fff-a6c5-579f3ea6f4fd")
-		)
-		(pin "2"
-			(uuid "241035cc-3b6f-4384-af8a-14844af430f3")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D155")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 90.17 40.64 0)
 		(unit 1)
@@ -14449,6 +10287,15 @@
 				(font
 					(size 1 1)
 				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 90.17 43.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
@@ -14495,73 +10342,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 372.11 31.75 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ee093a1c-095e-44c4-9801-fec343061ca5")
-		(property "Reference" "D115"
-			(at 372.11 29.25 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 372.11 34.25 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 372.11 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 372.11 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 372.11 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "932d2c38-5d51-42ac-8817-23cf89f7577d")
-		)
-		(pin "2"
-			(uuid "c9b1ca9e-2d4a-472b-961d-98472aafd097")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 314.96 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14577,7 +10357,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 314.96 74.89 0)
 			(effects
 				(font
@@ -14585,7 +10365,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 314.96 74.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 314.96 72.39 0)
 			(effects
 				(font
@@ -14629,207 +10418,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 353.06 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f23f245b-b60f-4150-9b4e-9e69d1c1e250")
-		(property "Reference" "D242"
-			(at 353.06 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 353.06 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 353.06 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 353.06 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 353.06 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "434e3860-f6cb-4346-a836-bc609a881003")
-		)
-		(pin "2"
-			(uuid "2638ef2d-bb75-4315-b339-0e525a579025")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D242")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 124.46 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f40b3c50-9250-4c36-94f0-581ae8edd4bb")
-		(property "Reference" "D230"
-			(at 124.46 110.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 124.46 115.53 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 124.46 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 124.46 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f1d3c623-b21e-4501-b5f5-2a183953e6c7")
-		)
-		(pin "2"
-			(uuid "83ba15d3-922c-499c-bf17-dbd64fb92f3f")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D230")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 391.16 31.75 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f6370af7-9bc8-4d43-94c6-b8d432244558")
-		(property "Reference" "D116"
-			(at 391.16 29.25 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 391.16 34.25 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 391.16 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 31.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6101413d-8780-46a5-a222-c9b209919ace")
-		)
-		(pin "2"
-			(uuid "a3e7f10f-38b9-4e4a-8804-31fe4db0960a")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 162.56 92.71 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14845,7 +10433,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 162.56 95.21 0)
 			(effects
 				(font
@@ -14853,7 +10441,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 162.56 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 162.56 92.71 0)
 			(effects
 				(font
@@ -14897,73 +10494,6 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 200.66 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f853c50b-97c2-4d34-a188-93179f399d8c")
-		(property "Reference" "D218"
-			(at 200.66 100.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "pink"
-			(at 200.66 105.37 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 200.66 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7d5a5071-4ed3-4f9d-b764-0f8a0e6130e4")
-		)
-		(pin "2"
-			(uuid "9d072bf4-cf4a-4b71-9dfc-9c5c2cf24a57")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
-					(reference "D218")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
 		(at 124.46 92.71 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14979,7 +10509,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 124.46 95.21 0)
 			(effects
 				(font
@@ -14987,7 +10517,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 124.46 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 124.46 92.71 0)
 			(effects
 				(font
@@ -15046,7 +10585,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 143.51 64.73 0)
 			(effects
 				(font
@@ -15054,7 +10593,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 143.51 64.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 143.51 62.23 0)
 			(effects
 				(font
@@ -15113,7 +10661,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 200.66 95.21 0)
 			(effects
 				(font
@@ -15121,7 +10669,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 200.66 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 200.66 92.71 0)
 			(effects
 				(font
@@ -15180,7 +10737,7 @@
 				)
 			)
 		)
-		(property "Value" "pink"
+		(property "Value" "purple"
 			(at 257.81 74.89 0)
 			(effects
 				(font
@@ -15188,7 +10745,16 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "LCSC" "C51933300"
+			(at 257.81 74.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 257.81 72.39 0)
 			(effects
 				(font

@@ -18,8 +18,3 @@
 - 2x speakers
 - LiPo with DW01A + FS8205A protection
 - USB-C
-
-## Todo
-
-- PCB layout
-- firmware
