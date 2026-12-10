@@ -57,6 +57,7 @@ Not on the board,,,,,,,,,,
 ,Tectonic TEBM28C10-4/A,speaker,1,19.99,19.99,OCO Industrial,TEBM28C10-4/A,https://ocoindustrial.com/pair-of-tectonic-tebm28c10-4-a-bmr-full-range-speakers-4-ohm-1-1-8,,"comes as a pair, need 1"
 ,"2"" ST7789 IPS screen module, 240x320, 8 pin",color screen,1,1.89,1.89,AliExpress,1005012615180387,https://www.aliexpress.com/item/1005012615180387.html,,"C$2.59, pins should read GND VCC SCL SDA RES DC CS BLK, J5 is wired for that"
 ,wired earbuds 3.5mm,,1,9.30,9.30,Best Buy,14366154,https://bestbuy.ca/en-ca/product/uolo-pulse-premium-wired-earbuds-with-remote-microphone-3-5mm-in-ear-stereo-headphone-earphone-metallic-red/14366154,,"$12.99 CAD, any 3.5mm pair works"
+,Shuntian PM2.5X6 screw,holds the board down in the case,4,0.01,0.04,LCSC,C357537,https://www.lcsc.com/product-detail/phillips-pan-head-machine-screws_Shuntian-PM2-5X6_C357537.html,,"M2.5 x 6mm pan head, cuts its own thread in the 2.2mm holes in the printed posts, price is an estimate"
 "JLC order (2 boards assembled, fees from jlcpcb.com/help/article/pcb-assembly-price)",,,,,,,,,,
 ,4 layer PCB,5 pcs,1,33.70,33.70,JLCPCB,,https://cart.jlcpcb.com/quote,,real quote from uploading the gerbers
 ,Economic PCBA setup,JLC places the bottom side,1,8.18,8.18,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,2 boards is the minimum
@@ -67,4 +68,4 @@ Not on the board,,,,,,,,,,
 ,shipping,UPS,1,25.08,25.08,JLCPCB,,https://cart.jlcpcb.com/quote,,from the quote page
 ,shipping,parts I solder,1,0.00,0.00,LCSC,,https://www.lcsc.com/,,ships in the same box as the JLC order
 ,shipping,"Adafruit, AliExpress, Best Buy",1,20.00,20.00,,,https://www.adafruit.com/shipping,,estimate
-Total,,,,,197.62,,,,,
+Total,,,,,197.66,,,,,
