@@ -3,7 +3,7 @@ title: "Spotify Display"
 github: "https://github.com/flyingf15h/catloaf-deck"
 description: "A cat-shaped speaker that plays my Spotify music and also works offline."
 created_at: "2026-12-01"
-total_time: "44h"
+total_time: "45.5h"
 ---
 
 ## December 1, 2026: project vision
@@ -260,3 +260,12 @@ Trying to finish the bom made me realize it would be way too expensive, so I mad
 - moved usb c charger to the back so i could balance out the front parts to look more symmetric
 
 **Total time spent: 2h 30m**
+
+## December 10, 2026: Case CADding
+
+I wasn't sure whether or not to add a case for this but decided to just make one since it's not much more work. I made a basic open top case in Onshape for the board to sit on so the components on the back are all contained. I used the board outline, added 4 posts for M2.5 screws, holes for USB-C, power, and the microSD, and notches to remove the board.
+
+![case from the top](images/case_onshape_top.png)
+![case from an angle](images/case_onshape_angle.png)
+
+**Total time spent: 1h 30m**
