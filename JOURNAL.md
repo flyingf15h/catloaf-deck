@@ -3,7 +3,7 @@ title: "Spotify Display"
 github: "https://github.com/flyingf15h/catloaf-deck"
 description: "A cat-shaped speaker that plays my Spotify music and also works offline."
 created_at: "2026-12-01"
-total_time: "45.5h"
+total_time: "48.5h"
 ---
 
 ## December 1, 2026: project vision
@@ -262,3 +262,12 @@ I wasn't sure whether or not to add a case for this but decided to just make one
 ![](https://fabricate.hackclub-assets.com/8bd11aa22f24e5938c701910ac070cb5d3a9ec88ac873a68c3f0ddcb77629c61/image-png/image.png)
 
 **Total time spent: 1h 30m**
+
+## December 25, 2026: Silkscreen decor
+
+A long break for exams and now I'm in China but I've had some time to work on it. The board was looking much to blank so I added some silkscreen decor. I originally wanted an aquatic theme but after a lot of tweaking I went with the current mix of fish / soundwave visualizer / water decor. I had to make the board a bit bigger to have enough thickness in the wave lines.
+
+![silkscreen art](images/silkscreen_art.png)
+![board with the silkscreen](images/silkscreen_board.png)
+
+**Total time spent: 3h**
