@@ -3,7 +3,7 @@ title: "Spotify Display"
 github: "https://github.com/flyingf15h/catloaf-deck"
 description: "A cat-shaped speaker that plays my Spotify music and also works offline."
 created_at: "2026-12-01"
-total_time: "48.5h"
+total_time: "50.5h"
 ---
 
 ## December 1, 2026: project vision
@@ -271,3 +271,17 @@ A long break for exams and now I'm in China but I've had some time to work on it
 ![board with the silkscreen](images/silkscreen_board.png)
 
 **Total time spent: 3h**
+
+## December 25, 2026: Upsized case and firmware for main features
+
+Sized up the case for the new pcb
+
+![upsized case](images/case_upsized.png)
+
+I also wrote the main features for the player in Arduino so I can upload mp3 files from my laptop, play songs and skip forwards / backwards. I referenced [Espressif's USB upload example](https://github.com/espressif/arduino-esp32/blob/master/libraries/SD_MMC/examples/SD2USBMSC/SD2USBMSC.ino) for the code but rewritten to fit the player
+
+![usb upload code](images/firmware_usb_upload.png)
+
+Once I have the pcb to test on I'll add screen and led graphics but this is all I need for now
+
+**Total time spent: 2h**
