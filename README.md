@@ -1,6 +1,6 @@
 # catloaf-deck
 
-A cat shaped music player and speaker. It runs off an ESP32-S3 and plays songs through a speaker or wired headphones (usb-c or headphone jack both work). It comes with a screen, LED matrix, three keys, a joystick and a volume knob.
+A cat shaped music player and speaker. You can upload songs from a laptop or directly to the microsd. It runs off an ESP32-S3 and plays songs through a speaker or wired headphones (usb-c or headphone jack).
 
 I made this because I wanted a portable multiuse music player x macropad that I could repurpose for other functions if I ever got tired of a music player. The board outline is shaped after Pusheen.
 
@@ -38,7 +38,7 @@ KiCad files and [gerbers](hardware/gerbers.zip) are in [hardware](hardware).
 ![pcb front](images/pcb_front.png)
 ![pcb back](images/pcb_back.png)
 
-4 layers (signals on the outside, ground and 5V planes inside)
+The board is 4 layers with LEDs and controls on the front and everything else on the back. 
 
 **Components**
 - ESP32-S3-WROOM-1 (N8R2) *main chip*
@@ -64,7 +64,9 @@ Screen, battery and speaker are off the board
 
 ## Firmware
 
-Sketch is in [firmware/catloaf](firmware/catloaf). It plays and skips songs, plays through USB-C headphones and lets you copy mp3s onto the card over USB. 
+WIP sketch is in [firmware/catloaf](firmware/catloaf). It plays and skips songs, plays through USB-C headphones and lets you copy mp3s onto the card over USB. 
+
+LED matrix and screen graphics not added yet (songs display title and time left text).
 
 ## Libraries and references
 
