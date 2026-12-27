@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "LED matrix")
-		(comment 1 "IS31FL3731 16x9 charlieplex, I2C 0x74, row r = anode C?r, cathodes skip the row pin")
+		(comment 1 "IS31FL3731 12x7 charlieplex, I2C 0x74, row r = anode C?r, cathodes skip the row pin")
 	)
 	(lib_symbols
 		(symbol "Device:C"

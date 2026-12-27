@@ -1,20 +1,164 @@
 # catloaf-deck
 
+A cat shaped music player and speaker. It runs off an ESP32-S3 and plays songs through a speaker or wired headphones (usb-c or headphone jack both work). It comes with a screen, LED matrix, three keys, a joystick and a volume knob.
+
+I made this because I wanted a portable multiuse music player x macropad that I could repurpose for other functions if I ever got tired of a music player. The board outline is shaped after Pusheen.
+
+![full assembly](images/assembly.png)
+
+## CAD
+
+The case is an open top tray to contain the electronics beneath the main board. The board screws onto four posts, and there are cutouts for USB-C, the power switch and the microSD card.
+
+- FreeCAD source: [CAD/case.FCStd](CAD/case.FCStd)
+- Full assembly: [CAD/assembly.step](CAD/assembly.step)
+- Case only: [CAD/case.step](CAD/case.step), [CAD/case.stl](CAD/case.stl)
+
+![case](images/case_render.png)
+
 ## Schematic
 
-![schematic](hardware/spotify_cat.png)
+<details>
+<summary>Main board and LED matrix</summary>
 
-## Parts
+Main board:
 
-- ESP32-S3-WROOM-1 (N16R8)
-- 2x MAX98357A
-- TP4056
-- ME6211
-- TPS61023
+![main schematic](images/schematic_main.png)
+
+LED matrix:
+
+![LED matrix schematic](images/schematic_matrix.png)
+
+</details>
+
+## PCB
+
+KiCad files and [gerbers](hardware/gerbers.zip) are in [hardware](hardware).
+
+![pcb front](images/pcb_front.png)
+![pcb back](images/pcb_back.png)
+
+4 layers (signals on the outside, ground and 5V planes inside)
+
+**Components**
+- ESP32-S3-WROOM-1 (N8R2) *main chip*
+- TP4056 *charges the battery from USB-C*
+- DW01A + HJ8205 *battery protection*
+- SRV05-4 *ESD protection on USB*
+- ME6211 *3.3V regulator*
+- TPS61023 *5V boost for the amp and LEDs*
+- AO3401A x2 + SS34 *sends 5V out of the USB-C port for headphones*
+- MAX98357A *speaker amp*
+- PCM5102A *DAC for the headphone jack*
+- IS31FL3731 *LED driver*
+- microSD slot
 - ST7789 2" screen
-- microSD
-- EC11 encoder
-- 5x switches
-- 2x speakers
-- LiPo with DW01A + FS8205A protection
-- USB-C
+- previous, play, next keys
+- joystick and EC11 volume knob
+
+## Wiring
+
+Screen, battery and speaker are off the board
+
+![wiring diagram](images/wiring.png)
+
+## Firmware
+
+Sketch is in [firmware/catloaf](firmware/catloaf). It plays and skips songs, plays through USB-C headphones and lets you copy mp3s onto the card over USB. 
+
+## Libraries and references
+
+- ESP32-audioI2S schreibfaul1 - https://github.com/schreibfaul1/ESP32-audioI2S
+- Adafruit ST7735 and ST7789 Library Adafruit - https://github.com/adafruit/Adafruit-ST7735-Library
+- Adafruit GFX Library Adafruit - https://github.com/adafruit/Adafruit-GFX-Library
+- Arduino core for the ESP32 (SD_MMC, SPI, USB, USBMSC) Espressif - https://github.com/espressif/arduino-esp32
+- SD2USBMSC example Espressif - https://github.com/espressif/arduino-esp32/blob/master/libraries/SD_MMC/examples/SD2USBMSC/SD2USBMSC.ino
+- usb_host_uac Espressif - https://components.espressif.com/components/espressif/usb_host_uac
+- keyswitch-kicad-library perigoso - https://github.com/perigoso/keyswitch-kicad-library
+
+## Journal
+
+The full journal is in [JOURNAL.md](JOURNAL.md).
+
+## BOM
+
+<details>
+<summary>Parts and prices</summary>
+
+Prices are in USD. The full version with part numbers and notes is in [BOM.csv](BOM.csv).
+
+| Part | For | Qty | Total (USD) | Link |
+|---|---|---|---|---|
+| **Main board** | | | | |
+| ESP32-S3-WROOM-1-N8R2 | main chip, wifi + bluetooth | 1 | 4.63 | [LCSC](https://www.lcsc.com/product-detail/C2913204.html) |
+| TS-1187A button | reset and boot | 2 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C318884.html) |
+| **USB-C power + battery** | | | | |
+| USB-C port (HRO TYPE-C-31-M-12) | charging and flashing | 1 | 0.19 | [LCSC](https://www.lcsc.com/product-detail/C165948.html) |
+| 5.1kΩ resistor 0402 | CC pull downs so chargers give 5V | 2 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25905.html) |
+| SRV05-4 | ESD protection on the USB lines | 1 | 0.09 | [LCSC](https://www.lcsc.com/product-detail/C7420376.html) |
+| TP4056 | LiPo charger | 1 | 0.18 | [LCSC](https://www.lcsc.com/product-detail/C16581.html) |
+| green LED 0603 | lights up when charged | 1 | 0.01 | [LCSC](https://www.lcsc.com/product-detail/C965804.html) |
+| DW01A | battery protection | 1 | 0.05 | [LCSC](https://www.lcsc.com/product-detail/C351410.html) |
+| HJ8205 | battery protection MOSFETs | 1 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C20069150.html) |
+| JST PH 2 pin | battery connector | 1 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C173752.html) |
+| ME6211C33M5G | 3.3V regulator | 1 | 0.06 | [LCSC](https://www.lcsc.com/product-detail/C82942.html) |
+| TPS61023DRL | 5V boost for the amp and LEDs | 1 | 0.24 | [LCSC](https://www.lcsc.com/product-detail/C919459.html) |
+| 1uH inductor 4x4mm | for the boost | 1 | 0.06 | [LCSC](https://www.lcsc.com/product-detail/C52024144.html) |
+| 200kΩ resistor 0402 | boost feedback | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25764.html) |
+| 27kΩ resistor 0402 | boost feedback | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25771.html) |
+| 470kΩ resistor 0402 |  | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25790.html) |
+| SS34 | diodes for the power path and usb-c headphones | 2 | 0.07 | [LCSC](https://www.lcsc.com/product-detail/C8678.html) |
+| AO3401A | P-MOSFETs for the power switches | 4 | 0.41 | [LCSC](https://www.lcsc.com/product-detail/C15127.html) |
+| 2N7002 | turns on 5V for usb-c headphones | 1 | 0.02 | [LCSC](https://www.lcsc.com/product-detail/C8545.html) |
+| MSK12C02 slide switch | power switch | 1 | 0.06 | [LCSC](https://www.lcsc.com/product-detail/C431540.html) |
+| **Audio** | | | | |
+| PCM5102A | DAC for the headphone jack | 1 | 1.46 | [LCSC](https://www.lcsc.com/product-detail/C107671.html) |
+| MAX98357A | speaker amp | 1 | 1.33 | [LCSC](https://www.lcsc.com/product-detail/C910544.html) |
+| CUI SJ1-3525N | 3.5mm headphone jack | 1 | 1.58 | [LCSC](https://www.lcsc.com/product-detail/C20182915.html) |
+| Molex PicoBlade 53261-0271 | speaker connector | 1 | 0.15 | [LCSC](https://www.lcsc.com/product-detail/C177225.html) |
+| 100uF 6.3V 1206 | bulk cap for the amp | 1 | 0.09 | [LCSC](https://www.lcsc.com/product-detail/C15008.html) |
+| **LED matrix** | | | | |
+| IS31FL3731 | drives the LED matrix | 1 | 1.38 | [LCSC](https://www.lcsc.com/product-detail/C191206.html) |
+| purple LED 0603 | matrix LEDs (12 x 7) | 84 | 0.93 | [LCSC](https://www.lcsc.com/product-detail/C51933300.html) |
+| **Screen + storage** | | | | |
+| 1x8 female header 2.54mm | screen plugs in here | 1 | 0.23 | [LCSC](https://www.lcsc.com/product-detail/C5159938.html) |
+| Hirose DM3AT microSD slot | music storage | 1 | 1.40 | [LCSC](https://www.lcsc.com/product-detail/C114218.html) |
+| **Controls** | | | | |
+| Kailh Choc hotswap socket | prev / next / play keys | 1 | 2.50 | [Adafruit](https://www.adafruit.com/product/5118) |
+| Alps SKRHABE010 | 5 way joystick | 1 | 0.78 | [LCSC](https://www.lcsc.com/product-detail/C139794.html) |
+| EC11E encoder with push switch | volume encoder | 1 | 2.55 | [LCSC](https://www.lcsc.com/product-detail/C370986.html) |
+| Slim rubber encoder knob, D-shaft | fits on the volume encoder | 1 | 0.75 | [Adafruit](https://www.adafruit.com/product/5093) |
+| **Passives** | | | | |
+| 100nF 0402 | capacitor | 10 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C1525.html) |
+| 10uF 0805 | capacitor | 6 | 0.41 | [LCSC](https://www.lcsc.com/product-detail/C15850.html) |
+| 1uF 0402 | capacitor | 3 | 0.02 | [LCSC](https://www.lcsc.com/product-detail/C52923.html) |
+| 22uF 0805 | capacitor | 4 | 0.95 | [LCSC](https://www.lcsc.com/product-detail/C45783.html) |
+| 10nF 0402 | capacitor | 2 | 0.01 | [LCSC](https://www.lcsc.com/product-detail/C15195.html) |
+| 2.2uF 0402 | capacitor | 3 | 0.01 | [LCSC](https://www.lcsc.com/product-detail/C12530.html) |
+| 2.2nF 0402 | capacitor | 2 | 0.01 | [LCSC](https://www.lcsc.com/product-detail/C1531.html) |
+| 2kΩ 0402 | resistor | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C4109.html) |
+| 1kΩ 0402 | resistor | 2 | 0.01 | [LCSC](https://www.lcsc.com/product-detail/C11702.html) |
+| 100Ω 0402 | resistor | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25076.html) |
+| 100kΩ 0402 | resistor | 8 | 0.02 | [LCSC](https://www.lcsc.com/product-detail/C25741.html) |
+| 10kΩ 0402 | resistor | 14 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C25744.html) |
+| 4.7kΩ 0402 | resistor | 2 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25900.html) |
+| 470Ω 0402 | resistor | 2 | 0.01 | [LCSC](https://www.lcsc.com/product-detail/C25117.html) |
+| 20kΩ 0402 | resistor | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25765.html) |
+| **Not on the board** | | | | |
+| LiPo battery 2000mAh, 103450, JST PH 2.0 |  | 1 | 2.11 | [AliExpress](https://www.aliexpress.com/item/1005008129110763.html) |
+| Dayton Audio CE32A-4 | speaker, 1-1/4" 4 ohm | 1 | 6.45 | [Parts Express](https://www.parts-express.com/Dayton-Audio-CE32A-4-1-1-4-Mini-Speaker-4-Ohm-285-103) |
+| 2" ST7789 IPS screen module, 240x320, 8 pin | color screen | 1 | 1.89 | [AliExpress](https://www.aliexpress.com/item/1005012615180387.html) |
+| Shuntian PM2.5X6 screw | holds the board down in the case | 4 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/phillips-pan-head-machine-screws_Shuntian-PM2-5X6_C357537.html) |
+| **JLC order** | | | | |
+| 4 layer PCB | 5 pcs | 1 | 33.70 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| Economic PCBA setup | JLC places the bottom side | 1 | 8.18 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| stencil |  | 1 | 1.53 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| solder joints | 346 per board x 2 | 692 | 1.11 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| extended part fee |  | 11 | 33.77 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| parts for the spare board |  | 1 | 13.24 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| shipping | UPS | 1 | 25.08 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| shipping | parts I solder | 1 | 0.00 | |
+| shipping | Adafruit, AliExpress, Parts Express | 1 | 20.00 | [link](https://www.adafruit.com/shipping) |
+| **Total with shipping** | | | **169.95** | |
+
+</details>

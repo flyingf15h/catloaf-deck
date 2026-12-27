@@ -7,6 +7,7 @@
 #include <USBMSC.h>
 #include <Adafruit_ST7789.h>
 #include <Audio.h>
+#include "headphones.h"
 
 #define LCD_SCK 12
 #define LCD_MOSI 13
@@ -37,6 +38,8 @@ int volume = 8;
 int lastKnob = HIGH;
 bool paused = false;
 bool uploading = false;
+bool usbAudio = false;
+unsigned long lastCheck = 0;
 unsigned long lastDraw = 0;
 
 volatile bool songEnded = false;
@@ -152,6 +155,8 @@ void setup() {
   pinMode(KNOB_A, INPUT_PULLUP);
   pinMode(KNOB_B, INPUT_PULLUP);
   pinMode(HEADPHONES, INPUT);
+  pinMode(USB_POWER, OUTPUT);
+  digitalWrite(USB_POWER, LOW);
   pinMode(AMP_ON, OUTPUT);
   pinMode(LCD_BL, OUTPUT);
   digitalWrite(LCD_BL, HIGH);
@@ -171,6 +176,20 @@ void setup() {
   audio.setPinout(I2S_BCLK, I2S_LRC, I2S_DOUT);
   audio.setVolume(volume);
 
+  int song = 0;
+  if (esp_reset_reason() == ESP_RST_SW) {
+    usbAudio = bootMode == HEADPHONE_MODE;
+    song = savedSong;
+  }
+  bootMode = 0;
+
+  if (usbAudio) {
+    findSongs();
+    startHeadphones();
+    playSong(song);
+    return;
+  }
+
   usbDrive.vendorID("catloaf");
   usbDrive.productID("songs");
   usbDrive.onRead(usbRead);
@@ -181,7 +200,7 @@ void setup() {
   USB.begin();
 
   findSongs();
-  playSong(0);
+  playSong(song);
 }
 
 void loop() {
@@ -189,7 +208,14 @@ void loop() {
 
   if (pluggedIn && !uploading) startUpload();
   if (!pluggedIn && uploading) stopUpload();
-  if (uploading || songCount == 0) return;
+  if (uploading) return;
+
+  if (usbAudio && earbudsGone) restartAs(0, current);
+  if (!usbAudio && millis() - lastCheck > 1000) {
+    lastCheck = millis();
+    if (usbHeadphones()) restartAs(HEADPHONE_MODE, current);
+  }
+  if (songCount == 0) return;
 
   if (pressed(PREV)) playSong(current - 1);
   if (pressed(NEXT) || songEnded) playSong(current + 1);
@@ -207,7 +233,7 @@ void loop() {
   lastKnob = knob;
 
   // mute the speaker when headphones are in
-  digitalWrite(AMP_ON, !digitalRead(HEADPHONES));
+  digitalWrite(AMP_ON, !digitalRead(HEADPHONES) && !earbudsReady);
 
   if (millis() - lastDraw > 500) {
     lastDraw = millis();

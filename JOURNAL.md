@@ -1,9 +1,8 @@
 ---
-title: "Spotify Display"
+title: "Catloaf Music Player"
 github: "https://github.com/flyingf15h/catloaf-deck"
-description: "A cat-shaped speaker that plays my Spotify music and also works offline."
 created_at: "2026-12-01"
-total_time: "50.5h"
+total_time: "51.5h"
 ---
 
 ## December 1, 2026: project vision
@@ -193,7 +192,7 @@ After the routing I cleaned up the front since the face is exposed copper, moved
 
 ![rerouted board](images/rerouted.png)
 
-**Total time spent: 5h**
+**Total time spent: 4h**
 
 ## December 9, 2026: LED Matrix and better speaker
 
@@ -253,13 +252,15 @@ Trying to finish the bom made me realize it would be way too expensive, so I mad
 - removed FUSB302 USB-PD chip, the TPS2069C and its MOSFET
 - moved usb c charger to the back so i could balance out the front parts to look more symmetric
 
+![bom spreadsheet](images/bom_sheet.png)
+
 **Total time spent: 2h 30m**
 
 ## December 10, 2026: Case CADding
 
-I wasn't sure whether or not to add a case for this but decided to just make one since it's not much more work. I made a basic open top case in FreeCad for the board to sit on so the components on the back are all contained. I used the board outline, added 4 posts for M2.5 screws, holes for USB-C, power, and the microSD, and notches to remove the board.
+I wasn't sure whether or not to add a case for this but decided to just make one since it's not much more work. I made a basic open top case for the board to sit on so the components on the back are all contained. I used the board outline, added 4 posts for M2.5 screws, holes for USB-C, power, and the microSD, and notches to remove the board.
 
-![](https://fabricate.hackclub-assets.com/8bd11aa22f24e5938c701910ac070cb5d3a9ec88ac873a68c3f0ddcb77629c61/image-png/image.png)
+![case in FreeCAD](images/case_freecad.png)
 
 **Total time spent: 1h 30m**
 
@@ -283,5 +284,15 @@ I also wrote the main features for the player in Arduino so I can upload mp3 fil
 ![usb upload code](images/firmware_usb_upload.png)
 
 Once I have the pcb to test on I'll add screen and led graphics but this is all I need for now
+
+**Total time spent: 2h**
+
+## December 28, 2026: Polishing
+
+Last things before submission, I got usb-c headphones so I brought back headphone functionality I got rid of earlier to save costs. I also switched to a cheaper speaker Dayton CE32A-4 and made the case deeper to make space.
+
+I finally wrote up the readme and organized the github repo for submission
+
+![readme](images/readme.png)
 
 **Total time spent: 2h**
