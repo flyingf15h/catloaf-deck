@@ -55,7 +55,7 @@ I also cleaned up and organized the schematic to finish it up so I can start on 
 
 **Total time spent: 2h**
 
-## December 4, 2026: Set up PCB and board outline
+## December 4, 2026: set up pcb and board outline
 
 I imported the schematic parts to the pcb editor to start making the board and set down the main components like the keys, knob, screen header and ESP32 in place. I drew the outline of the board based on pusheen!!
 
@@ -63,9 +63,11 @@ I imported the schematic parts to the pcb editor to start making the board and s
 
 **Total time spent: 1h 30m**
 
-## December 4, 2026: Placed the rest of the board
+## December 4, 2026: Rest of components to the board!
 
-I added the rest of the board, putting most of the power circuitry and both amps under the screen next to the ESP32. I put the USB protection, SD pull-ups, knob capacitors, charge LED and reset and boot buttons on the front, and moved the battery and speaker plugs to the back. After this I can route the power and signal traces.
+I added the rest of the board, putting most of the power circuitry and both amps under the screen next to the ESP32. I put the USB protection, SD pull-ups, knob capacitors, charge LED and reset and boot buttons on the front, and moved the battery and speaker plugs to the back.
+
+Tomorrow/ after I wake up I can route the power and signal traces!
 
 ![all components placed](images/components_placed.png)
 
@@ -101,7 +103,7 @@ I still need to route USB data, the SD card, display, audio, keys, encoder, the 
 
 ## December 6, 2026: Continued routing pt 2
 
-I routed the display header, SD card, USB data and audio, and cleared the old DRC errors. There were a bunch of pin order mismatches between the ESP32 and every connector except audio that I untangled with vias and moving parts around. The amps were also boxed in, so I moved them and the left speaker to the bottom edge to run the I2S bus along it as one group.
+I routed the display header, SD card, USB data and audio, and cleared the old DRC errors. There were a bunch of pin order mismatches between the ESP32 and every connector except audio that I untangled with vias and moving parts around. The amps were also boxed in, so I moved them + the left speaker to the bottom edge to run the I2S bus along it as one group.
 
 Keys, encoder, a few power nets and the ground pour are left, which I can probably finish next session.
 
@@ -152,9 +154,9 @@ It was pretty annoying since the jack is on the right of the board next to the D
 
 **Total time spent: 3h**
 
-## December 7, 2026: Route the main power switch and battery rail
+## December 7, 2026: Routing power and battery rail
 
-I routed the power path from the battery through the switch to the regulators. The area around D2, Q2 and Q3 is really crowded, and R10 ended up halfway under D2, where it would never solder, so I moved it below D2 and rerouted its traces. I also realized 0.2mm would be way too thin for the battery rail with the current the boost pulls when the earbuds are on, so I made the rail out of D2 0.35mm. I wanted 0.4mm for the feed into the boost, but that hit the LCD via and C6, so that part is 0.35mm too.
+I routed the power path from the battery through the switch to the regulators. The area around D2, Q2 and Q3 is really crowded, and R10 ended up halfway under D2 so I moved it below D2 and rerouted its traces. I also realized 0.2mm would be way too thin for the battery rail with the current the boost pulls when the earbuds are on, so I made the rail out of D2 0.35mm. I wanted 0.4mm for the feed into the boost, but that hit the LCD via and C6, so that part is 0.35mm too.
 
 ![power routing](images/power_routing.png)
 
@@ -194,7 +196,7 @@ After the routing I cleaned up the front since the face is exposed copper, moved
 
 **Total time spent: 4h**
 
-## December 9, 2026: LED Matrix and better speaker
+## December 9, 2026: board redesign #n: LED Matrix and better speaker
 
 I saw a cool LED matrix PCB someone posted and realized this would be cool to have with music too. I added an IS31FL3731 to run 144 LEDs. I have absolutely no space to fit all of this along with the cat face so I replaced the face with the matrix. The matrix is on the existing I2C bus, so it doesn't use any new ESP32 pins (I don't have anymore), and it runs off the 5V rail.
 
@@ -222,7 +224,7 @@ The matrix went where the USB power parts were so I had to move those then I cha
 
 When I was searching about charlieplexing my LEDs, my untrusty friend google ai overview told me to use a 4-layer board for that many leds. Unfortunately I did not listen because I didn't want to go through the hassle. However, trying to route the remaining parts, I realized google ai overview is infinitely more wise than I am and switched to a 4 layer board to finish the routing.
 
-In1 is a solid ground plane and In2 is a 5V plane that I also run signals through when there isn't room on the outside layers. The SD lines were the hardest part since the card slot ended up boxed in by a loop of traces on the inner layer, so they had to be routed between layers to get across it. The USB-C CC1 pin and the SD pull up were too tight to get out of normally, so I gave them short stubs and a via.
+In1 is a solid ground plane and In2 is a 5V plane to run signals through when there isn't room on the outside layers. The SD lines were the hardest part since the card slot ended up boxed in by a loop of traces on the inner layer, so they had to be routed between layers to get across it. The USB-C CC1 pin and the SD pull up were too tight to get out of normally, so I gave them short stubs and a via.
 
 Some of the new traces cut ground pads off from the pour, so I added short stubs and vias to connect them to ground
 
@@ -258,7 +260,7 @@ Trying to finish the bom made me realize it would be way too expensive, so I mad
 
 ## December 10, 2026: Case CADding
 
-I wasn't sure whether or not to add a case for this but decided to just make one since it's not much more work. I made a basic open top case for the board to sit on so the components on the back are all contained. I used the board outline, added 4 posts for M2.5 screws, holes for USB-C, power, and the microSD, and notches to remove the board.
+I wasn't sure whether or not to add a case for this but decided to just make one since it's not much more work. I made a basic open top case in FreeCad for the board to sit on so the components on the back are all contained. I used the board outline, added 4 posts for M2.5 screws, holes for USB-C, power, and the microSD, and notches to remove the board.
 
 ![case in FreeCAD](images/case_freecad.png)
 
