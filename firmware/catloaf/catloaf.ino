@@ -7,6 +7,7 @@
 #include <USBMSC.h>
 #include <Adafruit_ST7789.h>
 #include <Audio.h>
+#include "matrix.h"
 #include "headphones.h"
 
 #define LCD_SCK 12
@@ -161,6 +162,9 @@ void setup() {
   pinMode(LCD_BL, OUTPUT);
   digitalWrite(LCD_BL, HIGH);
 
+  startMatrix();
+  updateMatrix();
+
   SPI.begin(LCD_SCK, -1, LCD_MOSI, LCD_CS);
   screen.init(240, 320);
   screen.setRotation(1);
@@ -205,6 +209,7 @@ void setup() {
 
 void loop() {
   audio.loop();
+  updateMatrix();
 
   if (pluggedIn && !uploading) startUpload();
   if (!pluggedIn && uploading) stopUpload();

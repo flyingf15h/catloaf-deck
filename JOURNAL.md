@@ -2,7 +2,7 @@
 title: "Catloaf Music Player"
 github: "https://github.com/flyingf15h/catloaf-deck"
 created_at: "2026-12-01"
-total_time: "51.5h"
+total_time: "53h"
 ---
 
 ## December 1, 2026: project vision
@@ -296,3 +296,15 @@ I finally wrote up the readme and organized the github repo for submission
 ![readme](images/readme.png)
 
 **Total time spent: 2h**
+
+## December 28, 2026: Added cap and LED matrix code
+
+I wanted the joystick to be nicer to use (it's an Alps 5 way nav switch so the stick is tiny), so I made a cap for it in FreeCad. It's 9mm wide and 12mm tall and a cross cut into the top for more grip. The stem has a slot in it to slide onto the actual switch.
+
+![joystick cap](images/joystick_cap.png)
+
+I also wrote some code for the LED matrix to have eyes for the cat. I drew the eyes as text, where # is a bright LED, + is a dim one and . is off. Every 4 seconds everything except the middle row turns off to simulate blinking.
+
+![matrix eyes](images/matrix_eyes.png)
+
+**Total time spent: 1h 30m**
