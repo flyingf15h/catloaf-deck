@@ -3,8 +3,8 @@ Main board,,,,,,,,,,
 ,ESP32-S3-WROOM-1-N8R2,"main chip, wifi + bluetooth",1,4.63,4.63,LCSC,C2913204,https://www.lcsc.com/product-detail/C2913204.html,JLC,8MB flash and 2MB PSRAM is plenty for this
 ,TS-1187A button,reset and boot,2,0.021,0.04,LCSC,C318884,https://www.lcsc.com/product-detail/C318884.html,JLC,
 USB-C power + battery,,,,,,,,,,
-,USB-C port (HRO TYPE-C-31-M-12),charging and flashing,1,0.187,0.19,LCSC,C165948,https://www.lcsc.com/product-detail/C165948.html,me,top side
-,5.1kΩ resistor 0402,CC pull downs so chargers give 5V,2,0.001,0.00,LCSC,C25905,https://www.lcsc.com/product-detail/C25905.html,JLC,"replaced the FUSB302, the board only takes power now"
+,USB-C port (HRO TYPE-C-31-M-12),charging and flashing,1,0.187,0.19,LCSC,C165948,https://www.lcsc.com/product-detail/C165948.html,JLC,
+,5.1kΩ resistor 0402,CC pull downs so chargers give 5V,2,0.001,0.00,LCSC,C25905,https://www.lcsc.com/product-detail/C25905.html,JLC,replaced the FUSB302
 ,SRV05-4,ESD protection on the USB lines,1,0.085,0.09,LCSC,C7420376,https://www.lcsc.com/product-detail/C7420376.html,JLC,"replaced the USBLC6-2SC6, no extended part fee"
 ,TP4056,LiPo charger,1,0.183,0.18,LCSC,C16581,https://www.lcsc.com/product-detail/C16581.html,JLC,
 ,green LED 0603,lights up when charged,1,0.005,0.01,LCSC,C965804,https://www.lcsc.com/product-detail/C965804.html,me,top side
@@ -16,13 +16,13 @@ USB-C power + battery,,,,,,,,,,
 ,1uH inductor 4x4mm,for the boost,1,0.06,0.06,LCSC,C52024144,https://www.lcsc.com/product-detail/C52024144.html,JLC,
 ,200kΩ resistor 0402,boost feedback,1,0.001,0.00,LCSC,C25764,https://www.lcsc.com/product-detail/C25764.html,JLC,200k/27k sets 5.04V
 ,27kΩ resistor 0402,boost feedback,1,0.001,0.00,LCSC,C25771,https://www.lcsc.com/product-detail/C25771.html,JLC,
-,470kΩ resistor 0402,,1,0.001,0.00,LCSC,C25790,https://www.lcsc.com/product-detail/C25790.html,JLC,
+,470kΩ resistor 0402,amp enable line,1,0.001,0.00,LCSC,C25790,https://www.lcsc.com/product-detail/C25790.html,JLC,
 ,SS34,diodes for the power path and usb-c headphones,2,0.035,0.07,LCSC,C8678,https://www.lcsc.com/product-detail/C8678.html,JLC,
 ,AO3401A,P-MOSFETs for the power switches,4,0.102,0.41,LCSC,C15127,https://www.lcsc.com/product-detail/C15127.html,JLC,
 ,2N7002,turns on 5V for usb-c headphones,1,0.0153,0.02,LCSC,C8545,https://www.lcsc.com/product-detail/C8545.html,JLC,basic part
 ,MSK12C02 slide switch,power switch,1,0.062,0.06,LCSC,C431540,https://www.lcsc.com/product-detail/C431540.html,JLC,
 Audio,,,,,,,,,,
-,PCM5102A,DAC for the headphone jack,1,1.46,1.46,LCSC,C107671,https://www.lcsc.com/product-detail/C107671.html,JLC,
+,PCM5102A,DAC for the headphone jack,1,2.69,2.69,LCSC,C107671,https://www.lcsc.com/product-detail/C107671.html,JLC,out of stock on 2026-12-28
 ,MAX98357A,speaker amp,1,1.33,1.33,LCSC,C910544,https://www.lcsc.com/product-detail/C910544.html,JLC,
 ,CUI SJ1-3525N,3.5mm headphone jack,1,1.58,1.58,LCSC,C20182915,https://www.lcsc.com/product-detail/C20182915.html,me,LCSC only has ~170
 ,Molex PicoBlade 53261-0271,speaker connector,1,0.148,0.15,LCSC,C177225,https://www.lcsc.com/product-detail/C177225.html,JLC,
@@ -59,14 +59,14 @@ Not on the board,,,,,,,,,,
 ,Dayton Audio CE32A-4,"speaker, 1-1/4"" 4 ohm",1,6.45,6.45,Parts Express,285-103,https://www.parts-express.com/Dayton-Audio-CE32A-4-1-1-4-Mini-Speaker-4-Ohm-285-103,,on backorder on 2026-12-25
 ,"2"" ST7789 IPS screen module, 240x320, 8 pin",color screen,1,1.89,1.89,AliExpress,1005012615180387,https://www.aliexpress.com/item/1005012615180387.html,,"C$2.59, pins should read GND VCC SCL SDA RES DC CS BLK, J5 is wired for that"
 ,Shuntian PM2.5X6 screw,holds the board down in the case,4,0.01,0.04,LCSC,C357537,https://www.lcsc.com/product-detail/phillips-pan-head-machine-screws_Shuntian-PM2-5X6_C357537.html,,"M2.5 x 6mm pan head, cuts its own thread in the 2.2mm holes in the printed posts, price is an estimate"
-"JLC order (2 boards assembled, fees from jlcpcb.com/help/article/pcb-assembly-price)",,,,,,,,,,
-,4 layer PCB,5 pcs,1,33.70,33.70,JLCPCB,,https://cart.jlcpcb.com/quote,,real quote from uploading the gerbers
+JLC,,,,,,,,,,
+,4 layer PCB,5 pcs,1,33.70,33.70,JLCPCB,,https://cart.jlcpcb.com/quote,,
 ,Economic PCBA setup,JLC places the bottom side,1,8.18,8.18,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,2 boards is the minimum
 ,stencil,,1,1.53,1.53,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,
-,solder joints,346 per board x 2,692,0.0016,1.11,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,
-,extended part fee,,11,3.07,33.77,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,"11 extended parts on the bottom, basic and preferred parts are free"
-,parts for the spare board,,1,13.24,13.24,JLCPCB,,https://cart.jlcpcb.com/quote,,you pay for parts on both boards
-,shipping,UPS,1,25.08,25.08,JLCPCB,,https://cart.jlcpcb.com/quote,,from the quote page
+,solder joints,366 per board x 2,732,0.0016,1.17,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,
+,extended part fee,,12,3.07,36.84,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,"12 extended parts on the bottom, basic and preferred parts are free"
+,parts for the spare board,,1,14.66,14.66,JLCPCB,,https://cart.jlcpcb.com/quote,,you pay for parts on both boards
+,shipping,UPS,1,25.08,25.08,JLCPCB,,https://cart.jlcpcb.com/quote,,
 ,shipping,parts I solder,1,0.00,0.00,LCSC,,,,ships in the same box as the JLC order
 ,shipping,"Adafruit, AliExpress, Parts Express",1,20.00,20.00,,,https://www.adafruit.com/shipping,,estimate
-Total,,,,,169.95,,,,,
+Total,,,,,175.73,,,,,

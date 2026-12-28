@@ -117,13 +117,13 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | 1uH inductor 4x4mm | for the boost | 1 | 0.06 | [LCSC](https://www.lcsc.com/product-detail/C52024144.html) |
 | 200kΩ resistor 0402 | boost feedback | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25764.html) |
 | 27kΩ resistor 0402 | boost feedback | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25771.html) |
-| 470kΩ resistor 0402 |  | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25790.html) |
+| 470kΩ resistor 0402 | amp enable line | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25790.html) |
 | SS34 | diodes for the power path and usb-c headphones | 2 | 0.07 | [LCSC](https://www.lcsc.com/product-detail/C8678.html) |
 | AO3401A | P-MOSFETs for the power switches | 4 | 0.41 | [LCSC](https://www.lcsc.com/product-detail/C15127.html) |
 | 2N7002 | turns on 5V for usb-c headphones | 1 | 0.02 | [LCSC](https://www.lcsc.com/product-detail/C8545.html) |
 | MSK12C02 slide switch | power switch | 1 | 0.06 | [LCSC](https://www.lcsc.com/product-detail/C431540.html) |
 | **Audio** | | | | |
-| PCM5102A | DAC for the headphone jack | 1 | 1.46 | [LCSC](https://www.lcsc.com/product-detail/C107671.html) |
+| PCM5102A | DAC for the headphone jack | 1 | 2.69 | [LCSC](https://www.lcsc.com/product-detail/C107671.html) |
 | MAX98357A | speaker amp | 1 | 1.33 | [LCSC](https://www.lcsc.com/product-detail/C910544.html) |
 | CUI SJ1-3525N | 3.5mm headphone jack | 1 | 1.58 | [LCSC](https://www.lcsc.com/product-detail/C20182915.html) |
 | Molex PicoBlade 53261-0271 | speaker connector | 1 | 0.15 | [LCSC](https://www.lcsc.com/product-detail/C177225.html) |
@@ -160,16 +160,16 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | Dayton Audio CE32A-4 | speaker, 1-1/4" 4 ohm | 1 | 6.45 | [Parts Express](https://www.parts-express.com/Dayton-Audio-CE32A-4-1-1-4-Mini-Speaker-4-Ohm-285-103) |
 | 2" ST7789 IPS screen module, 240x320, 8 pin | color screen | 1 | 1.89 | [AliExpress](https://www.aliexpress.com/item/1005012615180387.html) |
 | Shuntian PM2.5X6 screw | holds the board down in the case | 4 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/phillips-pan-head-machine-screws_Shuntian-PM2-5X6_C357537.html) |
-| **JLC order** | | | | |
+| **JLC** | | | | |
 | 4 layer PCB | 5 pcs | 1 | 33.70 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | Economic PCBA setup | JLC places the bottom side | 1 | 8.18 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | stencil |  | 1 | 1.53 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| solder joints | 346 per board x 2 | 692 | 1.11 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| extended part fee |  | 11 | 33.77 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| parts for the spare board |  | 1 | 13.24 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| solder joints | 366 per board x 2 | 732 | 1.17 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| extended part fee |  | 12 | 36.84 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| parts for the spare board |  | 1 | 14.66 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | shipping | UPS | 1 | 25.08 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | shipping | parts I solder | 1 | 0.00 | |
 | shipping | Adafruit, AliExpress, Parts Express | 1 | 20.00 | [link](https://www.adafruit.com/shipping) |
-| **Total with shipping** | | | **169.95** | |
+| **Total with shipping** | | | **175.73** | |
 
 </details>
