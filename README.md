@@ -1,6 +1,6 @@
 # catloaf-deck
 
-A cat-shaped music player and speaker built around a custom 4-layer PCB, with the ESP32-S3, battery charger and protection, 3V3 regulator, 5V boost converter, speaker amp, headphone DAC and LED matrix driver wired directly to the board.
+A cat-shaped music player and speaker built around a custom 4-layer PCB which the ESP32-S3, battery charger + protection, 3V3 regulator, 5V boost converter, speaker amp, headphone DAC and LED matrix driver are wired to.
 
 The music player plays MP3s from a microSD card through its speaker or wired headphones using either USB-C or a headphone jack. The front has a 2-inch screen, an 84-LED matrix, three mechanical keys, a joystick and a volume knob. The components on the back are contained inside a custom case beneath the board.
 
@@ -20,18 +20,27 @@ The case is an open top tray to contain the electronics beneath the main board. 
 
 ## Schematic
 
-<details>
-<summary>Main board and LED matrix</summary>
+The full schematic is in [hardware/spotify_cat.pdf](hardware/spotify_cat.pdf).
 
-Main board:
+USB-C, charger, battery protection and power:
 
-![main schematic](images/schematic_main.png)
+![power schematic](images/schematic_power.png)
+
+ESP32-S3, speaker amp and microSD:
+
+![ESP32, amp and microSD schematic](images/schematic_esp32.png)
+
+Headphone jack:
+
+![headphone jack schematic](images/schematic_headphones.png)
+
+Controls, screen and USB-C headphones:
+
+![controls and USB-C headphones schematic](images/schematic_controls.png)
 
 LED matrix:
 
 ![LED matrix schematic](images/schematic_matrix.png)
-
-</details>
 
 ## PCB
 
@@ -66,7 +75,7 @@ Screen, battery and speaker are off the board
 
 ## Firmware
 
-[WIP firmware](firmware/catloaf). Currently you can play songs from the microSD card, use the keys and volume knob for playback and volume control, view the current song and play time on the screen, and connect USB-C headphones. It also drives the LED matrix, which just shows eyes right now, and allows you to upload songs to the microSD card as a USB drive from a computer.
+[WIP firmware](firmware/catloaf). Currently you can play songs from the microSD card, use the keys and volume knob for playback and volume control, view the current song and play time on the screen, and connect USB-C headphones. It also drives the LED matrix (just shows eyes right now) and allows you to upload songs to the microSD card via USB drive from a computer.
 
 ## Libraries and references
 
