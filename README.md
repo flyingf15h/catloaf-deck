@@ -1,10 +1,8 @@
 # catloaf-deck
 
-A cat-shaped music player and speaker built around a custom 4-layer PCB which the ESP32-S3, battery charger + protection, 3V3 regulator, 5V boost converter, speaker amp, headphone DAC and LED matrix driver are wired to.
-
+A cat-shaped music player and speaker built on a custom 4-layer PCB. The board has an ESP32-S3, battery charging and protection, a 3.3V regulator, a 5V boost converter, a speaker amp, a headphone DAC and amp, and an LED matrix driver.
 
 The music player plays MP3s from a microSD card through its speaker or wired headphones using either USB-C or a headphone jack. The front has a 2-inch screen, an 84-LED matrix, three mechanical keys, a joystick and a volume knob. The components on the back are contained inside a custom case beneath the board.
-
 
 I made this because I wanted a portable multiuse music player x macropad that I could repurpose for other functions if I ever got tired of a music player. The board outline is shaped after Pusheen.
 
@@ -86,7 +84,7 @@ Exploded view:
 
 ## Firmware
 
-WIP firmware is in [firmware](firmware/catloaf). Currently you can play songs from the microSD card, use the keys and volume knob for playback and volume control, view the current song and play time on the screen, and connect USB-C headphones. It also drives the LED matrix (currently just makes eyes) and allows you to upload songs to the microSD card via USB drive from a computer.
+WIP firmware is in [firmware](firmware/catloaf). Currently written to play songs from the microSD, use the keys and volume knob for playback and volume control, view the current song and play time on the screen, and connect USB-C headphones. It also drives the LED matrix (currently just makes eyes) and allows you to upload songs to the microSD card via USB drive from a computer.
 
 Unfinished: joystick up/down, battery level, better screen graphics, sound wave visualization on led matrix
 
