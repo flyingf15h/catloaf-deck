@@ -2,7 +2,7 @@
 title: "Catloaf Music Player"
 github: "https://github.com/flyingf15h/catloaf-deck"
 created_at: "2026-12-01"
-total_time: "55h"
+total_time: "57h"
 ---
 
 # December 1, 2026: project vision
@@ -355,5 +355,18 @@ I forgot using a special color means I can't get the pcb on economic from JLC so
 For last polishing, I cleaned up some labels in the schematic and silkscreen and fixed my electronics in the assembly cad being 20mm below the board in the last save. Everything should finally be ready for submission! 
 
 ![](https://fabricate.hackclub-assets.com/46d9a9d326f7f7d53f23351be9ccf0d97442571eb097469d73fe7c0b05498d2c/image-png/image.png)
+
+**Total time spent: 2h**
+
+# December 29, 2026 (entry 2): headphone amp and exploded view
+<!-- fabricate:entry 8449 -->
+
+Realized the DAC output is meant to go into an amp, but I had it going straight to the headphone jack. There's a 470 ohm resistor on each output for the filter, and headphones are only like 32 ohms so most of the signal would've been lost. I added a headphone amp between the DAC and jack and 8 capacitors for the audio inputs and power / charge. While i was doing this i went through the board and removed a few unnecessary vias too.
+![](https://fabricate.hackclub-assets.com/640ca6254c7ea329dd28a57a60080ee23795a6f25e233c1b4f2275a90f16cdcf/image-png/image.png)
+
+
+I also made an exploded view version of the assembly to the readme to see the interior of the case. It looks a little funny but it gets the point across.
+
+![](https://fabricate.hackclub-assets.com/3cdf116a72c049d0b1b13761fc65e720e86acf8fa72e4383ad188282c07693ee/image-png/image.png)
 
 **Total time spent: 2h**
