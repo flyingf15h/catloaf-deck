@@ -37,7 +37,7 @@ Controls,,,,,,,,,,
 ,Kailh Choc hotswap socket,prev / next / play keys,1,3.16,3.16,AliExpress,1005011887359428,https://www.aliexpress.com/item/1005011887359428.html,me,"5 pack, need 3"
 ,Alps SKRHABE010,5 way joystick,1,0.777,0.78,LCSC,C139794,https://www.lcsc.com/product-detail/C139794.html,me,top side
 ,EC11E encoder with push switch,volume encoder,1,2.55,2.55,LCSC,C370986,https://www.lcsc.com/product-detail/C370986.html,me,
-,"Plastic encoder knob, D-shaft",fits on the volume encoder,1,1.19,1.19,AliExpress,1005006395178448,https://www.aliexpress.com/item/1005006395178448.html,,"10 pack, 11mm x 13.5mm"
+,"Plastic encoder knob, D-shaft",fits on the volume encoder,1,4.07,4.07,AliExpress,1005004430070602,https://www.aliexpress.com/item/1005004430070602.html,,"C$5.83, 10 pack, 10.5mm x 17mm, free shipping"
 Passives,,,,,,,,,,
 ,100nF 0402,capacitor,10,0.004,0.04,LCSC,C1525,https://www.lcsc.com/product-detail/C1525.html,"JLC, 2 by me",C50 and C51 are on top
 ,10uF 0805,capacitor,6,0.069,0.41,LCSC,C15850,https://www.lcsc.com/product-detail/C15850.html,JLC,
@@ -56,7 +56,7 @@ Passives,,,,,,,,,,
 ,20kΩ 0402,resistor,1,0.001,0.00,LCSC,C25765,https://www.lcsc.com/product-detail/C25765.html,me,top side
 Not on the board,,,,,,,,,,
 ,"LiPo battery 2000mAh, 103450, JST PH 2.0",,1,8.78,8.78,AliExpress,1005008129110763,https://www.aliexpress.com/item/1005008129110763.html,,"C$12.58, check the red wire lines up with + on BT1 before plugging in"
-,Dayton Audio CE32A-4,"speaker, 1-1/4"" 4 ohm",1,4.79,4.79,Parts Express,285-103,https://www.parts-express.com/Dayton-Audio-CE32A-4-1-1-4-Mini-Speaker-4-Ohm-285-103,,on backorder until 2027-02-19
+,"1.25"" full range speaker, 34mm","speaker, 4 ohm 3W",1,9.92,9.92,AliExpress,1005010510904231,https://www.aliexpress.com/item/1005010510904231.html,,"C$14.20, comes as a pair, need 1, 14mm deep"
 ,"2"" ST7789 IPS screen module, 240x320, 8 pin",color screen,1,5.93,5.93,AliExpress,1005012615180387,https://www.aliexpress.com/item/1005012615180387.html,,"C$8.49, pins should read GND VCC SCL SDA RES DC CS BLK, J5 is wired for that"
 ,M2.5 x 6mm self tapping screw,holds the board down in the case,1,2.65,2.65,AliExpress,1005013258767346,https://www.aliexpress.com/item/1005013258767346.html,,"100 pack, need 4, pan head, cuts its own thread in the 2.2mm holes in the printed posts"
 JLC,,,,,,,,,,
@@ -71,6 +71,5 @@ JLC,,,,,,,,,,
 ,coupon,,1,-6.00,-6.00,JLCPCB,,https://cart.jlcpcb.com/quote,,
 ,minimum quantities,parts I solder,1,3.07,3.07,LCSC,,https://www.lcsc.com/cart,,"resistors, caps and LEDs only come in 50s or 100s"
 ,shipping,LCSC + $3 handling fee,1,18.40,18.40,LCSC,,https://www.lcsc.com/cart,,
-,shipping,"AliExpress, only the knob",1,4.77,4.77,AliExpress,,https://www.aliexpress.com/item/1005006395178448.html,,
-,shipping,Parts Express,1,9.95,9.95,Parts Express,,https://www.parts-express.com/cart,,"US rate, Canada is worked out at checkout"
-Total,,,,,198.00,,,,,
+,shipping,"AliExpress, only the speaker",1,2.55,2.55,AliExpress,,https://www.aliexpress.com/item/1005010510904231.html,,C$3.65
+Total,,,,,193.84,,,,,

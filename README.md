@@ -139,7 +139,7 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | Kailh Choc hotswap socket | prev / next / play keys | 1 | 3.16 | [AliExpress](https://www.aliexpress.com/item/1005011887359428.html) |
 | Alps SKRHABE010 | 5 way joystick | 1 | 0.78 | [LCSC](https://www.lcsc.com/product-detail/C139794.html) |
 | EC11E encoder with push switch | volume encoder | 1 | 2.55 | [LCSC](https://www.lcsc.com/product-detail/C370986.html) |
-| Plastic encoder knob, D-shaft | fits on the volume encoder | 1 | 1.19 | [AliExpress](https://www.aliexpress.com/item/1005006395178448.html) |
+| Plastic encoder knob, D-shaft | fits on the volume encoder | 1 | 4.07 | [AliExpress](https://www.aliexpress.com/item/1005004430070602.html) |
 | **Passives** | | | | |
 | 100nF 0402 | capacitor | 10 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C1525.html) |
 | 10uF 0805 | capacitor | 6 | 0.41 | [LCSC](https://www.lcsc.com/product-detail/C15850.html) |
@@ -158,7 +158,7 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | 20kΩ 0402 | resistor | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25765.html) |
 | **Not on the board** | | | | |
 | LiPo battery 2000mAh, 103450, JST PH 2.0 |  | 1 | 8.78 | [AliExpress](https://www.aliexpress.com/item/1005008129110763.html) |
-| Dayton Audio CE32A-4 | speaker, 1-1/4" 4 ohm | 1 | 4.79 | [Parts Express](https://www.parts-express.com/Dayton-Audio-CE32A-4-1-1-4-Mini-Speaker-4-Ohm-285-103) |
+| 1.25" full range speaker, 34mm | speaker, 4 ohm 3W | 1 | 9.92 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
 | 2" ST7789 IPS screen module, 240x320, 8 pin | color screen | 1 | 5.93 | [AliExpress](https://www.aliexpress.com/item/1005012615180387.html) |
 | M2.5 x 6mm self tapping screw | holds the board down in the case | 1 | 2.65 | [AliExpress](https://www.aliexpress.com/item/1005013258767346.html) |
 | **JLC** | | | | |
@@ -173,9 +173,8 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | coupon |  | 1 | -6.00 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | minimum quantities | parts I solder | 1 | 3.07 | [LCSC](https://www.lcsc.com/cart) |
 | shipping | LCSC + $3 handling fee | 1 | 18.40 | [LCSC](https://www.lcsc.com/cart) |
-| shipping | AliExpress, only the knob | 1 | 4.77 | [AliExpress](https://www.aliexpress.com/item/1005006395178448.html) |
-| shipping | Parts Express | 1 | 9.95 | [Parts Express](https://www.parts-express.com/cart) |
-| **Total with shipping** | | | **198.00** | |
+| shipping | AliExpress, only the speaker | 1 | 2.55 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
+| **Total with shipping** | | | **193.84** | |
 
 </details>
 
