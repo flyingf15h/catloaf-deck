@@ -40,13 +40,11 @@ LED matrix:
 
 KiCad files and gerbers are in [hardware](hardware). The board is 4 layers with LEDs and controls on the front and everything else on the back. 
 
-<img src="images/pcb_front.png" alt="pcb front" width="48%">
-<img src="images/pcb_back.png" alt="pcb back" width="48%">
+<img src="images/pcb_front.png" alt="pcb front" width="48%"> <img src="images/pcb_back.png" alt="pcb back" width="48%">
 
 Layout:
 
-<img src="images/layout_front.png" alt="front layout in KiCad" width="48%">
-<img src="images/layout_back.png" alt="back layout in KiCad" width="48%">
+<img src="images/layout_front.png" alt="front layout in KiCad" width="48%"> <img src="images/layout_back.png" alt="back layout in KiCad" width="48%">
 
 **Components**
 - ESP32-S3-WROOM-1 (N8R2), main chip
