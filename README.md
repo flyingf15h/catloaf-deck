@@ -15,6 +15,7 @@ The case is an open top tray to contain the electronics beneath the main board. 
 - FreeCAD source: [CAD/case.FCStd](CAD/case.FCStd)
 - Full assembly: [CAD/assembly.step](CAD/assembly.step)
 - Case only: [CAD/case.step](CAD/case.step), [CAD/case.stl](CAD/case.stl)
+- Joystick cap: [CAD/joystick_cap.FCStd](CAD/joystick_cap.FCStd), [CAD/joystick_cap.step](CAD/joystick_cap.step), [CAD/joystick_cap.stl](CAD/joystick_cap.stl)
 
 ![case](images/case_render.png)
 
@@ -101,7 +102,7 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | Part | For | Qty | Total (USD) | Link |
 |---|---|---|---|---|
 | **Main board** | | | | |
-| ESP32-S3-WROOM-1-N8R2 | main chip, wifi + bluetooth | 1 | 4.63 | [LCSC](https://www.lcsc.com/product-detail/C2913204.html) |
+| ESP32-S3-WROOM-1-N8R2 | main chip, wifi + bluetooth | 1 | 4.70 | [LCSC](https://www.lcsc.com/product-detail/C2913204.html) |
 | TS-1187A button | reset and boot | 2 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C318884.html) |
 | **USB-C power + battery** | | | | |
 | USB-C port (HRO TYPE-C-31-M-12) | charging and flashing | 1 | 0.19 | [LCSC](https://www.lcsc.com/product-detail/C165948.html) |
@@ -123,7 +124,7 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | 2N7002 | turns on 5V for usb-c headphones | 1 | 0.02 | [LCSC](https://www.lcsc.com/product-detail/C8545.html) |
 | MSK12C02 slide switch | power switch | 1 | 0.06 | [LCSC](https://www.lcsc.com/product-detail/C431540.html) |
 | **Audio** | | | | |
-| PCM5102A | DAC for the headphone jack | 1 | 2.69 | [LCSC](https://www.lcsc.com/product-detail/C107671.html) |
+| PCM5100A | DAC for the headphone jack | 1 | 1.95 | [LCSC](https://www.lcsc.com/product-detail/C131154.html) |
 | MAX98357A | speaker amp | 1 | 1.33 | [LCSC](https://www.lcsc.com/product-detail/C910544.html) |
 | CUI SJ1-3525N | 3.5mm headphone jack | 1 | 1.58 | [LCSC](https://www.lcsc.com/product-detail/C20182915.html) |
 | Molex PicoBlade 53261-0271 | speaker connector | 1 | 0.15 | [LCSC](https://www.lcsc.com/product-detail/C177225.html) |
@@ -135,10 +136,10 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | 1x8 female header 2.54mm | screen plugs in here | 1 | 0.23 | [LCSC](https://www.lcsc.com/product-detail/C5159938.html) |
 | Hirose DM3AT microSD slot | music storage | 1 | 1.40 | [LCSC](https://www.lcsc.com/product-detail/C114218.html) |
 | **Controls** | | | | |
-| Kailh Choc hotswap socket | prev / next / play keys | 1 | 2.50 | [Adafruit](https://www.adafruit.com/product/5118) |
+| Kailh Choc hotswap socket | prev / next / play keys | 1 | 3.16 | [AliExpress](https://www.aliexpress.com/item/1005011887359428.html) |
 | Alps SKRHABE010 | 5 way joystick | 1 | 0.78 | [LCSC](https://www.lcsc.com/product-detail/C139794.html) |
 | EC11E encoder with push switch | volume encoder | 1 | 2.55 | [LCSC](https://www.lcsc.com/product-detail/C370986.html) |
-| Slim rubber encoder knob, D-shaft | fits on the volume encoder | 1 | 0.75 | [Adafruit](https://www.adafruit.com/product/5093) |
+| Plastic encoder knob, D-shaft | fits on the volume encoder | 1 | 1.19 | [AliExpress](https://www.aliexpress.com/item/1005006395178448.html) |
 | **Passives** | | | | |
 | 100nF 0402 | capacitor | 10 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C1525.html) |
 | 10uF 0805 | capacitor | 6 | 0.41 | [LCSC](https://www.lcsc.com/product-detail/C15850.html) |
@@ -156,20 +157,28 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | 470Ω 0402 | resistor | 2 | 0.01 | [LCSC](https://www.lcsc.com/product-detail/C25117.html) |
 | 20kΩ 0402 | resistor | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25765.html) |
 | **Not on the board** | | | | |
-| LiPo battery 2000mAh, 103450, JST PH 2.0 |  | 1 | 2.11 | [AliExpress](https://www.aliexpress.com/item/1005008129110763.html) |
-| Dayton Audio CE32A-4 | speaker, 1-1/4" 4 ohm | 1 | 6.45 | [Parts Express](https://www.parts-express.com/Dayton-Audio-CE32A-4-1-1-4-Mini-Speaker-4-Ohm-285-103) |
-| 2" ST7789 IPS screen module, 240x320, 8 pin | color screen | 1 | 1.89 | [AliExpress](https://www.aliexpress.com/item/1005012615180387.html) |
-| Shuntian PM2.5X6 screw | holds the board down in the case | 4 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/phillips-pan-head-machine-screws_Shuntian-PM2-5X6_C357537.html) |
+| LiPo battery 2000mAh, 103450, JST PH 2.0 |  | 1 | 8.78 | [AliExpress](https://www.aliexpress.com/item/1005008129110763.html) |
+| Dayton Audio CE32A-4 | speaker, 1-1/4" 4 ohm | 1 | 4.79 | [Parts Express](https://www.parts-express.com/Dayton-Audio-CE32A-4-1-1-4-Mini-Speaker-4-Ohm-285-103) |
+| 2" ST7789 IPS screen module, 240x320, 8 pin | color screen | 1 | 5.93 | [AliExpress](https://www.aliexpress.com/item/1005012615180387.html) |
+| M2.5 x 6mm self tapping screw | holds the board down in the case | 1 | 2.65 | [AliExpress](https://www.aliexpress.com/item/1005013258767346.html) |
 | **JLC** | | | | |
-| 4 layer PCB | 5 pcs | 1 | 33.70 | [JLCPCB](https://cart.jlcpcb.com/quote) |
-| Economic PCBA setup | JLC places the bottom side | 1 | 8.18 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| stencil |  | 1 | 1.53 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| solder joints | 366 per board x 2 | 732 | 1.17 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| extended part fee |  | 12 | 36.84 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| parts for the spare board |  | 1 | 14.66 | [JLCPCB](https://cart.jlcpcb.com/quote) |
-| shipping | UPS | 1 | 25.08 | [JLCPCB](https://cart.jlcpcb.com/quote) |
-| shipping | parts I solder | 1 | 0.00 | |
-| shipping | Adafruit, AliExpress, Parts Express | 1 | 20.00 | [link](https://www.adafruit.com/shipping) |
-| **Total with shipping** | | | **175.73** | |
+| 4 layer PCB | 5 pcs | 1 | 34.50 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| Economic PCBA setup | JLC places the bottom side | 1 | 8.24 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| stencil |  | 1 | 1.55 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| SMT assembly |  | 1 | 1.50 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| extended part fee |  | 11 | 33.99 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| nitrogen reflow |  | 1 | 0.86 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| parts for the spare board |  | 1 | 10.08 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| shipping | JLC, UPS | 1 | 30.43 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| coupon |  | 1 | -6.00 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| minimum quantities | parts I solder | 1 | 3.07 | [LCSC](https://www.lcsc.com/cart) |
+| shipping | LCSC + $3 handling fee | 1 | 18.40 | [LCSC](https://www.lcsc.com/cart) |
+| shipping | AliExpress, only the knob | 1 | 4.77 | [AliExpress](https://www.aliexpress.com/item/1005006395178448.html) |
+| shipping | Parts Express | 1 | 9.95 | [Parts Express](https://www.parts-express.com/cart) |
+| **Total with shipping** | | | **198.00** | |
 
 </details>
+
+## AI assistance
+
+AI assistance was used in code and debugging.

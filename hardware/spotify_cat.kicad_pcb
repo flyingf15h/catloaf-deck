@@ -46,7 +46,7 @@
 			)
 			(layer "F.Mask"
 				(type "Top Solder Mask")
-				(color "Black")
+				(color "Green")
 				(thickness 0.01)
 			)
 			(layer "F.Cu"
@@ -88,7 +88,7 @@
 			)
 			(layer "B.Mask"
 				(type "Bottom Solder Mask")
-				(color "Black")
+				(color "Green")
 				(thickness 0.01)
 			)
 			(layer "B.Paste"
@@ -49289,7 +49289,7 @@
 			(justify left mirror)
 		)
 	)
-	(gr_text "AMP L"
+	(gr_text "AMP"
 		(at 119.1875 137.283333 0)
 		(layer "B.SilkS")
 		(uuid "33407165-d1aa-4d70-b0fc-460d52fe2f1b")
