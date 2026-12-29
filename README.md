@@ -31,6 +31,8 @@ ESP32-S3, speaker amp and microSD:
 
 ![ESP32, amp and microSD schematic](images/schematic_esp32.png)
 
+\* The speaker has no connector, its wires solder straight to the J2 pads on the back of the board.
+
 Headphone jack:
 
 ![headphone jack schematic](images/schematic_headphones.png)
