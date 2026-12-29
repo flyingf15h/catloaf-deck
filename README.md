@@ -163,6 +163,9 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | Kailh Choc V1 switch | prev / next / play keys | 1 | 5.09 | [AliExpress](https://www.aliexpress.com/item/1005006068060256.html) |
 | Choc V1 keycaps | caps for the 3 keys | 1 | 5.59 | [AliExpress](https://www.aliexpress.com/item/1005009278324475.html) |
 | 32GB microSD card | holds the MP3s | 1 | 8.51 | [AliExpress](https://www.aliexpress.com/item/1005007498167692.html) |
+| Solder wire 0.6mm | 63/37 rosin core, 50g | 1 | 5.23 | [AliExpress](https://www.aliexpress.com/item/32889029087.html) |
+| No clean flux 10cc | for the LEDs and ESP32 | 1 | 4.05 | [AliExpress](https://www.aliexpress.com/item/1005013542671341.html) |
+| ESD-11 tweezers | placing the LEDs | 1 | 2.93 | [AliExpress](https://www.aliexpress.com/item/4000998904611.html) |
 | **JLC** | | | | |
 | 4 layer PCB | 5 pcs | 1 | 34.50 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | Economic PCBA setup | JLC places the bottom side | 1 | 8.24 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
@@ -172,11 +175,10 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | nitrogen reflow |  | 1 | 0.86 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | parts for the spare board |  | 1 | 8.73 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | shipping | JLC, Global Standard | 1 | 18.32 | [JLCPCB](https://cart.jlcpcb.com/quote) |
-| coupon |  | 1 | -6.00 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | minimum quantities | parts I solder | 1 | 4.50 | [LCSC](https://www.lcsc.com/cart) |
 | shipping | LCSC, to Canada | 1 | 19.89 | [LCSC](https://www.lcsc.com/cart) |
 | shipping | AliExpress, only the speaker | 1 | 2.55 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
-| **Total with shipping** | | | **196.36** | |
+| **Total with shipping** | | | **214.57** | |
 
 </details>
 

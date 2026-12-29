@@ -61,6 +61,9 @@ Not on the board,,,,,,,,,,
 ,Kailh Choc V1 switch,prev / next / play keys,1,5.09,5.09,AliExpress,1005006068060256,https://www.aliexpress.com/item/1005006068060256.html,,"C$7.29, 3 pack, brown"
 ,Choc V1 keycaps,caps for the 3 keys,1,5.59,5.59,AliExpress,1005009278324475,https://www.aliexpress.com/item/1005009278324475.html,,"C$8.00, 10 pack, black, need 3"
 ,32GB microSD card,holds the MP3s,1,8.51,8.51,AliExpress,1005007498167692,https://www.aliexpress.com/item/1005007498167692.html,,"C$12.18, SanDisk Ultra"
+,Solder wire 0.6mm,"63/37 rosin core, 50g",1,5.23,5.23,AliExpress,32889029087,https://www.aliexpress.com/item/32889029087.html,,C$7.49
+,No clean flux 10cc,for the LEDs and ESP32,1,4.05,4.05,AliExpress,1005013542671341,https://www.aliexpress.com/item/1005013542671341.html,,C$5.80
+,ESD-11 tweezers,placing the LEDs,1,2.93,2.93,AliExpress,4000998904611,https://www.aliexpress.com/item/4000998904611.html,,C$4.19
 JLC,,,,,,,,,,
 ,4 layer PCB,5 pcs,1,34.50,34.50,JLCPCB,,https://cart.jlcpcb.com/quote,,"green, black costs more and needs standard assembly"
 ,Economic PCBA setup,JLC places the bottom side,1,8.24,8.24,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,2 boards is the minimum
@@ -70,8 +73,7 @@ JLC,,,,,,,,,,
 ,nitrogen reflow,,1,0.86,0.86,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,
 ,parts for the spare board,,1,8.73,8.73,JLCPCB,,https://cart.jlcpcb.com/quote,,you pay for parts on both boards
 ,shipping,"JLC, Global Standard",1,18.32,18.32,JLCPCB,,https://cart.jlcpcb.com/quote,,
-,coupon,,1,-6.00,-6.00,JLCPCB,,https://cart.jlcpcb.com/quote,,
 ,minimum quantities,parts I solder,1,4.50,4.50,LCSC,,https://www.lcsc.com/cart,,"resistors, caps and LEDs only come in 50s or 100s, 30 switches gets rid of the $3 handling fee"
 ,shipping,"LCSC, to Canada",1,19.89,19.89,LCSC,,https://www.lcsc.com/cart,,
 ,shipping,"AliExpress, only the speaker",1,2.55,2.55,AliExpress,,https://www.aliexpress.com/item/1005010510904231.html,,C$3.65
-Total,,,,,196.36,,,,,
+Total,,,,,214.57,,,,,
