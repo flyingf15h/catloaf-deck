@@ -159,7 +159,7 @@ Prices are in USD. The full version is in [BOM.csv](BOM.csv).
 | purple LED 0603 | matrix LEDs (12 x 7) | 84 | 0.93 | [LCSC](https://www.lcsc.com/product-detail/C51933300.html) |
 | **Screen + storage** | | | | |
 | 1x8 female header 2.54mm | screen plugs in here | 1 | 0.23 | [LCSC](https://www.lcsc.com/product-detail/C5159938.html) |
-| Hirose DM3AT microSD slot | music storage | 1 | 1.40 | [LCSC](https://www.lcsc.com/product-detail/C114218.html) |
+| Hirose DM3AT microSD slot | music storage | 1 | 0.89 | [LCSC](https://www.lcsc.com/product-detail/C49260564.html) |
 | **Controls** | | | | |
 | Kailh Choc hotswap socket | prev / next / play keys | 1 (5 pack) | 3.16 | [AliExpress](https://www.aliexpress.com/item/1005011887359428.html) |
 | Alps SKRHABE010 | 5 way joystick | 1 | 0.78 | [LCSC](https://www.lcsc.com/product-detail/C139794.html) |
@@ -196,12 +196,12 @@ Prices are in USD. The full version is in [BOM.csv](BOM.csv).
 | 4 layer PCB | 5 pcs | 1 | 34.50 | JLCPCB |
 | Economic PCBA setup | JLC places the bottom side | 1 | 8.24 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | stencil |  | 1 | 1.55 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| SMT assembly |  | 1 | 1.50 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| SMT assembly |  | 1 | 1.54 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | extended part fee |  | 10 | 30.90 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | nitrogen reflow |  | 1 | 0.86 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| parts for the spare board |  | 1 | 9.20 | JLCPCB |
-| shipping | JLC, Global Standard | 1 | 18.32 | JLCPCB |
+| parts for the spare board |  | 1 | 10.16 | JLCPCB |
+| shipping | JLC, Global Standard | 1 | 18.33 | JLCPCB |
 | minimum quantities | parts I solder | 1 | 4.50 | LCSC |
 | shipping | LCSC, to Canada | 1 | 19.89 | LCSC |
 | shipping | AliExpress, only the speaker | 1 | 2.55 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
-| **Total with shipping** | | | **218.60** | |
+| **Total with shipping** | | | **219.10** | |
