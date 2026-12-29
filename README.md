@@ -139,7 +139,7 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | Kailh Choc hotswap socket | prev / next / play keys | 1 | 3.16 | [AliExpress](https://www.aliexpress.com/item/1005011887359428.html) |
 | Alps SKRHABE010 | 5 way joystick | 1 | 0.78 | [LCSC](https://www.lcsc.com/product-detail/C139794.html) |
 | EC11E encoder with push switch | volume encoder | 1 | 2.55 | [LCSC](https://www.lcsc.com/product-detail/C370986.html) |
-| Plastic encoder knob, D-shaft | fits on the volume encoder | 1 | 4.07 | [AliExpress](https://www.aliexpress.com/item/1005004430070602.html) |
+| Plastic encoder knob, D-shaft | fits on the volume encoder | 1 | 4.27 | [AliExpress](https://www.aliexpress.com/item/1005004430070602.html) |
 | **Passives** | | | | |
 | 100nF 0402 | capacitor | 10 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C1525.html) |
 | 10uF 0805 | capacitor | 6 | 0.41 | [LCSC](https://www.lcsc.com/product-detail/C15850.html) |
@@ -174,7 +174,7 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | minimum quantities | parts I solder | 1 | 3.07 | [LCSC](https://www.lcsc.com/cart) |
 | shipping | LCSC + $3 handling fee | 1 | 18.40 | [LCSC](https://www.lcsc.com/cart) |
 | shipping | AliExpress, only the speaker | 1 | 2.55 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
-| **Total with shipping** | | | **193.84** | |
+| **Total with shipping** | | | **194.04** | |
 
 </details>
 

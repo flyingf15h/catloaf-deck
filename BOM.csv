@@ -37,7 +37,7 @@ Controls,,,,,,,,,,
 ,Kailh Choc hotswap socket,prev / next / play keys,1,3.16,3.16,AliExpress,1005011887359428,https://www.aliexpress.com/item/1005011887359428.html,me,"5 pack, need 3"
 ,Alps SKRHABE010,5 way joystick,1,0.777,0.78,LCSC,C139794,https://www.lcsc.com/product-detail/C139794.html,me,top side
 ,EC11E encoder with push switch,volume encoder,1,2.55,2.55,LCSC,C370986,https://www.lcsc.com/product-detail/C370986.html,me,
-,"Plastic encoder knob, D-shaft",fits on the volume encoder,1,4.07,4.07,AliExpress,1005004430070602,https://www.aliexpress.com/item/1005004430070602.html,,"C$5.83, 10 pack, 10.5mm x 17mm, free shipping"
+,"Plastic encoder knob, D-shaft",fits on the volume encoder,1,4.27,4.27,AliExpress,1005004430070602,https://www.aliexpress.com/item/1005004430070602.html,,"C$6.12, black, 10 pack, 10.5mm x 17mm, free shipping"
 Passives,,,,,,,,,,
 ,100nF 0402,capacitor,10,0.004,0.04,LCSC,C1525,https://www.lcsc.com/product-detail/C1525.html,"JLC, 2 by me",C50 and C51 are on top
 ,10uF 0805,capacitor,6,0.069,0.41,LCSC,C15850,https://www.lcsc.com/product-detail/C15850.html,JLC,
@@ -72,4 +72,4 @@ JLC,,,,,,,,,,
 ,minimum quantities,parts I solder,1,3.07,3.07,LCSC,,https://www.lcsc.com/cart,,"resistors, caps and LEDs only come in 50s or 100s"
 ,shipping,LCSC + $3 handling fee,1,18.40,18.40,LCSC,,https://www.lcsc.com/cart,,
 ,shipping,"AliExpress, only the speaker",1,2.55,2.55,AliExpress,,https://www.aliexpress.com/item/1005010510904231.html,,C$3.65
-Total,,,,,193.84,,,,,
+Total,,,,,194.04,,,,,
