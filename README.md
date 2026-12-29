@@ -10,7 +10,7 @@ I made this because I wanted a portable multiuse music player x macropad that I 
 
 ## CAD
 
-The case is an open top tray to contain the electronics beneath the main board. The board screws onto four posts, and there are cutouts for USB-C, the power switch and the microSD card.
+The case is an open top tray to contain the electronics beneath the main board. The board screws onto four posts, and there are cutouts for USB-C, the power switch and the microSD card. The speaker and battery will be held in place with foam tape.
 
 - FreeCAD source: [CAD/case.FCStd](CAD/case.FCStd)
 - Full assembly: [CAD/assembly.step](CAD/assembly.step)
@@ -108,9 +108,6 @@ AI assistance was used in code and debugging.
 
 ## BOM
 
-<details>
-<summary>Parts and prices</summary>
-
 Prices are in USD. The full version with part numbers and notes is in [BOM.csv](BOM.csv).
 
 | Part | For | Qty | Total (USD) | Link |
@@ -193,5 +190,3 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | shipping | LCSC, to Canada | 1 | 19.89 | LCSC |
 | shipping | AliExpress, only the speaker | 1 | 2.55 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
 | **Total with shipping** | | | **214.57** | |
-
-</details>
