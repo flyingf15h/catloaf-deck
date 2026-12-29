@@ -348,11 +348,12 @@ I also wrote some code for the LED matrix to have eyes for the cat. I drew the e
 **Total time spent: 1h 30m**
 
 # December 29, 2026: Final polishing
+<!-- fabricate:entry 8432 -->
 
-I forgot using a special color means I can't get the pcb on economic from JLC so I had to switch it back to green... I also switched some components that were out of stock, most notably the speaker from a Dayton CE32A-4 to a random Aliexpress one that I'll just solder directly to the board. I also added missing parts, solder, flux, and tweezers to the BOM since I'll need to solder the 84 leds (yikes).
+I forgot using a special color means I can't get the pcb on economic from JLC so I had to switch it back to green... I also switched some components that were out of stock, most notably the speaker from a Dayton CE32A-4 to a random Aliexpress one that I'll just solder directly to the board. I also added missing parts, solder, flux, and tweezers to the BOM since I'll need to solder the 84 leds (yikes). 
 
-For last polishing, I cleaned up some labels in the schematic and silkscreen and fixed my electronics in the assembly cad being 20mm below the board in the last save. Everything should finally be ready for submission!
+For last polishing, I cleaned up some labels in the schematic and silkscreen and fixed my electronics in the assembly cad being 20mm below the board in the last save. Everything should finally be ready for submission! 
 
-![](images/pcb_back.png)
+![](https://fabricate.hackclub-assets.com/46d9a9d326f7f7d53f23351be9ccf0d97442571eb097469d73fe7c0b05498d2c/image-png/image.png)
 
 **Total time spent: 2h**
