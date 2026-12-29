@@ -161,6 +161,10 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | 1.25" full range speaker, 34mm | speaker, 4 ohm 3W | 1 | 9.92 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
 | 2" ST7789 IPS screen module, 240x320, 8 pin | color screen | 1 | 5.93 | [AliExpress](https://www.aliexpress.com/item/1005012615180387.html) |
 | M2.5 x 6mm self tapping screw | holds the board down in the case | 1 | 2.65 | [AliExpress](https://www.aliexpress.com/item/1005013258767346.html) |
+| Kailh Choc V1 switch | prev / next / play keys | 1 | 5.09 | [AliExpress](https://www.aliexpress.com/item/1005006068060256.html) |
+| Choc V1 keycaps | caps for the 3 keys | 1 | 5.59 | [AliExpress](https://www.aliexpress.com/item/1005009278324475.html) |
+| MX1.25 2 pin cable, 10cm | speaker to the board | 1 | 1.75 | [AliExpress](https://www.aliexpress.com/item/1005007277110532.html) |
+| 32GB microSD card | holds the MP3s | 1 | 8.51 | [AliExpress](https://www.aliexpress.com/item/1005007498167692.html) |
 | **JLC** | | | | |
 | 4 layer PCB | 5 pcs | 1 | 34.50 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | Economic PCBA setup | JLC places the bottom side | 1 | 8.24 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
@@ -169,12 +173,13 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | extended part fee |  | 11 | 33.99 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | nitrogen reflow |  | 1 | 0.86 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | parts for the spare board |  | 1 | 10.08 | [JLCPCB](https://cart.jlcpcb.com/quote) |
-| shipping | JLC, UPS | 1 | 30.43 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| shipping | JLC, Global Standard | 1 | 18.79 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | coupon |  | 1 | -6.00 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | minimum quantities | parts I solder | 1 | 3.07 | [LCSC](https://www.lcsc.com/cart) |
-| shipping | LCSC + $3 handling fee | 1 | 18.40 | [LCSC](https://www.lcsc.com/cart) |
+| spare headphone jack | gets rid of the $3 LCSC handling fee | 1 | 1.58 | [LCSC](https://www.lcsc.com/product-detail/C20182915.html) |
+| shipping | LCSC, to Canada | 1 | 19.79 | [LCSC](https://www.lcsc.com/cart) |
 | shipping | AliExpress, only the speaker | 1 | 2.55 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
-| **Total with shipping** | | | **194.04** | |
+| **Total with shipping** | | | **206.31** | |
 
 </details>
 
