@@ -11,214 +11,68 @@
 		(comment 1 "esp32-s3 player, max98357a mono, 12x7 led matrix, microsd, st7789")
 	)
 	(lib_symbols
-(symbol "cat:SKRHABE010"
-    (in_bom yes)
-    (on_board yes)
-    (property
+		(symbol "cat:SKRHABE010"
+		(in_bom yes)
+		(on_board yes)
+		(property
       "Reference"
       "SW"
       (id 0)
       (at 0 12.70 0)
       (effects (font (size 1.27 1.27) ) )
     )
-    (property
+		(property
       "Value"
       "SKRHABE010"
       (id 1)
       (at 0 -12.70 0)
       (effects (font (size 1.27 1.27) ) )
     )
-    (property
+		(property
       "Footprint"
       "skrh:SW-SMD_SKRHABE010"
       (id 2)
       (at 0 -15.24 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (property
+		(property
       "Datasheet"
       "https://lcsc.com/product-detail/5-way-Tactile-Switchs_ALPS_SKRHABE010_SKRHABE010_C139794.html"
       (id 3)
       (at 0 -17.78 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (property
+		(property
       "Manufacturer"
       "ALPSALPINE(阿尔卑斯阿尔派)"
       (id 4)
       (at 0 -20.32 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (property
+		(property
       "MPN"
       "SKRHABE010"
       (id 5)
       (at 0 -22.86 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (property
+		(property
       "LCSC Part"
       "C139794"
       (id 6)
       (at 0 -25.40 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (property
+		(property
       "ki_keywords"
       "Multi-Directional Switches"
       (id 8)
       (at 0 -27.94 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (symbol "SKRHABE010_0_1"
-      (circle
-        (center 1.02 0.76)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle
-        (center -1.27 0.76)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle
-        (center -4.06 -0.00)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle
-        (center -2.54 -0.00)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle
-        (center 0.00 -0.00)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle
-        (center 1.02 -0.76)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle
-        (center -1.27 -0.76)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -5.08 2.54) (xy -3.05 2.54) (xy -1.52 1.02)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 5.08 2.54) (xy 2.79 2.54) (xy 1.27 1.02)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -5.08 -0.00) (xy -4.32 -0.00)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -2.54 0.25) (xy -4.06 1.02)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -2.29 -0.00) (xy 5.08 -0.00)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 0.00 0.25) (xy -1.02 1.52)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -5.08 -2.54) (xy -3.05 -2.54) (xy -1.52 -1.02)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 5.08 -2.54) (xy 2.79 -2.54) (xy 1.27 -1.02)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (pin passive line
-        (at -10.16 2.54 0)
-        (length 5.08)
-        (name "A" (effects (font (size 1.27 1.27))))
-        (number "1" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at -10.16 -0.00 0)
-        (length 5.08)
-        (name "CEN" (effects (font (size 1.27 1.27))))
-        (number "2" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at -10.16 -2.54 0)
-        (length 5.08)
-        (name "C" (effects (font (size 1.27 1.27))))
-        (number "3" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at 10.16 2.54 180)
-        (length 5.08)
-        (name "D" (effects (font (size 1.27 1.27))))
-        (number "4" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at 10.16 -0.00 180)
-        (length 5.08)
-        (name "COM" (effects (font (size 1.27 1.27))))
-        (number "5" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at 10.16 -2.54 180)
-        (length 5.08)
-        (name "B" (effects (font (size 1.27 1.27))))
-        (number "6" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at 0.00 7.62 270)
-        (length 5.08)
-        (name "7" (effects (font (size 1.27 1.27))))
-        (number "7" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at 0.00 -7.62 90)
-        (length 5.08)
-        (name "8" (effects (font (size 1.27 1.27))))
-        (number "8" (effects (font (size 1.27 1.27))))
-      )
-    )
-  )
+		(symbol "SKRHABE010_0_1" (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
+		(symbol "SKRHABE010_1_1" (pin passive line (at -10.16 2.54 0) (length 2.54) (name "UP" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 0 0) (length 2.54) (name "PRESS" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -2.54 0) (length 2.54) (name "DOWN" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 2.54 180) (length 2.54) (name "LEFT" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 0 180) (length 2.54) (name "COM" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 -2.54 180) (length 2.54) (name "RIGHT" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 7.62 270) (length 2.54) (name "MP" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -7.62 90) (length 2.54) (name "MP" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))))
+	)
 		(symbol "Audio:MAX98357A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -9201,6 +9055,535 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Amplifier_Audio:PAM8908"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -8.89 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PAM8908"
+			(at 5.08 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm"
+			(at 3.81 -19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/PAM8908.pdf"
+			(at 3.81 -21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "60mW 2.5-5.5V differential stereo headphone amplifier with adjustable gain, QFN-16"
+			(at 3.81 -24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "audio"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "QFN*1EP*3x3mm*P0.5mm*EP1.7x1.7mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "PAM8908_0_0"
+			(polyline
+				(pts
+					(xy 3.81 2.54) (xy -2.54 6.35) (xy -2.54 -1.27) (xy 3.81 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 -7.62) (xy -2.54 -3.81) (xy -2.54 -11.43) (xy 3.81 -7.62)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "PAM8908_0_1"
+			(rectangle
+				(start -12.7 17.78)
+				(end 12.7 -17.78)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -6.35 5.08) (xy -2.54 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -6.35 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -6.35 -5.08) (xy -2.54 -5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -6.35 -10.16) (xy -2.54 -10.16)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 2.54) (xy 6.35 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 -7.62) (xy 6.35 -7.62)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 15.24 7.62 180)
+				(length 2.54)
+				(name "CAP-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PAM8908_1_1"
+			(text "+"
+				(at -1.524 4.572 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(text "-"
+				(at -1.524 0.762 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(text "+"
+				(at -1.524 -5.588 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(text "-"
+				(at -1.524 -9.398 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 15.24 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 12.7 0)
+				(length 2.54)
+				(name "G0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 10.16 0)
+				(length 2.54)
+				(name "G1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 5.08 0)
+				(length 2.54)
+				(name "INL+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 0 0)
+				(length 2.54)
+				(name "INL-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 -5.08 0)
+				(length 2.54)
+				(name "INR+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 -10.16 0)
+				(length 2.54)
+				(name "INR-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 -20.32 90)
+				(length 2.54)
+				(name "EPAD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 20.32 270)
+				(length 2.54)
+				(name "PVDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -20.32 90)
+				(length 2.54)
+				(name "PGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 -20.32 90)
+				(length 2.54)
+				(name "SGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.24 15.24 180)
+				(length 2.54)
+				(name "CAP+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 2.54 180)
+				(length 2.54)
+				(name "OUTL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 -7.62 180)
+				(length 2.54)
+				(name "OUTR"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 15.24 -12.7 180)
+				(length 2.54)
+				(name "HPVDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 15.24 -15.24 180)
+				(length 2.54)
+				(name "HPVSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	)
 	(rectangle
 		(start 12.7 101.6)
@@ -9298,17 +9681,6 @@
 		)
 		(uuid f9915b3a-24d4-4783-88f8-416082c5fb61)
 	)
-	(text "right: OUTR to ring"
-		(exclude_from_sim no)
-		(at 558.165 87.63 90)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "0ff942ee-4f50-4cae-93c4-55d0628cea8e")
-	)
 	(text "ESP32-S3"
 		(exclude_from_sim no)
 		(at 13.97 104.9 0)
@@ -9333,17 +9705,6 @@
 		)
 		(uuid "31bef739-409c-4945-8142-9548a635f457")
 	)
-	(text "HP_DET reads high when a plug is in\n(TN opens and R30 pulls it up)"
-		(exclude_from_sim no)
-		(at 538.48 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5269d891-e2dc-45d0-9f66-c3f916850cc3")
-	)
 	(text "microSD (4-bit)"
 		(exclude_from_sim no)
 		(at 293.37 104.9 0)
@@ -9355,28 +9716,6 @@
 			(justify left bottom)
 		)
 		(uuid "6c2d7729-f984-40fb-b3d2-83d58eb4ef07")
-	)
-	(text "left: OUTL to tip"
-		(exclude_from_sim no)
-		(at 563.245 87.63 90)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "99defb69-9ef5-4ce4-b009-fc8e6b560d96")
-	)
-	(text "3.5 mm DAC (PCM5100A, shares the I2S bus)"
-		(exclude_from_sim no)
-		(at 510.54 31.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a9fbd5df-69a8-4734-a157-99baa403aaa8")
 	)
 	(text "Power path, switch, 3.3V, 5V boost"
 		(exclude_from_sim no)
@@ -9402,7 +9741,7 @@
 		)
 		(uuid "b6017a12-d727-4328-8293-ddb360e9ea5d")
 	)
-	(text "Headphones (3.5 mm + USB-C)"
+	(text "Headphone jack"
 		(exclude_from_sim no)
 		(at 414.02 26.16 0)
 		(effects
@@ -9559,22 +9898,10 @@
 		(uuid "29987b0c-ced3-4182-9130-8bfe6c239e1d")
 	)
 	(junction
-		(at 502.92 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2f4465a6-76aa-4bff-9936-95cd53b93e12")
-	)
-	(junction
 		(at 370.84 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3052fcff-0ac5-4f0d-9cd9-5c5d6fefcc75")
-	)
-	(junction
-		(at 505.46 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "339c6be4-44ce-4db3-88fb-5a02bb18cd3a")
 	)
 	(junction
 		(at 193.04 50.8)
@@ -9655,22 +9982,10 @@
 		(uuid "5fd70ef4-0089-48bf-bf84-6b22ae9ead69")
 	)
 	(junction
-		(at 558.8 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6227402e-348b-4075-895d-edc27f648929")
-	)
-	(junction
 		(at 238.76 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62d3d4b2-6ef2-411d-8336-28d1cc1b5c92")
-	)
-	(junction
-		(at 563.88 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "651f314b-d91d-4797-a2c1-5581b1d2d3b8")
 	)
 	(junction
 		(at 355.6 121.92)
@@ -9739,12 +10054,6 @@
 		(uuid "9b676254-656c-45e7-9058-9901948179b8")
 	)
 	(junction
-		(at 513.08 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9de69d09-727c-4425-9f1d-e6f3683bda37")
-	)
-	(junction
 		(at 363.22 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9805,12 +10114,6 @@
 		(uuid "c05ef4ad-e2b3-4b40-9494-15930cd0c906")
 	)
 	(junction
-		(at 574.04 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c2b41198-9d56-47be-832b-d774c3525901")
-	)
-	(junction
 		(at 62.23 264.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9853,12 +10156,6 @@
 		(uuid "f0cd87b1-0fdb-4508-90d0-9ada60917a42")
 	)
 	(junction
-		(at 520.7 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f6c22109-0026-489e-82f0-269e623e022b")
-	)
-	(junction
 		(at 314.96 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9869,12 +10166,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fc41b8f2-c059-46f5-82b2-4dfed22c5b80")
-	)
-	(junction
-		(at 505.46 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fe78fe29-2f42-436d-9146-546020e4837d")
 	)
 	(no_connect
 		(at 45.72 71.12)
@@ -9936,7 +10227,7 @@
 			(uuid "26158f57-acc8-455c-847e-e7dc959480af")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR96004")
 					(unit 1)
@@ -10082,7 +10373,7 @@
 			(uuid "78164cd7-6024-4432-8f4b-29b63c15e86b")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR96006")
 					(unit 1)
@@ -10192,7 +10483,7 @@
 			(uuid "fc85e76d-5d4f-4b75-a007-ef1c40cf8877")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR96005")
 					(unit 1)
@@ -10308,7 +10599,7 @@
 			(uuid "19b30f08-f4a7-4fab-ab39-7ba687d00879")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR96003")
 					(unit 1)
@@ -10484,7 +10775,7 @@
 			(uuid "db450ce5-b2b2-4db2-960e-66ab9c2285cc")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR96007")
 					(unit 1)
@@ -10548,7 +10839,7 @@
 			(uuid "8af0d35b-a541-4894-a9d8-e0c6fee06e01")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#FLG96")
 					(unit 1)
@@ -10957,7 +11248,7 @@
 			(uuid "5e67f3f8-458c-420e-834d-0432744eee4a")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "Q5")
 					(unit 1)
@@ -11038,7 +11329,7 @@
 			(uuid "ddc0d669-c15b-4e0b-9f99-a2cd7384eaf0")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "Q6")
 					(unit 1)
@@ -11109,7 +11400,7 @@
 			(uuid "7142205c-bb99-4507-ba07-bc051cbff3b7")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "Q4")
 					(unit 1)
@@ -11184,7 +11475,7 @@
 			(uuid "2d9479a8-7cce-4529-b02a-c3467d6c2b6c")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "D3")
 					(unit 1)
@@ -11262,7 +11553,7 @@
 			(uuid "29cec9aa-10f7-40c5-a976-491383cca8d8")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R54")
 					(unit 1)
@@ -11340,7 +11631,7 @@
 			(uuid "c0791eb1-edad-4c55-b89f-119f4e01798d")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R55")
 					(unit 1)
@@ -11357,24 +11648,8 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d61b7ebc-25c3-4685-b86b-99ede8aa405e")
-		(property "Reference" "R56"
-			(at 124.46 321.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 124.46 323.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(property "Reference" "R56" (at 118.11 321.31 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "10k" (at 118.11 323.85 0) (effects (font (size 1.27 1.27)) (justify right)))
 		(property "LCSC" "C25744"
 			(at 123.19 323.85 0)
 			(effects
@@ -11418,7 +11693,7 @@
 			(uuid "3df255dc-aa07-43ff-b088-22782c2a79a5")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R56")
 					(unit 1)
@@ -11496,7 +11771,7 @@
 			(uuid "959289df-6977-44f6-8e5b-3ceb9c3c35cc")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R57")
 					(unit 1)
@@ -11574,7 +11849,7 @@
 			(uuid "731e9058-69eb-4f58-82fe-0d41d53b7d76")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R58")
 					(unit 1)
@@ -11652,7 +11927,7 @@
 			(uuid "91a53171-30f6-4947-9997-7570391f3d66")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R59")
 					(unit 1)
@@ -11730,7 +12005,7 @@
 			(uuid "0e13a228-6afb-4724-a88a-74e78443b2d9")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R60")
 					(unit 1)
@@ -11797,10 +12072,6 @@
 			(justify left bottom)
 		)
 		(uuid "c7e85fe6-a78e-4480-a83d-68a1e8b616eb")
-	)
-	(no_connect
-		(at 561.34 91.44)
-		(uuid "b3339f4b-96e1-49ea-925a-450ab968f2bb")
 	)
 	(no_connect
 		(at 332.74 53.34)
@@ -11902,16 +12173,6 @@
 	)
 	(wire
 		(pts
-			(xy 574.04 93.98) (xy 574.04 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b6f2a51-3c1e-4d7a-9a51-5e2f1c7d8a90")
-	)
-	(wire
-		(pts
 			(xy 193.04 73.66) (xy 200.66 73.66)
 		)
 		(stroke
@@ -11949,16 +12210,6 @@
 			(type default)
 		)
 		(uuid "15bd6f8a-7418-4034-9dc3-bc01a0e3cccd")
-	)
-	(wire
-		(pts
-			(xy 518.16 48.26) (xy 520.7 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17cec33a-2362-46c7-839f-9d614b64d6ba")
 	)
 	(wire
 		(pts
@@ -12009,16 +12260,6 @@
 			(type default)
 		)
 		(uuid "1c810899-a393-48fc-b66e-77acfe4b2139")
-	)
-	(wire
-		(pts
-			(xy 426.72 52.07) (xy 426.72 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cfad201-b4df-4521-b84f-c7bd5ae000db")
 	)
 	(wire
 		(pts
@@ -12102,16 +12343,6 @@
 	)
 	(wire
 		(pts
-			(xy 505.46 66.04) (xy 505.46 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24834ea6-70c1-4d5a-8210-3771bb4cb1b3")
-	)
-	(wire
-		(pts
 			(xy 63.5 152.4) (xy 68.58 152.4)
 		)
 		(stroke
@@ -12159,36 +12390,6 @@
 			(type default)
 		)
 		(uuid "2c4bbc99-d5e2-4892-98ef-cb3f09bb24fd")
-	)
-	(wire
-		(pts
-			(xy 508 66.04) (xy 505.46 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ec07c04-07f2-45bb-a008-f0b4ccaaf982")
-	)
-	(wire
-		(pts
-			(xy 533.4 55.88) (xy 537.21 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2fd2bd1a-0877-4b44-a5c5-664a5d2f443a")
-	)
-	(wire
-		(pts
-			(xy 505.46 63.5) (xy 505.46 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2fe56b82-546a-4e31-940d-63a0d9f7de7e")
 	)
 	(wire
 		(pts
@@ -12272,16 +12473,6 @@
 	)
 	(wire
 		(pts
-			(xy 558.8 55.88) (xy 558.8 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38eea9a1-fad6-49b2-981d-5904c98b9361")
-	)
-	(wire
-		(pts
 			(xy 147.32 241.3) (xy 149.86 241.3)
 		)
 		(stroke
@@ -12289,16 +12480,6 @@
 			(type default)
 		)
 		(uuid "39b812a2-3ef9-4940-bfde-4255b377ec1f")
-	)
-	(wire
-		(pts
-			(xy 533.4 68.58) (xy 538.48 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a4ce87b-272b-4711-9c13-48c6f23bfd87")
 	)
 	(wire
 		(pts
@@ -12352,26 +12533,6 @@
 	)
 	(wire
 		(pts
-			(xy 518.16 81.28) (xy 520.7 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4656a2c9-9244-491d-9a6e-4b472504003d")
-	)
-	(wire
-		(pts
-			(xy 520.7 48.26) (xy 523.24 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "467ee250-4ca2-4d1a-b992-5ba6c4f42cd5")
-	)
-	(wire
-		(pts
 			(xy 22.86 81.28) (xy 30.48 81.28)
 		)
 		(stroke
@@ -12402,16 +12563,6 @@
 	)
 	(wire
 		(pts
-			(xy 566.42 91.44) (xy 566.42 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4be1a5a9-65ea-4ef0-97ce-ae97d05ee54d")
-	)
-	(wire
-		(pts
 			(xy 274.32 228.6) (xy 279.4 228.6)
 		)
 		(stroke
@@ -12439,16 +12590,6 @@
 			(type default)
 		)
 		(uuid "4ed91d8c-39ab-41e1-beab-aafebfb8eba3")
-	)
-	(wire
-		(pts
-			(xy 520.7 38.1) (xy 513.08 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4eda0f87-02aa-40e0-8239-e8ab81efc1ed")
 	)
 	(wire
 		(pts
@@ -12519,16 +12660,6 @@
 			(type default)
 		)
 		(uuid "57939503-62d4-4e15-8299-79a6efca697e")
-	)
-	(wire
-		(pts
-			(xy 563.88 60.96) (xy 563.88 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5971876b-a398-430e-8afb-d28f07c58703")
 	)
 	(wire
 		(pts
@@ -12702,16 +12833,6 @@
 	)
 	(wire
 		(pts
-			(xy 508 71.12) (xy 492.76 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6cb21ea7-c9dc-4fce-b675-2735a740b7ee")
-	)
-	(wire
-		(pts
 			(xy 210.82 50.8) (xy 213.36 50.8)
 		)
 		(stroke
@@ -12762,26 +12883,6 @@
 	)
 	(wire
 		(pts
-			(xy 520.7 81.28) (xy 523.24 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7843dc45-e2e6-444b-baf8-a2badf83e546")
-	)
-	(wire
-		(pts
-			(xy 505.46 73.66) (xy 505.46 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "786acedf-d6a1-4ba9-ad7a-8691e8695d6c")
-	)
-	(wire
-		(pts
 			(xy 144.78 38.1) (xy 157.48 38.1)
 		)
 		(stroke
@@ -12789,16 +12890,6 @@
 			(type default)
 		)
 		(uuid "789a12f0-b4af-4efd-844f-537608603fe7")
-	)
-	(wire
-		(pts
-			(xy 416.56 52.07) (xy 416.56 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79e2dddd-1c3d-451a-9ec3-6be8acac4d2e")
 	)
 	(wire
 		(pts
@@ -12872,16 +12963,6 @@
 	)
 	(wire
 		(pts
-			(xy 416.56 58.42) (xy 426.72 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ed53250-b43f-40a9-bf6c-33ac4696fb57")
-	)
-	(wire
-		(pts
 			(xy 335.28 50.8) (xy 337.82 50.8)
 		)
 		(stroke
@@ -12952,16 +13033,6 @@
 	)
 	(wire
 		(pts
-			(xy 505.46 60.96) (xy 505.46 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82becee6-0496-4545-ab7e-52ba7679b254")
-	)
-	(wire
-		(pts
 			(xy 271.78 233.68) (xy 279.4 233.68)
 		)
 		(stroke
@@ -12969,16 +13040,6 @@
 			(type default)
 		)
 		(uuid "85ea0dba-190f-4ebf-a6f9-823f15302719")
-	)
-	(wire
-		(pts
-			(xy 508 73.66) (xy 505.46 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "869ca480-ddd5-40ae-83c6-2c3168d154de")
 	)
 	(wire
 		(pts
@@ -13022,16 +13083,6 @@
 	)
 	(wire
 		(pts
-			(xy 513.08 38.1) (xy 502.92 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "884ed5c5-d350-4c1f-9703-3b0e93e82075")
-	)
-	(wire
-		(pts
 			(xy 317.5 50.8) (xy 317.5 53.34)
 		)
 		(stroke
@@ -13039,36 +13090,6 @@
 			(type default)
 		)
 		(uuid "88e72cea-c8c8-4eb6-87b6-0cb6826943dd")
-	)
-	(wire
-		(pts
-			(xy 558.8 60.96) (xy 558.8 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89ae8eab-62d9-4d94-9264-5c44e162c30a")
-	)
-	(wire
-		(pts
-			(xy 505.46 63.5) (xy 497.84 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89e3f005-f743-4493-a5c9-426f76dd71ce")
-	)
-	(wire
-		(pts
-			(xy 502.92 38.1) (xy 492.76 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b1912d8-7da4-4337-a824-1756db38a8c4")
 	)
 	(wire
 		(pts
@@ -13272,16 +13293,6 @@
 	)
 	(wire
 		(pts
-			(xy 563.88 53.34) (xy 563.88 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cf249d4-9f34-4da9-9679-f9422cd48277")
-	)
-	(wire
-		(pts
 			(xy 198.12 238.76) (xy 205.74 238.76)
 		)
 		(stroke
@@ -13359,16 +13370,6 @@
 			(type default)
 		)
 		(uuid "ab2210a6-138d-4dab-86c4-eb1bb6937f4f")
-	)
-	(wire
-		(pts
-			(xy 533.4 73.66) (xy 546.1 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac8deffe-dc91-46f5-b20e-7ae18da05415")
 	)
 	(wire
 		(pts
@@ -13562,16 +13563,6 @@
 	)
 	(wire
 		(pts
-			(xy 520.7 48.26) (xy 520.7 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c495405a-7fdf-4c80-8feb-372c5698ebfb")
-	)
-	(wire
-		(pts
 			(xy 167.64 127) (xy 167.64 139.7)
 		)
 		(stroke
@@ -13629,26 +13620,6 @@
 			(type default)
 		)
 		(uuid "c93139aa-295e-47ce-8b6e-1eb38a69a437")
-	)
-	(wire
-		(pts
-			(xy 556.26 88.9) (xy 551.18 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cabb1b33-1f6c-4c87-9b22-da3b1a3d013e")
-	)
-	(wire
-		(pts
-			(xy 464.82 58.42) (xy 480.06 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cad3c181-0b7f-45f2-b3f1-e71dbce7cf13")
 	)
 	(wire
 		(pts
@@ -13732,16 +13703,6 @@
 	)
 	(wire
 		(pts
-			(xy 533.4 76.2) (xy 538.48 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce18edb3-98cc-4359-96ae-865f267e1dfb")
-	)
-	(wire
-		(pts
 			(xy 63.5 162.56) (xy 68.58 162.56)
 		)
 		(stroke
@@ -13772,56 +13733,6 @@
 	)
 	(wire
 		(pts
-			(xy 544.83 55.88) (xy 558.8 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2a02171-991c-4a9e-bbeb-3e7be2a59ac9")
-	)
-	(wire
-		(pts
-			(xy 558.8 60.96) (xy 553.72 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d341cf79-5758-4f0d-b981-eb7fd8c228e4")
-	)
-	(wire
-		(pts
-			(xy 533.4 60.96) (xy 538.48 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d650810f-7c05-4d75-a088-7bdf784afd72")
-	)
-	(wire
-		(pts
-			(xy 552.45 53.34) (xy 563.88 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d70eed3b-13e1-4c2a-9259-9cd6fc472772")
-	)
-	(wire
-		(pts
-			(xy 566.42 86.36) (xy 574.04 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df44ec4e-74f0-4fb6-b392-30d8b902f76d")
-	)
-	(wire
-		(pts
 			(xy 63.5 172.72) (xy 68.58 172.72)
 		)
 		(stroke
@@ -13832,16 +13743,6 @@
 	)
 	(wire
 		(pts
-			(xy 556.26 91.44) (xy 556.26 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e10bca54-e741-4ff5-a025-100e5a0c8fe3")
-	)
-	(wire
-		(pts
 			(xy 104.14 53.34) (xy 109.22 53.34)
 		)
 		(stroke
@@ -13849,16 +13750,6 @@
 			(type default)
 		)
 		(uuid "e14bab5a-0130-43b0-85d1-9b7e92ee5096")
-	)
-	(wire
-		(pts
-			(xy 508 68.58) (xy 505.46 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1693e70-2ede-499a-8ece-0ba91e5c6966")
 	)
 	(wire
 		(pts
@@ -13932,16 +13823,6 @@
 	)
 	(wire
 		(pts
-			(xy 533.4 53.34) (xy 544.83 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8be87bf-98d7-421b-ae21-9c2dfbb4ec1b")
-	)
-	(wire
-		(pts
 			(xy 317.5 78.74) (xy 320.04 78.74)
 		)
 		(stroke
@@ -13959,16 +13840,6 @@
 			(type default)
 		)
 		(uuid "e93e0d58-ef3a-4166-95e5-162b4ba72597")
-	)
-	(wire
-		(pts
-			(xy 508 60.96) (xy 505.46 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e97c4af2-b864-40aa-b353-d63737bd1e2e")
 	)
 	(wire
 		(pts
@@ -14039,16 +13910,6 @@
 			(type default)
 		)
 		(uuid "ef6ca26a-f53e-48b2-98cc-b82fc5a5a9eb")
-	)
-	(wire
-		(pts
-			(xy 464.82 60.96) (xy 469.9 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0f212d7-b8b7-43ec-8fd4-17d0a91cf3f6")
 	)
 	(wire
 		(pts
@@ -14132,16 +13993,6 @@
 	)
 	(wire
 		(pts
-			(xy 563.88 60.96) (xy 568.96 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fced73a0-0d18-4afa-b01d-2e7bd7cb6f57")
-	)
-	(wire
-		(pts
 			(xy 53.34 119.38) (xy 60.96 119.38)
 		)
 		(stroke
@@ -14201,16 +14052,6 @@
 		(uuid "08809087-0d7a-486d-b758-49ce99fabc17")
 	)
 	(label "I2C_SDA"
-		(at 426.72 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "08c27b23-db3a-4951-a704-4f28bafef328")
-	)
-	(label "I2C_SDA"
 		(at 25.4 299.64 180)
 		(effects
 			(font
@@ -14219,16 +14060,6 @@
 			(justify right bottom)
 		)
 		(uuid "0ad5caed-b41e-4ce2-ac03-c9bbb529498f")
-	)
-	(label "I2S_LRC"
-		(at 508 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "16ed4523-cd45-40b3-b306-c099a2c450a6")
 	)
 	(label "LCD_BL"
 		(at 104.14 175.26 0)
@@ -14239,16 +14070,6 @@
 			(justify left bottom)
 		)
 		(uuid "183424a1-0d32-4b1d-8195-cd5cb80f70d6")
-	)
-	(label "I2S_DIN"
-		(at 508 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1a46b0dd-eeae-4625-9f28-3160f2ece80b")
 	)
 	(label "LCD_SCK"
 		(at 271.78 233.68 180)
@@ -14279,16 +14100,6 @@
 			(justify left bottom)
 		)
 		(uuid "23b3c746-f9dd-4940-a4da-4e9c0aaee522")
-	)
-	(label "I2C_SCL"
-		(at 426.72 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "251adb5b-fc73-434a-b10a-5a7d03750aac")
 	)
 	(label "LCD_MOSI"
 		(at 271.78 236.22 180)
@@ -14329,16 +14140,6 @@
 			(justify right bottom)
 		)
 		(uuid "297fee33-5c60-471f-965b-8073eb12e45e")
-	)
-	(label "CC1"
-		(at 464.82 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2c1bdf34-ce23-41ed-919e-cfc43ca569f3")
 	)
 	(label "SD_D1"
 		(at 68.58 144.78 180)
@@ -14499,16 +14300,6 @@
 			(justify left bottom)
 		)
 		(uuid "57f21cfd-fa76-4a63-b74f-bbe4891d5e8b")
-	)
-	(label "CC2"
-		(at 464.82 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5b9dfcd3-89b5-4945-91f8-e1ff148a7ab8")
 	)
 	(label "SD_CLK"
 		(at 104.14 139.7 0)
@@ -14690,16 +14481,6 @@
 		)
 		(uuid "acecf005-fefb-4009-8f2e-f92bf3a23494")
 	)
-	(label "I2S_BCLK"
-		(at 508 58.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ae8b8785-7b51-498c-a9ef-e8795adc4e98")
-	)
 	(label "KEY_PLAY"
 		(at 41.91 264.16 180)
 		(effects
@@ -14840,16 +14621,6 @@
 		)
 		(uuid "e666fedc-66a5-4a6c-a79f-3a2a8d1b61e0")
 	)
-	(label "HP_DET"
-		(at 574.04 101.6 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ea62b90f-af37-41bd-adc0-6874406627c1")
-	)
 	(label "KEY_RIGHT"
 		(at 104.14 165.1 0)
 		(effects
@@ -14986,7 +14757,7 @@
 			(uuid "d100ca88-e0a7-442c-8663-745ce84714ad")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR16")
 					(unit 1)
@@ -15063,7 +14834,7 @@
 			(uuid "1050a960-c658-4a96-aa3f-71d5555e947f")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C2")
 					(unit 1)
@@ -15140,7 +14911,7 @@
 			(uuid "aa7e3502-e634-408f-b80e-27310887adf1")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C18")
 					(unit 1)
@@ -15217,137 +14988,9 @@
 			(uuid "e1b61794-3482-4e9c-b81e-b432cfe8cc2e")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 497.84 63.5 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "062ac509-f4d2-4d5a-8051-2c699278c787")
-		(property "Reference" "#PWR88"
-			(at 497.84 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 497.84 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 497.84 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 497.84 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 497.84 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ccbae481-4b07-4b18-b8ab-18e1c0421620")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR88")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 546.1 81.28 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "06dcb000-6c66-4d9d-ba99-aad1e454b9f7")
-		(property "Reference" "#PWR91"
-			(at 546.1 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 546.1 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 546.1 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 546.1 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 546.1 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "760dd515-3c33-4222-8064-85e1e2add996")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR91")
 					(unit 1)
 				)
 			)
@@ -15409,7 +15052,7 @@
 			(uuid "ecd50341-586a-4d19-ac26-c7df89612d39")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR21")
 					(unit 1)
@@ -15486,7 +15129,7 @@
 			(uuid "57b2b9b7-0f01-4121-8a39-db021dbcf4e7")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R22")
 					(unit 1)
@@ -15550,7 +15193,7 @@
 			(uuid "daf84bdd-d1e3-4966-9b9e-4d6acceaddd7")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR07")
 					(unit 1)
@@ -15614,7 +15257,7 @@
 			(uuid "6e7494e4-f601-4ffe-bec7-89ed7c57c6fb")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR38")
 					(unit 1)
@@ -15678,7 +15321,7 @@
 			(uuid "4eac50a4-824f-4ba8-875d-228e89b49909")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#FLG06")
 					(unit 1)
@@ -15742,7 +15385,7 @@
 			(uuid "f53f9f1b-8030-4e2e-bceb-6f9d4339cfd4")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR42")
 					(unit 1)
@@ -15819,7 +15462,7 @@
 			(uuid "94ad5fad-14d1-46a9-b54f-82b63d1224e7")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R7")
 					(unit 1)
@@ -15896,7 +15539,7 @@
 			(uuid "839f6ab8-4e8c-4d09-84c9-be230a639082")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R11")
 					(unit 1)
@@ -15973,7 +15616,7 @@
 			(uuid "ece1ae14-4539-4613-9924-96aeee32992a")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R19")
 					(unit 1)
@@ -16095,86 +15738,9 @@
 			(uuid "8aaf5d8d-c774-49d7-b7c7-4be2f876177a")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 492.76 67.31 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "18d0ccf5-0b09-4dbe-a5db-5ce4ae2f667b")
-		(property "Reference" "R27"
-			(at 490.22 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 490.22 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "LCSC" "C25744"
-			(at 490.22 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 492.76 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 492.76 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 492.76 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0d096055-280c-412a-918c-b726b8e24e51")
-		)
-		(pin "2"
-			(uuid "89edcc49-570a-4a89-a8b4-cf26fc144822")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -16236,7 +15802,7 @@
 			(uuid "ba4ecaa8-fa50-4749-9360-3c4cf2f6aa51")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR56")
 					(unit 1)
@@ -16300,7 +15866,7 @@
 			(uuid "08124f76-f145-401e-af4a-49d7f7cc2371")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR26")
 					(unit 1)
@@ -16397,7 +15963,7 @@
 			(uuid "859236c3-20af-4f63-99f4-b067b9f5c1de")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "J4")
 					(unit 1)
@@ -16461,7 +16027,7 @@
 			(uuid "f1ea1ae0-e114-41dd-a4ef-6f4614dceb0c")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR64")
 					(unit 1)
@@ -16538,7 +16104,7 @@
 			(uuid "6ed2983e-2581-4702-bf70-d4898fd1e045")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "BT1")
 					(unit 1)
@@ -16602,7 +16168,7 @@
 			(uuid "39bc6a47-f098-463d-a659-81faaf418963")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR25")
 					(unit 1)
@@ -16666,7 +16232,7 @@
 			(uuid "86677bd2-00ac-436e-a1dc-67677713084e")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR10")
 					(unit 1)
@@ -16743,86 +16309,9 @@
 			(uuid "79fc6bd5-2527-426f-8ed9-ec091ab081a6")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 538.48 64.77 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2a192893-8f6f-4d9a-8e62-f9223582c44e")
-		(property "Reference" "C28"
-			(at 541.02 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2u"
-			(at 541.02 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C12530"
-			(at 541.02 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 538.48 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 538.48 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 538.48 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "201d4900-48f3-4f92-b77d-1a76a8a865eb")
-		)
-		(pin "2"
-			(uuid "92b8008e-8565-47c8-8bc6-96ae30a2e5cb")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -16884,7 +16373,7 @@
 			(uuid "44e983c6-1a21-429d-ad3f-14a167f98fbd")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR39")
 					(unit 1)
@@ -16948,84 +16437,9 @@
 			(uuid "26836dcd-2c36-4ff8-8b94-0f5a2a19ae2e")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 548.64 53.34 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2ec53c23-0dbb-42de-8e47-66ab536ac7d1")
-		(property "Reference" "R28"
-			(at 548.64 48.26 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "470"
-			(at 548.64 50.8 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25117"
-			(at 548.64 50.8 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 548.64 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 548.64 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 548.64 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5bea2aba-fc72-4b44-94c7-746ca891368a")
-		)
-		(pin "2"
-			(uuid "44d7389b-fd78-4a9d-b2cb-9c37e7e6df20")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -17087,7 +16501,7 @@
 			(uuid "32ba0868-fe27-4a5e-a6fe-d9241391f785")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR22")
 					(unit 1)
@@ -17153,7 +16567,7 @@
 			(uuid "82c58baf-8baa-4976-a5b6-e46220f607f9")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "SW8")
 					(unit 1)
@@ -17217,7 +16631,7 @@
 			(uuid "fba281be-c497-4bc7-ae2c-4b35618fb9d1")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR48")
 					(unit 1)
@@ -17281,7 +16695,7 @@
 			(uuid "b250333a-2fd0-4934-8c9e-43ffe6cbc62d")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR33")
 					(unit 1)
@@ -17358,7 +16772,7 @@
 			(uuid "ce2c47f6-ab4f-4bd9-b31d-b970384e36b5")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C5")
 					(unit 1)
@@ -17435,292 +16849,9 @@
 			(uuid "f40082b7-ca1c-4cbd-a33d-ae4893911af7")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 469.9 68.58 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "3cecb643-34d2-454b-a70c-b8ecd13f45ab")
-		(property "Reference" "#PWR76"
-			(at 469.9 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 469.9 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 469.9 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 469.9 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 469.9 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cd6b6a22-327f-4b07-8752-4d8298e16fc6")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR76")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 480.06 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3cf8e049-7587-4b75-bd27-690e50a425b5")
-		(property "Reference" "R52"
-			(at 482.6 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 482.6 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C25905"
-			(at 482.6 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 480.06 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 480.06 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 480.06 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "dc944558-fb33-401a-be32-a43aa6d5193f")
-		)
-		(pin "2"
-			(uuid "c0f248e3-c947-4830-96e5-f0c239cca7c2")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "R52")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 574.04 82.55 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3d2d0e3d-584a-42ac-ad24-233606a1915a")
-		(property "Reference" "R30"
-			(at 571.5 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100k"
-			(at 571.5 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "LCSC" "C25741"
-			(at 571.5 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 574.04 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 574.04 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 574.04 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "94563b51-838c-42a3-89fd-0601a4abc9d5")
-		)
-		(pin "2"
-			(uuid "44975093-182a-4ce4-9165-c5d3b034b2ed")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "R30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 568.96 68.58 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "3e23dfde-08f0-4a09-8677-d3c16e942745")
-		(property "Reference" "#PWR94"
-			(at 568.96 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 568.96 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 568.96 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 568.96 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 568.96 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f08be25a-535b-4cad-b5c7-febcf08f16fb")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR94")
 					(unit 1)
 				)
 			)
@@ -17795,7 +16926,7 @@
 			(uuid "7b0afbe0-df4c-4242-b1c0-fa7251162c11")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R17")
 					(unit 1)
@@ -17872,7 +17003,7 @@
 			(uuid "309c7156-3e9b-4231-81fc-9b3e158aae4a")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C36")
 					(unit 1)
@@ -17952,7 +17083,7 @@
 			(uuid "34dcd30c-76a7-4981-95e7-cab14dbf3474")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "SW1")
 					(unit 1)
@@ -18018,86 +17149,9 @@
 			(uuid "750f1d2a-4f7f-42ae-bcb4-7fac8cb0e920")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "SW6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 492.76 41.91 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "46b23640-35ec-4350-bbdf-1a781dfa8281")
-		(property "Reference" "C33"
-			(at 495.3 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 495.3 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 495.3 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 492.76 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 492.76 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 492.76 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2f6700ed-d6b5-496a-8ed8-9e31730ea250")
-		)
-		(pin "2"
-			(uuid "053a80da-cd08-4a31-8486-dd94737a7965")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -18161,7 +17215,7 @@
 			(uuid "6dbd98d9-8338-4b61-8326-4980598b79ed")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "SW7")
 					(unit 1)
@@ -18225,7 +17279,7 @@
 			(uuid "15fbc055-f8e3-4ffe-9e3c-cb72383a6578")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR97")
 					(unit 1)
@@ -18300,73 +17354,9 @@
 			(uuid "40564a25-bd31-4152-9962-4bb35d01f1a2")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 574.04 78.74 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "4cde4018-33f1-48b3-8767-9ddb90c1baae")
-		(property "Reference" "#PWR96"
-			(at 574.04 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 574.04 74.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 574.04 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 574.04 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 574.04 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "18b47540-1548-4642-ad04-ca380a0167d2")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR96")
 					(unit 1)
 				)
 			)
@@ -18486,7 +17476,7 @@
 			(uuid "3cbc2e73-0204-4a72-b327-80b0476575a5")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "U7")
 					(unit 1)
@@ -18550,7 +17540,7 @@
 			(uuid "90dc2652-4159-4666-990c-5ad77963bf70")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR24")
 					(unit 1)
@@ -18634,73 +17624,9 @@
 			(uuid "a0cec83b-ad52-4c1c-89cd-d797a12590fe")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "ENC1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 520.7 38.1 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "5dfd1e56-b543-4e7b-850f-a8756d191781")
-		(property "Reference" "#PWR83"
-			(at 520.7 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 520.7 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 520.7 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 520.7 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 520.7 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7189de9c-3695-402f-b8ce-2e841c478d27")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR83")
 					(unit 1)
 				)
 			)
@@ -18776,7 +17702,7 @@
 			(uuid "3aa096a7-5c97-4c30-9ea8-ba1f63bdf583")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "Q2")
 					(unit 1)
@@ -18851,7 +17777,7 @@
 			(uuid "f0842c28-c6ac-4b7b-81cc-91e6a2f0921c")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "SW3")
 					(unit 1)
@@ -18915,148 +17841,9 @@
 			(uuid "b39bb0b7-348c-4299-836e-1d838e189248")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 492.76 63.5 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "63b5e7e2-1d8f-4819-8ad7-d31c616d674e")
-		(property "Reference" "#PWR89"
-			(at 492.76 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 492.76 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 492.76 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 492.76 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 492.76 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5c4c7d65-1873-4322-8e9d-813725f5e21b")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR89")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 541.02 55.88 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "655690c3-0c04-4539-b7b4-43f096591e24")
-		(property "Reference" "R29"
-			(at 541.02 58.42 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "470"
-			(at 541.02 60.96 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25117"
-			(at 541.02 60.96 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 548.64 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 548.64 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 541.02 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea930396-71a6-4a5b-b4b8-3eecc1977083")
-		)
-		(pin "2"
-			(uuid "053f9a6c-9807-42c8-9d32-4c63c74db4ac")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -19118,7 +17905,7 @@
 			(uuid "3ac0cfde-f805-42ac-8275-89472a359438")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR40")
 					(unit 1)
@@ -19216,7 +18003,7 @@
 			(uuid "1ed93a4b-ebf9-4d47-b57f-72deaeabf816")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "U2")
 					(unit 1)
@@ -19242,14 +18029,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 259.08 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(property "Value" "+3V3" (at 259.08 227.33 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" ""
 			(at 259.08 231.14 0)
 			(effects
@@ -19280,148 +18060,9 @@
 			(uuid "5bf3cc46-ff01-494c-afba-5171b0c246ce")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR68")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Audio:AudioJack3_SwitchTR")
-		(at 558.8 96.52 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6d36f292-15f1-4cfa-a7a3-6e0759e46057")
-		(property "Reference" "J6"
-			(at 558.8 106.68 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.5mm jack"
-			(at 558.8 109.22 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3525N_Horizontal"
-			(at 558.8 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 558.8 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 558.8 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "S"
-			(uuid "f28774e3-7a68-4652-b552-af9e23e87899")
-		)
-		(pin "T"
-			(uuid "0afb7d05-070e-42b8-b40b-13fe8c68ae75")
-		)
-		(pin "TN"
-			(uuid "5bd55050-1702-44fd-944e-49f58590ab25")
-		)
-		(pin "R"
-			(uuid "54cfc9a7-a618-4b1f-a2eb-87c85b83aa21")
-		)
-		(pin "RN"
-			(uuid "61165583-5f31-49ea-9362-8380361ebca1")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 520.7 81.28 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "705894e5-5c19-4239-af24-fa024a082aec")
-		(property "Reference" "#PWR87"
-			(at 520.7 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 520.7 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 520.7 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 520.7 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 520.7 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f24b8860-2ed9-4621-b932-b2cfa5cd0d02")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR87")
 					(unit 1)
 				)
 			)
@@ -19483,7 +18124,7 @@
 			(uuid "c08d7353-3000-4f4c-883a-a8a7c72daca4")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR53")
 					(unit 1)
@@ -19547,7 +18188,7 @@
 			(uuid "660479aa-3e53-4a8c-8c96-672d020f5d94")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR55")
 					(unit 1)
@@ -19622,7 +18263,7 @@
 			(uuid "137f6d7a-ad7a-47ad-8121-66df9750c5cc")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R5")
 					(unit 1)
@@ -19686,7 +18327,7 @@
 			(uuid "86589d86-3387-4021-9ac4-1f98fceba2d2")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR58")
 					(unit 1)
@@ -19751,7 +18392,7 @@
 			(uuid "345861e7-4bde-4349-8101-f0654860dd1c")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR63")
 					(unit 1)
@@ -19815,7 +18456,7 @@
 			(uuid "564b4693-2ece-45a4-849e-a300a52074ac")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR20")
 					(unit 1)
@@ -19879,163 +18520,9 @@
 			(uuid "ad602830-756a-4d30-a769-8fbb8c4d34e5")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 553.72 64.77 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "789dfb68-41d7-4369-ab13-3f709f77a5c2")
-		(property "Reference" "C35"
-			(at 551.18 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2.2n"
-			(at 551.18 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "LCSC" "C1531"
-			(at 551.18 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 553.72 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 553.72 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 553.72 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e0e2ccd6-3a84-4152-9eb4-2db466384577")
-		)
-		(pin "2"
-			(uuid "a8d7ac15-5027-48d1-bc2c-dc44fd61532d")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "C35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 568.96 64.77 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7a558b6f-5535-413a-9d0b-ad3ec013561f")
-		(property "Reference" "C34"
-			(at 571.5 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2n"
-			(at 571.5 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C1531"
-			(at 571.5 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 568.96 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 568.96 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 568.96 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "364f1877-45fc-4d98-afe5-be30c22622b0")
-		)
-		(pin "2"
-			(uuid "d6c22da4-20f6-41ae-92e1-afd1d5476d10")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -20110,7 +18597,7 @@
 			(uuid "8ce26f38-e978-4d7d-a5b2-51db65309e8a")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C9")
 					(unit 1)
@@ -20174,7 +18661,7 @@
 			(uuid "da7d9b31-7378-4fc0-a3a4-718d1abc59fe")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR59")
 					(unit 1)
@@ -20251,7 +18738,7 @@
 			(uuid "d2ee86ce-85f6-40d7-8a6d-a6d3d345208f")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C1")
 					(unit 1)
@@ -20328,140 +18815,9 @@
 			(uuid "55c09cdc-dc2b-43ba-a526-051c4897493b")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Audio:PCM5102A")
-		(at 520.7 63.5 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "81680768-ac89-4ca1-898e-67729cb0d2ff")
-		(property "Reference" "U11"
-			(at 525.78 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PCM5100A"
-			(at 525.78 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C131154"
-			(at 525.78 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 520.7 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 520.7 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 520.7 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "22eba218-6b37-4e8e-aac0-d830c2eca73a")
-		)
-		(pin "2"
-			(uuid "1f37c9c1-4cc2-4095-b432-fad167cd857d")
-		)
-		(pin "3"
-			(uuid "15486010-bf76-4da0-a4fa-453b4e2acca0")
-		)
-		(pin "4"
-			(uuid "0e69bc49-de61-4b28-a04a-6f8cc6b9e47a")
-		)
-		(pin "5"
-			(uuid "321685ab-e10e-4bec-8207-f07f4799020c")
-		)
-		(pin "6"
-			(uuid "6be3f181-01ef-48b4-9f78-26caac563d95")
-		)
-		(pin "7"
-			(uuid "84c41dac-520e-4e64-8478-aade649ad439")
-		)
-		(pin "8"
-			(uuid "195c7752-b554-4ff0-b0ee-804e605cacf5")
-		)
-		(pin "9"
-			(uuid "4e387001-7e6d-48f2-8903-f734589ff54f")
-		)
-		(pin "10"
-			(uuid "29b89e05-eb54-459e-8b82-988c364385e8")
-		)
-		(pin "11"
-			(uuid "61f755ce-79c8-4874-9fee-416b9fa115f1")
-		)
-		(pin "12"
-			(uuid "c208b6ab-b5d5-461a-ad1e-0f451741cb57")
-		)
-		(pin "13"
-			(uuid "ef132c5e-7151-4d0e-8c97-7a75ace8ef85")
-		)
-		(pin "14"
-			(uuid "1fa69cec-3431-4d30-a7c6-6743df3bb3b7")
-		)
-		(pin "15"
-			(uuid "f5fe62d6-ade1-4081-9e14-fbb926b24436")
-		)
-		(pin "16"
-			(uuid "ac157fca-8b0f-456c-ad63-150b461b010f")
-		)
-		(pin "17"
-			(uuid "3933d9cb-81cb-4bb3-928e-109f3ee6d5d6")
-		)
-		(pin "18"
-			(uuid "a3ab4328-72fe-490b-aed0-6f78d3396a3f")
-		)
-		(pin "19"
-			(uuid "1898906f-95b5-40c7-9f49-b2dba6383c14")
-		)
-		(pin "20"
-			(uuid "e850d60b-a0d3-418d-bb38-f994758a80ae")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -20536,7 +18892,7 @@
 			(uuid "38797074-6a97-4715-ba13-488a37a33308")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R18")
 					(unit 1)
@@ -20613,86 +18969,9 @@
 			(uuid "e23383d7-abed-4509-a011-fdbb305716ff")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 416.56 48.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8377c70e-c4a9-4c2d-ae56-159296ccbe7b")
-		(property "Reference" "R25"
-			(at 419.1 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 419.1 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C25900"
-			(at 419.1 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 416.56 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 416.56 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 416.56 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "685c3f54-8eea-48de-a6ea-45216767d08d")
-		)
-		(pin "2"
-			(uuid "e33e6b08-986a-4890-9f50-4fde3f230386")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -20779,86 +19058,9 @@
 			(uuid "9a95b525-b5c1-45fb-9478-1e87ceacff10")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 574.04 90.17 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8483ffb9-3b65-48fa-80a5-774bd7eb8f2e")
-		(property "Reference" "R31"
-			(at 571.5 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 571.5 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "LCSC" "C25744"
-			(at 571.5 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 574.04 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 574.04 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 574.04 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6838cb0a-855e-4a4d-b5c3-3fc59b9cfa21")
-		)
-		(pin "2"
-			(uuid "d98aaaf5-669d-45e5-a663-41a2d908fb99")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -20920,7 +19122,7 @@
 			(uuid "033119ad-91bf-4d8b-9e84-8c123debf74b")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR54")
 					(unit 1)
@@ -21006,7 +19208,7 @@
 			(uuid "e8386e7d-cfdc-4f34-8669-008822e9f776")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "J5")
 					(unit 1)
@@ -21083,7 +19285,7 @@
 			(uuid "539a7c09-457e-48ca-8b60-ffbf313f6273")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R23")
 					(unit 1)
@@ -21147,73 +19349,9 @@
 			(uuid "0b8fd83e-e1dd-40be-a731-1ac985de92a3")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 416.56 44.45 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "8719ba7e-4dfc-4593-b68f-55a6ebee7d07")
-		(property "Reference" "#PWR70"
-			(at 416.56 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 416.56 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 416.56 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 416.56 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 416.56 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0fbf9f8d-709a-4e98-a5ba-0b7e5e24ad0a")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR70")
 					(unit 1)
 				)
 			)
@@ -21275,73 +19413,9 @@
 			(uuid "063c2ad4-a8c8-4a7d-a083-1dd53c0d87f6")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 553.72 68.58 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "88087af6-4883-475f-9f33-3ceb5c7be68d")
-		(property "Reference" "#PWR93"
-			(at 553.72 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 553.72 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 553.72 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 553.72 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 553.72 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b99e6678-fa88-47b6-ac7a-57fdc82eda65")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR93")
 					(unit 1)
 				)
 			)
@@ -21403,86 +19477,9 @@
 			(uuid "1a11132f-1a6d-43b2-9d6d-b2dece71c442")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#FLG17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 513.08 41.91 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8905a09c-41b5-458d-9b25-48e20dd51ad8")
-		(property "Reference" "C31"
-			(at 515.62 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 515.62 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C1525"
-			(at 515.62 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 513.08 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 513.08 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 513.08 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "07da76d4-b3c8-4d8c-863b-85be268a078f")
-		)
-		(pin "2"
-			(uuid "94ea3837-94be-429f-a2f4-f9fa962b48e5")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -21557,7 +19554,7 @@
 			(uuid "8ce55694-0ed7-4dfb-8647-187b0d42af7d")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C19")
 					(unit 1)
@@ -21621,7 +19618,7 @@
 			(uuid "e9f2e852-3a87-43fa-8ad0-a25c127d4093")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR66")
 					(unit 1)
@@ -21698,7 +19695,7 @@
 			(uuid "b2a4fd15-0a3c-4929-8ca9-a0592269ce55")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R21")
 					(unit 1)
@@ -21892,7 +19889,7 @@
 			(uuid "05c907f3-46fd-4cf0-92f9-6caf1c64c15f")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "U6")
 					(unit 1)
@@ -21970,7 +19967,7 @@
 			(uuid "6a7b38ba-9506-4419-b05d-5dd46b381748")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "Q3")
 					(unit 1)
@@ -22047,7 +20044,7 @@
 			(uuid "ef8db5c4-e496-4387-af9d-e01ea0bbddee")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C12")
 					(unit 1)
@@ -22124,7 +20121,7 @@
 			(uuid "e42d2742-6a8c-44ff-87a0-f28135be4931")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C4")
 					(unit 1)
@@ -22188,7 +20185,7 @@
 			(uuid "121aafe4-c50b-425e-9b29-c3dd00083370")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#FLG23")
 					(unit 1)
@@ -22277,7 +20274,7 @@
 			(uuid "e9e1037f-8a3b-4f98-83f8-bac18e886394")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "U3")
 					(unit 1)
@@ -22352,7 +20349,7 @@
 			(uuid "bf0e44d6-4ef9-4061-96ea-62733f0bdccb")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R10")
 					(unit 1)
@@ -22416,7 +20413,7 @@
 			(uuid "a96a06e5-651a-4f87-a02f-fff4f4f6056c")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR62")
 					(unit 1)
@@ -22480,151 +20477,9 @@
 			(uuid "49681361-246b-49f6-a14b-fc85b3c56f09")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 469.9 64.77 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "9a69655b-7338-4ef4-8715-f9c0d1cf2d72")
-		(property "Reference" "R53"
-			(at 472.44 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 472.44 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C25905"
-			(at 472.44 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 469.9 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 469.9 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 469.9 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "503c023b-9ec6-4a84-ae16-b4b36bd12bc4")
-		)
-		(pin "2"
-			(uuid "04f35549-75fe-436a-bbc2-b301387fd2aa")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "R53")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 426.72 44.45 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "9a8d0e18-163f-43bc-a850-bc608740b24f")
-		(property "Reference" "#PWR69"
-			(at 426.72 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 426.72 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 426.72 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 426.72 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 426.72 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ac8afcb7-c9be-47c4-a367-44eb1069b83c")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR69")
 					(unit 1)
 				)
 			)
@@ -22699,73 +20554,9 @@
 			(uuid "04e69413-53b5-445e-b8e4-ab1326761f7c")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 505.46 76.2 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "a2ac9f18-cfad-4a76-a2a1-beae894b6e07")
-		(property "Reference" "#PWR90"
-			(at 505.46 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 505.46 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 505.46 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 505.46 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 505.46 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "78e52930-2567-48b6-b1d1-20c501410f0c")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR90")
 					(unit 1)
 				)
 			)
@@ -22838,7 +20629,7 @@
 			(uuid "18e4182e-ab70-4ec3-bb47-bc0561a2ce3b")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "D2")
 					(unit 1)
@@ -22913,7 +20704,7 @@
 			(uuid "c499a1d9-3b7c-45d9-8c15-4c4124e1fcd0")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "SW2")
 					(unit 1)
@@ -22988,7 +20779,7 @@
 			(uuid "188f12a4-8cb0-4646-9df3-aba7d0696855")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "L1")
 					(unit 1)
@@ -23052,7 +20843,7 @@
 			(uuid "b44821a2-6faf-43b6-9a57-e1f4cb3f1982")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR11")
 					(unit 1)
@@ -23116,7 +20907,7 @@
 			(uuid "b01ad5ab-2e92-43fe-b5b2-2295195f8b08")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR12")
 					(unit 1)
@@ -23180,7 +20971,7 @@
 			(uuid "6580682a-23e7-4cfc-b83e-1512f4672ce2")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR46")
 					(unit 1)
@@ -23255,7 +21046,7 @@
 			(uuid "a56ea0f8-af7f-4e9e-a846-ea0baa6399dc")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R15")
 					(unit 1)
@@ -23332,7 +21123,7 @@
 			(uuid "4159d51d-2009-4ccf-a341-3ae9b6cffe32")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R3")
 					(unit 1)
@@ -23396,7 +21187,7 @@
 			(uuid "85300723-2aff-4d35-aa19-880b09b1939f")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR61")
 					(unit 1)
@@ -23485,86 +21276,9 @@
 			(uuid "43dbd4c6-af2c-43a7-b3f8-e5e84def8af1")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 502.92 41.91 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b2afa05c-906d-420d-ba51-e978b3184611")
-		(property "Reference" "C32"
-			(at 505.46 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 505.46 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C1525"
-			(at 505.46 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 502.92 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 502.92 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 502.92 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eeb02857-d85a-4f7e-a445-d68ddb1e585d")
-		)
-		(pin "2"
-			(uuid "7c13ae33-2b5d-4021-b52d-44394049b6fa")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -23637,7 +21351,7 @@
 			(uuid "dd6eefd8-61c9-4c01-b7be-c3dea341f25d")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "D1")
 					(unit 1)
@@ -23701,73 +21415,9 @@
 			(uuid "6dd1d52f-0681-4182-8c6d-ff93e033c6b1")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 513.08 45.72 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "b8e85fc7-a620-4b81-8027-a809977d1429")
-		(property "Reference" "#PWR84"
-			(at 513.08 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 513.08 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 513.08 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 513.08 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 513.08 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9c94d100-f315-4950-ac9f-f0b932873f6d")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR84")
 					(unit 1)
 				)
 			)
@@ -23829,7 +21479,7 @@
 			(uuid "d65b2fb0-269b-4714-ac15-3d9321d176e6")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR47")
 					(unit 1)
@@ -23906,7 +21556,7 @@
 			(uuid "bafc98ac-9fe0-4c79-b9f6-1109e3917807")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C10")
 					(unit 1)
@@ -23970,7 +21620,7 @@
 			(uuid "d1b8907e-f83d-4451-83b2-949156cb4315")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR34")
 					(unit 1)
@@ -24047,7 +21697,7 @@
 			(uuid "7ec8e927-3fa3-473c-8ecc-f8dbe0305c7b")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R9")
 					(unit 1)
@@ -24111,86 +21761,9 @@
 			(uuid "b2bc7671-87e3-4649-8fa4-5cea72324be1")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR60")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 538.48 80.01 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c8df455c-03df-4598-89a1-80a5e65c3049")
-		(property "Reference" "C30"
-			(at 535.94 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2.2u"
-			(at 535.94 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "LCSC" "C12530"
-			(at 535.94 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 538.48 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 538.48 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 538.48 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a29cb52d-2e8c-4380-b5ae-9639af0a0100")
-		)
-		(pin "2"
-			(uuid "5e0ccdd8-6d6c-4cde-8067-0c12819e09f7")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -24252,7 +21825,7 @@
 			(uuid "66dbd888-c4a8-4e43-bec9-f2b05d46d601")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#FLG19")
 					(unit 1)
@@ -24316,73 +21889,9 @@
 			(uuid "43dc32ab-d72f-4501-8fa2-4ddf2ce56382")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR57")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 551.18 88.9 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "cca78280-ee0e-4b0f-ab34-3405adf46fb5")
-		(property "Reference" "#PWR95"
-			(at 551.18 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 551.18 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 551.18 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 551.18 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 551.18 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "47afd802-9c38-415b-9fd1-2b8bf229ea3b")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR95")
 					(unit 1)
 				)
 			)
@@ -24457,73 +21966,9 @@
 			(uuid "acc7bf33-3190-4998-8c36-7fd4e25de422")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 492.76 45.72 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "cf09f14e-0551-4a34-bf18-4c3fceb57b8b")
-		(property "Reference" "#PWR86"
-			(at 492.76 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 492.76 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 492.76 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 492.76 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 492.76 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7c3ecc97-639b-4862-8450-1187f5e87693")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR86")
 					(unit 1)
 				)
 			)
@@ -24585,7 +22030,7 @@
 			(uuid "549c5ac8-de72-47ef-8b30-c647a4e83021")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR15")
 					(unit 1)
@@ -24649,7 +22094,7 @@
 			(uuid "34c82311-48ed-4b63-a01f-6330b9661182")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR43")
 					(unit 1)
@@ -24726,7 +22171,7 @@
 			(uuid "e7e5a8d0-15c6-4042-8a60-8d17e7f7a3ed")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C8")
 					(unit 1)
@@ -24803,7 +22248,7 @@
 			(uuid "8e8b5c69-f870-4805-bb9e-a527a9b5832c")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C3")
 					(unit 1)
@@ -24880,7 +22325,7 @@
 			(uuid "baaa53ff-2d13-4108-9789-a31156d8c4a0")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C21")
 					(unit 1)
@@ -24944,7 +22389,7 @@
 			(uuid "573acc6d-e571-46e2-bb0b-d28b88c15089")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR67")
 					(unit 1)
@@ -25008,73 +22453,9 @@
 			(uuid "f464a428-4c75-40d3-8175-fbda7d79b9ee")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR45")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 480.06 66.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "ddf4b6d1-2e25-4d01-8016-b274d0845835")
-		(property "Reference" "#PWR75"
-			(at 480.06 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 480.06 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 480.06 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 480.06 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 480.06 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f5798e89-5d51-461b-8ef4-8358306e848d")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR75")
 					(unit 1)
 				)
 			)
@@ -25158,7 +22539,7 @@
 			(uuid "44fbb353-4956-4cbb-a55a-8f2f1e548af3")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "U4")
 					(unit 1)
@@ -25222,7 +22603,7 @@
 			(uuid "d97ba8e4-531b-42d6-aa13-84abb87aa16b")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR13")
 					(unit 1)
@@ -25299,7 +22680,7 @@
 			(uuid "5cb45eaa-3904-4d6c-b331-6914f398890e")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R12")
 					(unit 1)
@@ -25363,7 +22744,7 @@
 			(uuid "35ffd0c5-0894-4f94-8a16-66fc9799c4aa")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR30")
 					(unit 1)
@@ -25452,7 +22833,7 @@
 			(uuid "a49d4051-d2a6-4a63-ae50-9ae6a1783198")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "U5")
 					(unit 1)
@@ -25529,73 +22910,9 @@
 			(uuid "35ff3958-dc82-46c6-99df-14814df2f6cf")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 502.92 45.72 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "e9a6629c-41dd-4436-bfe6-668a363d0b42")
-		(property "Reference" "#PWR85"
-			(at 502.92 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 502.92 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 502.92 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 502.92 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 502.92 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d79c0b8e-4ab0-4a1a-a5b7-c02ad1a6a928")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR85")
 					(unit 1)
 				)
 			)
@@ -25657,7 +22974,7 @@
 			(uuid "1668b6df-1df0-413f-8d3a-010f4969e722")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR65")
 					(unit 1)
@@ -25721,7 +23038,7 @@
 			(uuid "92df5b58-0a4a-44e7-a02c-611c1a720466")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR29")
 					(unit 1)
@@ -25785,73 +23102,9 @@
 			(uuid "8b6e5a1b-d8fc-4211-a685-3f37dd5ee7a3")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 538.48 83.82 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "ec3f1bac-916a-49d9-96ab-c9d3d4c80e1a")
-		(property "Reference" "#PWR92"
-			(at 538.48 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 538.48 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 538.48 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 538.48 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 538.48 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fa116895-0526-4e73-966b-188eedfc4f98")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "#PWR92")
 					(unit 1)
 				)
 			)
@@ -25913,7 +23166,7 @@
 			(uuid "c5f8f677-31c7-4938-83df-693b15261c3b")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#FLG18")
 					(unit 1)
@@ -25990,86 +23243,9 @@
 			(uuid "9f1de86b-0b98-413c-91b0-ba5b4d5ce57b")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "C17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 426.72 48.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "efc34dc5-30cc-41ed-8426-15643474aa24")
-		(property "Reference" "R24"
-			(at 429.26 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 429.26 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C25900"
-			(at 429.26 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 426.72 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 426.72 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 426.72 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e2279f3a-1a82-450a-a2c3-3cfc019d5766")
-		)
-		(pin "2"
-			(uuid "5f2e2be5-88a8-4289-b20f-ad89850af4d6")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -26131,7 +23307,7 @@
 			(uuid "d3434471-6519-47ed-bf0e-f4e704c27907")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#FLG35")
 					(unit 1)
@@ -26208,86 +23384,9 @@
 			(uuid "c01028a5-7720-4506-b9ac-d2ff497dc7e9")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "R20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 546.1 77.47 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "fbb6ad83-bd05-44d1-9100-9821c6c24fea")
-		(property "Reference" "C29"
-			(at 548.64 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2u"
-			(at 548.64 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C12530"
-			(at 548.64 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 546.1 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 546.1 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 546.1 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5a6bd59c-55c9-4d9f-86a4-7a27e7619d6d")
-		)
-		(pin "2"
-			(uuid "87abc75d-19c3-4767-81c4-6ba867fa571e")
-		)
-		(instances
-			(project "spotify_cat"
-				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
-					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -26362,7 +23461,7 @@
 			(uuid "3aeb39c4-6409-432b-ac64-fd970b09f040")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "J2")
 					(unit 1)
@@ -26426,7 +23525,7 @@
 			(uuid "41e5f1c1-aa38-43ef-96b8-253870086508")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR31")
 					(unit 1)
@@ -26490,7 +23589,7 @@
 			(uuid "ad803d8b-9d56-4789-be21-41e50625c512")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(reference "#PWR04")
 					(unit 1)
@@ -26553,26 +23652,22 @@
 			)
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
 					(page "2")
 				)
 			)
 		)
 	)
-	(symbol (lib_id "cat:SKRHABE010") (at 50.8 218.44 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c6fbc232-6d7c-432a-8aa7-da1270c54e3e")(property "Reference" "SW9" (at 50.8 204.47 0) (effects (font (size 1.27 1.27))))(property "Value" "SKRHABE010 joystick" (at 50.8 207.01 0) (effects (font (size 1.27 1.27))))(property "LCSC" "C139794" (at 50.8 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Footprint" "cat:SW_Alps_SKRHABE010" (at 50.8 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "5-way navigation switch" (at 50.8 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "634aeb0a-04a4-4a95-aa69-e27e7eed311b"))(pin "2" (uuid "8bba7f67-832b-4ba2-b54e-4302924fbb2f"))(pin "3" (uuid "7422cda9-2e8a-447b-8ac3-db45f04e53de"))(pin "4" (uuid "9f29e416-c3fd-4620-8399-b2bb06cdf24d"))(pin "5" (uuid "bafb28cf-bff6-4c67-814b-9d0b6e27f97c"))(pin "6" (uuid "ce6febce-7a74-49d1-84bd-295f89442e2f"))(pin "7" (uuid "05aaddf4-2ea4-4270-b0e6-3a4ac4132caa"))(pin "8" (uuid "0d13b1c7-5cd9-406e-8ae5-44e08942d066"))(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "SW9") (unit 1)))))
-(label "KEY_UP" (at 40.64 215.9 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "86abb78a-3f5b-4ed1-a3af-6f4c76f85454"))
-(label "KEY_PLAY" (at 40.64 218.44 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bdc2d9b8-e7cc-4808-8778-9c2dc1d0d49d"))
-(label "KEY_DOWN" (at 40.64 220.98 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "df4553ae-5996-4ff2-a966-d7093122189a"))
-(label "KEY_LEFT" (at 60.96 215.9 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "47ddb3fc-aaa6-4f3f-b2b9-b3563ec00597"))
-(label "KEY_RIGHT" (at 60.96 220.98 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "317677e2-b637-4bdf-9ba5-ebcfb2d2a402"))
-(symbol (lib_id "power:GND") (at 55.88 210.82 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "969ec550-2120-4e94-860f-5d05091c83fa")(property "Reference" "#PWR095003" (at 60.96 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 60.5 209.2 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 60.96 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 60.96 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 60.96 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "1b7b9728-6e38-45b9-8a3e-85900fb8041e"))(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR095003") (unit 1)))))
-(symbol (lib_id "power:GND") (at 50.8 226.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8f4b0d9c-2298-4bab-8f59-d8eeaf7e9023")(property "Reference" "#PWR095000" (at 50.8 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 50.8 229.06 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 50.8 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 50.8 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "07fd41de-ef34-4380-8743-b5b81ab93ad8"))(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR095000") (unit 1)))))
-(wire (pts (xy 50.8 210.82) (xy 55.88 210.82)) (stroke (width 0) (type default)) (uuid "777f62eb-3f0f-48d6-ae14-44ffce777daf"))
-(wire (pts (xy 55.88 210.82) (xy 55.88 218.44)) (stroke (width 0) (type default)) (uuid "3dd1b578-af7a-4c5e-b73d-2b2d57235892"))
-(wire (pts (xy 55.88 218.44) (xy 60.96 218.44)) (stroke (width 0) (type default)) (uuid "ea6ff63c-2606-43eb-a4be-9cf2d9427252"))
-(junction (at 55.88 218.44) (diameter 0) (color 0 0 0 0) (uuid "0152bd16-395b-45e7-a897-91c7d55cd86b"))
-(sheet_instances
+	(symbol (lib_id "cat:SKRHABE010") (at 50.8 218.44 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c6fbc232-6d7c-432a-8aa7-da1270c54e3e")(property "Reference" "SW9" (at 53.34 208.28 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "SKRHABE010 joystick" (at 53.34 210.82 0) (effects (font (size 1.27 1.27)) (justify left)))(property "LCSC" "C139794" (at 50.8 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Footprint" "cat:SW_Alps_SKRHABE010" (at 50.8 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "5-way navigation switch" (at 50.8 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "634aeb0a-04a4-4a95-aa69-e27e7eed311b"))(pin "2" (uuid "8bba7f67-832b-4ba2-b54e-4302924fbb2f"))(pin "3" (uuid "7422cda9-2e8a-447b-8ac3-db45f04e53de"))(pin "4" (uuid "9f29e416-c3fd-4620-8399-b2bb06cdf24d"))(pin "5" (uuid "bafb28cf-bff6-4c67-814b-9d0b6e27f97c"))(pin "6" (uuid "ce6febce-7a74-49d1-84bd-295f89442e2f"))(pin "7" (uuid "05aaddf4-2ea4-4270-b0e6-3a4ac4132caa"))(pin "8" (uuid "0d13b1c7-5cd9-406e-8ae5-44e08942d066"))(instances (project "catloaf" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "SW9") (unit 1)))))
+	(label "KEY_UP" (at 40.64 215.9 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "86abb78a-3f5b-4ed1-a3af-6f4c76f85454"))
+	(label "KEY_PLAY" (at 40.64 218.44 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bdc2d9b8-e7cc-4808-8778-9c2dc1d0d49d"))
+	(label "KEY_DOWN" (at 40.64 220.98 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "df4553ae-5996-4ff2-a966-d7093122189a"))
+	(label "KEY_LEFT" (at 60.96 215.9 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "47ddb3fc-aaa6-4f3f-b2b9-b3563ec00597"))
+	(label "KEY_RIGHT" (at 60.96 220.98 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "317677e2-b637-4bdf-9ba5-ebcfb2d2a402"))
+	(symbol (lib_id "power:GND") (at 50.8 210.82 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "969ec550-2120-4e94-860f-5d05091c83fa")(property "Reference" "#PWR095003" (at 55.88 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 46.99 209.55 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 55.88 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 55.88 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 55.88 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "1b7b9728-6e38-45b9-8a3e-85900fb8041e"))(instances (project "catloaf" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR095003") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 50.8 226.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8f4b0d9c-2298-4bab-8f59-d8eeaf7e9023")(property "Reference" "#PWR095000" (at 50.8 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 50.8 229.87 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 50.8 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 50.8 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "07fd41de-ef34-4380-8743-b5b81ab93ad8"))(instances (project "catloaf" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR095000") (unit 1)))))
+	(sheet_instances
 		(path "/"
 			(page "1")
 		)
@@ -26637,5 +23732,4282 @@
 			(type none)
 		)
 		(uuid 1dc172ac-d87f-48f5-8e28-d3ad2ba2efa9)
+	)
+	(text "HP_DET reads high when a plug is in\n(TN opens and R30 pulls it up)"
+		(exclude_from_sim no)
+		(at 514.35 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5269d891-e2dc-45d0-9f66-c3f916850cc3")
+	)
+	(text "3.5 mm DAC (PCM5100A, shares the I2S bus)"
+		(exclude_from_sim no)
+		(at 439.42 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9fbd5df-69a8-4734-a157-99baa403aaa8")
+	)
+	(junction
+		(at 431.8 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f4465a6-76aa-4bff-9936-95cd53b93e12")
+	)
+	(junction
+		(at 434.34 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "339c6be4-44ce-4db3-88fb-5a02bb18cd3a")
+	)
+	(junction
+		(at 487.68 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6227402e-348b-4075-895d-edc27f648929")
+	)
+	(junction
+		(at 492.76 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "651f314b-d91d-4797-a2c1-5581b1d2d3b8")
+	)
+	(junction
+		(at 441.96 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9de69d09-727c-4425-9f1d-e6f3683bda37")
+	)
+	(junction
+		(at 505.46 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2b41198-9d56-47be-832b-d774c3525901")
+	)
+	(junction
+		(at 449.58 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f6c22109-0026-489e-82f0-269e623e022b")
+	)
+	(junction
+		(at 434.34 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe78fe29-2f42-436d-9146-546020e4837d")
+	)
+	(no_connect
+		(at 492.76 116.84)
+		(uuid "b3339f4b-96e1-49ea-925a-450ab968f2bb")
+	)
+	(wire
+		(pts
+			(xy 505.46 119.38) (xy 505.46 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b6f2a51-3c1e-4d7a-9a51-5e2f1c7d8a90")
+	)
+	(wire
+		(pts
+			(xy 447.04 48.26) (xy 449.58 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17cec33a-2362-46c7-839f-9d614b64d6ba")
+	)
+	(wire
+		(pts
+			(xy 40.64 331.47) (xy 40.64 335.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cfad201-b4df-4521-b84f-c7bd5ae000db")
+	)
+	(wire
+		(pts
+			(xy 434.34 66.04) (xy 434.34 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24834ea6-70c1-4d5a-8210-3771bb4cb1b3")
+	)
+	(wire
+		(pts
+			(xy 436.88 66.04) (xy 434.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ec07c04-07f2-45bb-a008-f0b4ccaaf982")
+	)
+	(wire
+		(pts
+			(xy 462.28 55.88) (xy 466.09 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fd2bd1a-0877-4b44-a5c5-664a5d2f443a")
+	)
+	(wire
+		(pts
+			(xy 434.34 63.5) (xy 434.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fe56b82-546a-4e31-940d-63a0d9f7de7e")
+	)
+	(wire
+		(pts
+			(xy 487.68 55.88) (xy 487.68 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38eea9a1-fad6-49b2-981d-5904c98b9361")
+	)
+	(wire
+		(pts
+			(xy 462.28 68.58) (xy 467.36 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a4ce87b-272b-4711-9c13-48c6f23bfd87")
+	)
+	(wire
+		(pts
+			(xy 447.04 81.28) (xy 449.58 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4656a2c9-9244-491d-9a6e-4b472504003d")
+	)
+	(wire
+		(pts
+			(xy 449.58 48.26) (xy 452.12 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "467ee250-4ca2-4d1a-b992-5ba6c4f42cd5")
+	)
+	(wire
+		(pts
+			(xy 497.84 116.84) (xy 497.84 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4be1a5a9-65ea-4ef0-97ce-ae97d05ee54d")
+	)
+	(wire
+		(pts
+			(xy 449.58 38.1) (xy 441.96 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eda0f87-02aa-40e0-8239-e8ab81efc1ed")
+	)
+	(wire
+		(pts
+			(xy 436.88 71.12) (xy 421.64 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cb21ea7-c9dc-4fce-b675-2735a740b7ee")
+	)
+	(wire
+		(pts
+			(xy 449.58 81.28) (xy 452.12 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7843dc45-e2e6-444b-baf8-a2badf83e546")
+	)
+	(wire
+		(pts
+			(xy 434.34 73.66) (xy 434.34 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "786acedf-d6a1-4ba9-ad7a-8691e8695d6c")
+	)
+	(wire
+		(pts
+			(xy 30.48 331.47) (xy 30.48 337.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79e2dddd-1c3d-451a-9ec3-6be8acac4d2e")
+	)
+	(wire
+		(pts
+			(xy 30.48 337.82) (xy 40.64 337.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ed53250-b43f-40a9-bf6c-33ac4696fb57")
+	)
+	(wire
+		(pts
+			(xy 434.34 60.96) (xy 434.34 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82becee6-0496-4545-ab7e-52ba7679b254")
+	)
+	(wire
+		(pts
+			(xy 436.88 73.66) (xy 434.34 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "869ca480-ddd5-40ae-83c6-2c3168d154de")
+	)
+	(wire
+		(pts
+			(xy 441.96 38.1) (xy 431.8 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "884ed5c5-d350-4c1f-9703-3b0e93e82075")
+	)
+	(wire
+		(pts
+			(xy 434.34 63.5) (xy 426.72 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89e3f005-f743-4493-a5c9-426f76dd71ce")
+	)
+	(wire
+		(pts
+			(xy 431.8 38.1) (xy 421.64 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b1912d8-7da4-4337-a824-1756db38a8c4")
+	)
+	(wire
+		(pts
+			(xy 492.76 53.34) (xy 492.76 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cf249d4-9f34-4da9-9679-f9422cd48277")
+	)
+	(wire
+		(pts
+			(xy 462.28 73.66) (xy 474.98 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac8deffe-dc91-46f5-b20e-7ae18da05415")
+	)
+	(wire
+		(pts
+			(xy 449.58 48.26) (xy 449.58 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c495405a-7fdf-4c80-8feb-372c5698ebfb")
+	)
+	(wire
+		(pts
+			(xy 487.68 114.3) (xy 482.6 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cabb1b33-1f6c-4c87-9b22-da3b1a3d013e")
+	)
+	(wire
+		(pts
+			(xy 462.28 76.2) (xy 467.36 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce18edb3-98cc-4359-96ae-865f267e1dfb")
+	)
+	(wire
+		(pts
+			(xy 473.71 55.88) (xy 487.68 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2a02171-991c-4a9e-bbeb-3e7be2a59ac9")
+	)
+	(wire
+		(pts
+			(xy 487.68 60.96) (xy 482.6 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d341cf79-5758-4f0d-b981-eb7fd8c228e4")
+	)
+	(wire
+		(pts
+			(xy 462.28 60.96) (xy 467.36 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d650810f-7c05-4d75-a088-7bdf784afd72")
+	)
+	(wire
+		(pts
+			(xy 481.33 53.34) (xy 492.76 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d70eed3b-13e1-4c2a-9259-9cd6fc472772")
+	)
+	(wire
+		(pts
+			(xy 497.84 111.76) (xy 505.46 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df44ec4e-74f0-4fb6-b392-30d8b902f76d")
+	)
+	(wire
+		(pts
+			(xy 487.68 116.84) (xy 487.68 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e10bca54-e741-4ff5-a025-100e5a0c8fe3")
+	)
+	(wire
+		(pts
+			(xy 436.88 68.58) (xy 434.34 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1693e70-2ede-499a-8ece-0ba91e5c6966")
+	)
+	(wire
+		(pts
+			(xy 462.28 53.34) (xy 473.71 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8be87bf-98d7-421b-ae21-9c2dfbb4ec1b")
+	)
+	(wire
+		(pts
+			(xy 436.88 60.96) (xy 434.34 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e97c4af2-b864-40aa-b353-d63737bd1e2e")
+	)
+	(wire
+		(pts
+			(xy 492.76 60.96) (xy 497.84 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fced73a0-0d18-4afa-b01d-2e7bd7cb6f57")
+	)
+	(label "I2C_SDA"
+		(at 40.64 335.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "08c27b23-db3a-4951-a704-4f28bafef328")
+	)
+	(label "I2S_LRC"
+		(at 436.88 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "16ed4523-cd45-40b3-b306-c099a2c450a6")
+	)
+	(label "I2S_DIN"
+		(at 436.88 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1a46b0dd-eeae-4625-9f28-3160f2ece80b")
+	)
+	(label "I2C_SCL"
+		(at 40.64 337.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "251adb5b-fc73-434a-b10a-5a7d03750aac")
+	)
+	(label "I2S_BCLK"
+		(at 436.88 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ae8b8785-7b51-498c-a9ef-e8795adc4e98")
+	)
+	(label "HP_DET"
+		(at 505.46 127 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ea62b90f-af37-41bd-adc0-6874406627c1")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 426.72 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "062ac509-f4d2-4d5a-8051-2c699278c787")
+		(property "Reference" "#PWR88"
+			(at 426.72 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 426.72 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 426.72 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 426.72 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 426.72 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ccbae481-4b07-4b18-b8ab-18e1c0421620")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 474.98 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "06dcb000-6c66-4d9d-ba99-aad1e454b9f7")
+		(property "Reference" "#PWR91"
+			(at 474.98 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 474.98 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 474.98 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 474.98 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 474.98 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "760dd515-3c33-4222-8064-85e1e2add996")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 421.64 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "18d0ccf5-0b09-4dbe-a5db-5ce4ae2f667b")
+		(property "Reference" "R27"
+			(at 419.1 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 419.1 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 419.1 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 421.64 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 421.64 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 421.64 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0d096055-280c-412a-918c-b726b8e24e51")
+		)
+		(pin "2"
+			(uuid "89edcc49-570a-4a89-a8b4-cf26fc144822")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 467.36 64.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2a192893-8f6f-4d9a-8e62-f9223582c44e")
+		(property "Reference" "C28"
+			(at 469.9 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2u"
+			(at 469.9 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C12530"
+			(at 469.9 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 467.36 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 467.36 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 467.36 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "201d4900-48f3-4f92-b77d-1a76a8a865eb")
+		)
+		(pin "2"
+			(uuid "92b8008e-8565-47c8-8bc6-96ae30a2e5cb")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 477.52 53.34 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2ec53c23-0dbb-42de-8e47-66ab536ac7d1")
+		(property "Reference" "R28"
+			(at 477.52 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 477.52 50.8 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25117"
+			(at 477.52 50.8 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 477.52 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 477.52 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 477.52 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5bea2aba-fc72-4b44-94c7-746ca891368a")
+		)
+		(pin "2"
+			(uuid "44d7389b-fd78-4a9d-b2cb-9c37e7e6df20")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 505.46 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3d2d0e3d-584a-42ac-ad24-233606a1915a")
+		(property "Reference" "R30"
+			(at 502.92 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k"
+			(at 502.92 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 502.92 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 505.46 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 505.46 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 505.46 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94563b51-838c-42a3-89fd-0601a4abc9d5")
+		)
+		(pin "2"
+			(uuid "44975093-182a-4ce4-9165-c5d3b034b2ed")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 497.84 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3e23dfde-08f0-4a09-8677-d3c16e942745")
+		(property "Reference" "#PWR94"
+			(at 497.84 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 497.84 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 497.84 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 497.84 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 497.84 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f08be25a-535b-4cad-b5c7-febcf08f16fb")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR94")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 421.64 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "46b23640-35ec-4350-bbdf-1a781dfa8281")
+		(property "Reference" "C33"
+			(at 424.18 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 424.18 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 424.18 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 421.64 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 421.64 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 421.64 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f6700ed-d6b5-496a-8ed8-9e31730ea250")
+		)
+		(pin "2"
+			(uuid "053a80da-cd08-4a31-8486-dd94737a7965")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 505.46 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "4cde4018-33f1-48b3-8767-9ddb90c1baae")
+		(property "Reference" "#PWR96"
+			(at 505.46 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 505.46 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 505.46 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 505.46 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 505.46 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18b47540-1548-4642-ad04-ca380a0167d2")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR96")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 449.58 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "5dfd1e56-b543-4e7b-850f-a8756d191781")
+		(property "Reference" "#PWR83"
+			(at 449.58 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 449.58 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 449.58 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 449.58 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 449.58 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7189de9c-3695-402f-b8ce-2e841c478d27")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR83")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 421.64 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "63b5e7e2-1d8f-4819-8ad7-d31c616d674e")
+		(property "Reference" "#PWR89"
+			(at 421.64 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 421.64 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 421.64 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 421.64 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 421.64 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c4c7d65-1873-4322-8e9d-813725f5e21b")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR89")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 469.9 55.88 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "655690c3-0c04-4539-b7b4-43f096591e24")
+		(property "Reference" "R29"
+			(at 469.9 58.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 469.9 60.96 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25117"
+			(at 469.9 60.96 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 477.52 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 477.52 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 469.9 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea930396-71a6-4a5b-b4b8-3eecc1977083")
+		)
+		(pin "2"
+			(uuid "053f9a6c-9807-42c8-9d32-4c63c74db4ac")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack3_SwitchTR")
+		(at 490.22 121.92 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6d36f292-15f1-4cfa-a7a3-6e0759e46057")
+		(property "Reference" "J6"
+			(at 490.22 132.08 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.5mm jack"
+			(at 490.22 134.62 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3525N_Horizontal"
+			(at 490.22 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "S"
+			(uuid "f28774e3-7a68-4652-b552-af9e23e87899")
+		)
+		(pin "T"
+			(uuid "0afb7d05-070e-42b8-b40b-13fe8c68ae75")
+		)
+		(pin "TN"
+			(uuid "5bd55050-1702-44fd-944e-49f58590ab25")
+		)
+		(pin "R"
+			(uuid "54cfc9a7-a618-4b1f-a2eb-87c85b83aa21")
+		)
+		(pin "RN"
+			(uuid "61165583-5f31-49ea-9362-8380361ebca1")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 449.58 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "705894e5-5c19-4239-af24-fa024a082aec")
+		(property "Reference" "#PWR87"
+			(at 449.58 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 449.58 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 449.58 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 449.58 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 449.58 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f24b8860-2ed9-4621-b932-b2cfa5cd0d02")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR87")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 482.6 64.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "789dfb68-41d7-4369-ab13-3f709f77a5c2")
+		(property "Reference" "C35"
+			(at 480.06 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2n"
+			(at 480.06 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "LCSC" "C1531"
+			(at 480.06 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 482.6 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 482.6 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 482.6 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0e2ccd6-3a84-4152-9eb4-2db466384577")
+		)
+		(pin "2"
+			(uuid "a8d7ac15-5027-48d1-bc2c-dc44fd61532d")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 497.84 64.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7a558b6f-5535-413a-9d0b-ad3ec013561f")
+		(property "Reference" "C34"
+			(at 500.38 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2n"
+			(at 500.38 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C1531"
+			(at 500.38 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 497.84 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 497.84 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 497.84 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "364f1877-45fc-4d98-afe5-be30c22622b0")
+		)
+		(pin "2"
+			(uuid "d6c22da4-20f6-41ae-92e1-afd1d5476d10")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Audio:PCM5102A")
+		(at 449.58 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "81680768-ac89-4ca1-898e-67729cb0d2ff")
+		(property "Reference" "U11"
+			(at 454.66 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PCM5100A"
+			(at 454.66 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C131154"
+			(at 454.66 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+			(at 449.58 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 449.58 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 449.58 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22eba218-6b37-4e8e-aac0-d830c2eca73a")
+		)
+		(pin "2"
+			(uuid "1f37c9c1-4cc2-4095-b432-fad167cd857d")
+		)
+		(pin "3"
+			(uuid "15486010-bf76-4da0-a4fa-453b4e2acca0")
+		)
+		(pin "4"
+			(uuid "0e69bc49-de61-4b28-a04a-6f8cc6b9e47a")
+		)
+		(pin "5"
+			(uuid "321685ab-e10e-4bec-8207-f07f4799020c")
+		)
+		(pin "6"
+			(uuid "6be3f181-01ef-48b4-9f78-26caac563d95")
+		)
+		(pin "7"
+			(uuid "84c41dac-520e-4e64-8478-aade649ad439")
+		)
+		(pin "8"
+			(uuid "195c7752-b554-4ff0-b0ee-804e605cacf5")
+		)
+		(pin "9"
+			(uuid "4e387001-7e6d-48f2-8903-f734589ff54f")
+		)
+		(pin "10"
+			(uuid "29b89e05-eb54-459e-8b82-988c364385e8")
+		)
+		(pin "11"
+			(uuid "61f755ce-79c8-4874-9fee-416b9fa115f1")
+		)
+		(pin "12"
+			(uuid "c208b6ab-b5d5-461a-ad1e-0f451741cb57")
+		)
+		(pin "13"
+			(uuid "ef132c5e-7151-4d0e-8c97-7a75ace8ef85")
+		)
+		(pin "14"
+			(uuid "1fa69cec-3431-4d30-a7c6-6743df3bb3b7")
+		)
+		(pin "15"
+			(uuid "f5fe62d6-ade1-4081-9e14-fbb926b24436")
+		)
+		(pin "16"
+			(uuid "ac157fca-8b0f-456c-ad63-150b461b010f")
+		)
+		(pin "17"
+			(uuid "3933d9cb-81cb-4bb3-928e-109f3ee6d5d6")
+		)
+		(pin "18"
+			(uuid "a3ab4328-72fe-490b-aed0-6f78d3396a3f")
+		)
+		(pin "19"
+			(uuid "1898906f-95b5-40c7-9f49-b2dba6383c14")
+		)
+		(pin "20"
+			(uuid "e850d60b-a0d3-418d-bb38-f994758a80ae")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 30.48 327.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8377c70e-c4a9-4c2d-ae56-159296ccbe7b")
+		(property "Reference" "R25"
+			(at 33.02 326.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 33.02 328.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 33.02 328.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 30.48 327.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 327.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 327.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "685c3f54-8eea-48de-a6ea-45216767d08d")
+		)
+		(pin "2"
+			(uuid "e33e6b08-986a-4890-9f50-4fde3f230386")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 505.46 115.57 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8483ffb9-3b65-48fa-80a5-774bd7eb8f2e")
+		(property "Reference" "R31"
+			(at 502.92 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 502.92 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 502.92 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 505.46 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 505.46 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 505.46 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6838cb0a-855e-4a4d-b5c3-3fc59b9cfa21")
+		)
+		(pin "2"
+			(uuid "d98aaaf5-669d-45e5-a663-41a2d908fb99")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 30.48 323.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "8719ba7e-4dfc-4593-b68f-55a6ebee7d07")
+		(property "Reference" "#PWR70"
+			(at 30.48 323.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 30.48 320.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 323.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 323.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 323.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0fbf9f8d-709a-4e98-a5ba-0b7e5e24ad0a")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR70")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 482.6 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "88087af6-4883-475f-9f33-3ceb5c7be68d")
+		(property "Reference" "#PWR93"
+			(at 482.6 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 482.6 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 482.6 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 482.6 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 482.6 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b99e6678-fa88-47b6-ac7a-57fdc82eda65")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR93")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 441.96 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8905a09c-41b5-458d-9b25-48e20dd51ad8")
+		(property "Reference" "C31"
+			(at 444.5 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 444.5 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 444.5 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 441.96 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 441.96 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 441.96 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "07da76d4-b3c8-4d8c-863b-85be268a078f")
+		)
+		(pin "2"
+			(uuid "94ea3837-94be-429f-a2f4-f9fa962b48e5")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 40.64 323.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "9a8d0e18-163f-43bc-a850-bc608740b24f")
+		(property "Reference" "#PWR69"
+			(at 40.64 323.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 40.64 320.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 323.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 323.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 323.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ac8afcb7-c9be-47c4-a367-44eb1069b83c")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 434.34 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a2ac9f18-cfad-4a76-a2a1-beae894b6e07")
+		(property "Reference" "#PWR90"
+			(at 434.34 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 434.34 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 434.34 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 434.34 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 434.34 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78e52930-2567-48b6-b1d1-20c501410f0c")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR90")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 431.8 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b2afa05c-906d-420d-ba51-e978b3184611")
+		(property "Reference" "C32"
+			(at 434.34 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 434.34 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 434.34 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 431.8 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 431.8 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 431.8 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eeb02857-d85a-4f7e-a445-d68ddb1e585d")
+		)
+		(pin "2"
+			(uuid "7c13ae33-2b5d-4021-b52d-44394049b6fa")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 441.96 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b8e85fc7-a620-4b81-8027-a809977d1429")
+		(property "Reference" "#PWR84"
+			(at 441.96 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 441.96 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 441.96 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 441.96 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 441.96 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c94d100-f315-4950-ac9f-f0b932873f6d")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR84")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 467.36 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c8df455c-03df-4598-89a1-80a5e65c3049")
+		(property "Reference" "C30"
+			(at 464.82 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2u"
+			(at 464.82 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "LCSC" "C12530"
+			(at 464.82 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 467.36 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 467.36 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 467.36 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a29cb52d-2e8c-4380-b5ae-9639af0a0100")
+		)
+		(pin "2"
+			(uuid "5e0ccdd8-6d6c-4cde-8067-0c12819e09f7")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 482.6 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "cca78280-ee0e-4b0f-ab34-3405adf46fb5")
+		(property "Reference" "#PWR95"
+			(at 482.6 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 482.6 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 482.6 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 482.6 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 482.6 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47afd802-9c38-415b-9fd1-2b8bf229ea3b")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR95")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 421.64 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "cf09f14e-0551-4a34-bf18-4c3fceb57b8b")
+		(property "Reference" "#PWR86"
+			(at 421.64 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 421.64 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 421.64 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 421.64 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 421.64 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c3ecc97-639b-4862-8450-1187f5e87693")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR86")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 431.8 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e9a6629c-41dd-4436-bfe6-668a363d0b42")
+		(property "Reference" "#PWR85"
+			(at 431.8 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 431.8 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 431.8 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 431.8 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 431.8 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d79c0b8e-4ab0-4a1a-a5b7-c02ad1a6a928")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR85")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 467.36 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "ec3f1bac-916a-49d9-96ab-c9d3d4c80e1a")
+		(property "Reference" "#PWR92"
+			(at 467.36 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 467.36 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 467.36 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 467.36 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 467.36 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa116895-0526-4e73-966b-188eedfc4f98")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR92")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 40.64 327.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "efc34dc5-30cc-41ed-8426-15643474aa24")
+		(property "Reference" "R24"
+			(at 43.18 326.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 43.18 328.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 43.18 328.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 40.64 327.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 327.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 327.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e2279f3a-1a82-450a-a2c3-3cfc019d5766")
+		)
+		(pin "2"
+			(uuid "5f2e2be5-88a8-4289-b20f-ad89850af4d6")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 474.98 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fbb6ad83-bd05-44d1-9100-9821c6c24fea")
+		(property "Reference" "C29"
+			(at 477.52 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2u"
+			(at 477.52 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C12530"
+			(at 477.52 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 474.98 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 474.98 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 474.98 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a6bd59c-55c9-4d9f-86a4-7a27e7619d6d")
+		)
+		(pin "2"
+			(uuid "87abc75d-19c3-4767-81c4-6ba867fa571e")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 492.76 60.96) (xy 492.76 76.2)) (stroke (width 0) (type default)) (uuid "5fdcef5f-3ceb-430d-91d1-db7a25467c22"))
+	(wire (pts (xy 492.76 76.2) (xy 508 76.2)) (stroke (width 0) (type default)) (uuid "8811dc1f-d9d8-4c41-b562-37c44195932d"))
+	(wire (pts (xy 515.62 76.2) (xy 520.7 76.2)) (stroke (width 0) (type default)) (uuid "87c317bf-5309-475b-a667-e01ed209a343"))
+	(wire (pts (xy 487.68 60.96) (xy 487.68 86.36)) (stroke (width 0) (type default)) (uuid "946fe7b7-86db-48c8-a7c4-6399e2aad464"))
+	(wire (pts (xy 487.68 86.36) (xy 508 86.36)) (stroke (width 0) (type default)) (uuid "23c11c71-bb6e-45cf-9973-7d4b91629332"))
+	(wire (pts (xy 515.62 86.36) (xy 520.7 86.36)) (stroke (width 0) (type default)) (uuid "5293b6fe-951c-4b8a-9996-b8f210b73e71"))
+	(wire (pts (xy 515.62 71.12) (xy 520.7 71.12)) (stroke (width 0) (type default)) (uuid "4501a3b5-eee5-48c2-9eb1-eafc0ec2b7f3"))
+	(wire (pts (xy 515.62 81.28) (xy 520.7 81.28)) (stroke (width 0) (type default)) (uuid "35d4d438-22be-4175-92f3-a8483b43cca0"))
+	(symbol
+		(lib_id "Device:C")
+		(at 511.81 71.12 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "75e37b8b-2119-4a35-ba0f-666d428bfabe")
+		(property "Reference" "C23" (at 508.51 69.72 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "1u" (at 514.91 69.72 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 511.81 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 511.81 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 511.81 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 511.81 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ff43b76d-eaf2-44bf-88f9-6433924201b4")
+		)
+		(pin "2"
+			(uuid "c1683bd4-4edd-42ab-9a47-a21310eba03a")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 511.81 76.2 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "23d50523-0c81-4329-8051-eb04276a8041")
+		(property "Reference" "C22" (at 508.51 74.8 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "1u" (at 514.91 74.8 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 511.81 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 511.81 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 511.81 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 511.81 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "907aa155-6703-4913-81c7-e689422066a8")
+		)
+		(pin "2"
+			(uuid "08176fd9-4db7-42b6-a907-9daeeade9ac3")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 511.81 81.28 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ddacf6b4-15ad-4b3f-b0b1-1b57e120300c")
+		(property "Reference" "C24" (at 508.51 79.88 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "1u" (at 514.91 79.88 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 511.81 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 511.81 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 511.81 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 511.81 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4a6f67ed-5589-41e3-8b78-167ba00112bb")
+		)
+		(pin "2"
+			(uuid "5a047345-8f72-4d1c-ae59-ad000cc474c8")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 511.81 86.36 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7b98206e-de99-4339-974f-4c9e3c6de31d")
+		(property "Reference" "C25" (at 508.51 84.96 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "1u" (at 514.91 84.96 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 511.81 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 511.81 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 511.81 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 511.81 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f047dcca-d98a-4ca2-aea7-e8e233a439cf")
+		)
+		(pin "2"
+			(uuid "4a0e3d47-da3c-4216-8a74-fa830c4c40ae")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 506.73 71.12) (xy 508 71.12)) (stroke (width 0) (type default)) (uuid "e143e858-4085-46a5-a0c4-dc98aae13f3e"))
+	(symbol
+		(lib_id "power:GND")
+		(at 506.73 71.12 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "060c169a-6136-42b6-a390-bdc3a7019b8a")
+		(property "Reference" "#PWR901"
+			(at 506.73 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND" (at 502.4 71.12 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 506.73 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 506.73 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 506.73 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0bdb9048-496f-499c-b976-46741b618f67")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR901")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 506.73 81.28) (xy 508 81.28)) (stroke (width 0) (type default)) (uuid "4dc94772-2071-4561-9143-29adad5731bd"))
+	(symbol
+		(lib_id "power:GND")
+		(at 506.73 81.28 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b46b4bf1-f31d-47e4-87e0-2e77a7701cd1")
+		(property "Reference" "#PWR902"
+			(at 506.73 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND" (at 502.4 81.28 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 506.73 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 506.73 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 506.73 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff9a9f8d-bade-4e3a-906c-3249e952003e")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR902")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 520.7 63.5) (xy 518.16 63.5)) (stroke (width 0) (type default)) (uuid "42a4d982-dd5a-4b7a-8305-f3c1cb396420"))
+	(wire (pts (xy 518.16 63.5) (xy 518.16 66.04)) (stroke (width 0) (type default)) (uuid "865392f8-d3a2-4b19-a6a7-ca68fb33f8d3"))
+	(wire (pts (xy 518.16 66.04) (xy 520.7 66.04)) (stroke (width 0) (type default)) (uuid "5ae44722-6874-48a2-90cb-90e2170e9b05"))
+	(junction (at 518.16 66.04) (diameter 0) (color 0 0 0 0) (uuid "83b352e4-17cc-4b7d-ade6-ac55af083079"))
+	(symbol
+		(lib_id "power:GND")
+		(at 518.16 66.04 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "7ab38f3f-9558-486d-9fbb-457f97451a5a")
+		(property "Reference" "#PWR903"
+			(at 518.16 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND" (at 513.9 66.04 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 518.16 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 518.16 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 518.16 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c866c0f-6064-4933-a700-3e7b5d6010f4")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR903")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 520.7 60.96) (xy 518.16 60.96)) (stroke (width 0) (type default)) (uuid "6dbb4157-9685-4a70-a13f-be379d704b09"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 518.16 60.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "d8fdee2a-6b67-4236-bcd0-26a50f98c11d")
+		(property "Reference" "#PWR904"
+			(at 518.16 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3" (at 518.16 57.15 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 518.16 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 518.16 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 518.16 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bd20ef9-3bfa-4bd8-badc-ac574409deaa")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR904")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 535.94 55.88) (xy 535.94 43.18)) (stroke (width 0) (type default)) (uuid "aed68d29-7a46-48ae-9f57-08025184c097"))
+	(wire (pts (xy 535.94 43.18) (xy 525.78 43.18)) (stroke (width 0) (type default)) (uuid "e3b5d4dd-5fd4-4f63-97e4-3dedc9dfb4e4"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 535.94 43.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "49b472d1-d94f-4748-b42e-e25f23d92957")
+		(property "Reference" "#PWR905"
+			(at 535.94 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3" (at 535.94 39.37 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 535.94 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 535.94 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 535.94 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78a2994f-cf9c-4c7b-8491-ce730eecaaf7")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR905")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction (at 535.94 43.18) (diameter 0) (color 0 0 0 0) (uuid "aa32b04a-fb83-463f-bbf3-f5e76b66a274"))
+	(symbol
+		(lib_id "Device:C")
+		(at 525.78 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0e5e9ce3-65e6-4148-b73b-3be522172f10")
+		(property "Reference" "C26" (at 528.32 45.72 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2.2u" (at 528.32 48.26 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "LCSC" "C12530"
+			(at 528.32 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 525.78 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 525.78 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 525.78 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc840c4c-2f54-4381-aad1-22c5c8d1c061")
+		)
+		(pin "2"
+			(uuid "d6b1451a-c8f9-49ae-b7e5-7615e558f3be")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 525.78 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a1ddda0f-8c02-4983-9fc5-3e03e6b06943")
+		(property "Reference" "#PWR906"
+			(at 525.78 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND" (at 525.78 54.61 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 525.78 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 525.78 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 525.78 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1db4545-1ff7-47d9-a7a1-0944682074e0")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR906")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 551.18 60.96) (xy 556.26 60.96)) (stroke (width 0) (type default)) (uuid "b81b2ffe-8037-44d1-ae7a-c1a3039fee66"))
+	(wire (pts (xy 551.18 68.58) (xy 556.26 68.58)) (stroke (width 0) (type default)) (uuid "ae10d0a3-a9ba-4122-b1c6-5f219627b8c8"))
+	(symbol
+		(lib_id "Device:C")
+		(at 556.26 64.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "600d2538-1b29-4027-b39c-8635279feeac")
+		(property "Reference" "C27" (at 558.8 63.5 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2.2u" (at 558.8 66.04 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "LCSC" "C12530"
+			(at 558.8 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 556.26 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 556.26 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 556.26 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a4cd3e6-36e8-4805-af5b-3c6157a4aabd")
+		)
+		(pin "2"
+			(uuid "d87ddfa8-dfc7-4ddd-ad7c-1a17b8927065")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 551.18 73.66) (xy 556.26 73.66)) (stroke (width 0) (type default)) (uuid "0805c25b-97f9-4723-ad69-e11346180465"))
+	(label "HP_L" (at 556.26 73.66 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d6006ec3-cedd-4bb0-96d8-b1e6c9fd64fc"))
+	(wire (pts (xy 551.18 83.82) (xy 556.26 83.82)) (stroke (width 0) (type default)) (uuid "35634b74-8abd-45d0-ae0d-36fbe2144ba4"))
+	(label "HP_R" (at 556.26 83.82 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8216e82d-c167-4e18-83c6-e25456430bc6"))
+	(wire (pts (xy 551.18 88.9) (xy 566.42 88.9)) (stroke (width 0) (type default)) (uuid "cd3af190-0624-4940-b568-8ea62acce698"))
+	(symbol
+		(lib_id "Device:C")
+		(at 566.42 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f67d5bb1-ba69-487f-b5bb-4493c9040b61")
+		(property "Reference" "C37" (at 568.96 91.44 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2.2u" (at 568.96 93.98 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "LCSC" "C12530"
+			(at 568.96 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 566.42 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 566.42 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 566.42 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29d18e33-6f14-4bec-a7bc-029367d2584d")
+		)
+		(pin "2"
+			(uuid "f99b4bde-9a3e-48d1-9fbf-037ee64a4dc4")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 566.42 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c0651ab2-c4ee-4ab8-95e9-92525a653a69")
+		(property "Reference" "#PWR907"
+			(at 566.42 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND" (at 566.42 100.33 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 566.42 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 566.42 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 566.42 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bf88ed7-258d-4187-892e-844e6b475941")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR907")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 551.18 91.44) (xy 553.72 91.44)) (stroke (width 0) (type default)) (uuid "9f4851ed-07a0-4c0f-b2c4-50a22358f277"))
+	(symbol
+		(lib_id "Device:C")
+		(at 553.72 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "38ea44b1-97fe-4f86-8cf7-cc22e343e183")
+		(property "Reference" "C38" (at 556.26 93.98 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2.2u" (at 556.26 96.52 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "LCSC" "C12530"
+			(at 556.26 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 553.72 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 553.72 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 553.72 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec72f255-0d66-4277-a540-dee2ce04761c")
+		)
+		(pin "2"
+			(uuid "67014338-194a-44b6-8f55-e80b15db4a63")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 553.72 99.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e4d4235c-d7aa-4024-a32e-1aa42b64aa3c")
+		(property "Reference" "#PWR908"
+			(at 553.72 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND" (at 553.72 102.87 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 553.72 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 553.72 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 553.72 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3fc9e053-a733-4e56-a2e0-287fe4eed1f4")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR908")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 533.4 96.52) (xy 535.94 96.52)) (stroke (width 0) (type default)) (uuid "e91952f2-8deb-4b58-a9ff-9da796400a66"))
+	(wire (pts (xy 535.94 96.52) (xy 538.48 96.52)) (stroke (width 0) (type default)) (uuid "bb3db750-f0ca-4c1e-9d04-b13d105dcf6c"))
+	(junction (at 535.94 96.52) (diameter 0) (color 0 0 0 0) (uuid "88a520fc-f8fc-411e-a7c6-e8ba1a2d9038"))
+	(symbol
+		(lib_id "power:GND")
+		(at 535.94 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "251752a6-9b28-4db8-9e45-5b24d4c6dfbb")
+		(property "Reference" "#PWR909"
+			(at 535.94 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND" (at 535.94 100.33 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 535.94 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 535.94 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 535.94 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63458c93-c87c-44b7-8959-348e1485cd87")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR909")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 490.22 116.84) (xy 490.22 113.03)) (stroke (width 0) (type default)) (uuid "71e0a73a-2340-4d65-bd25-88c452d40ba3"))
+	(wire (pts (xy 495.3 116.84) (xy 495.3 113.03)) (stroke (width 0) (type default)) (uuid "13c1d592-5205-4ec1-9f68-872f17626492"))
+	(label "HP_R" (at 490.22 113.03 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "26c3407a-53cb-48ba-b612-52ae063e88ac"))
+	(label "HP_L" (at 495.3 113.03 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fc4cc5f1-12f3-4629-b3eb-9d981d58aa9b"))
+	(text "headphone amp, G0 and G1 low = -6dB" (exclude_from_sim no) (at 513.08 31.75 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c80a6245-0096-4416-b3e4-8b1c25198a1a"))
+	(symbol
+		(lib_id "Device:R")
+		(at 48.26 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3cf8e049-7587-4b75-bd27-690e50a425b5")
+		(property "Reference" "R52"
+			(at 50.8 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 50.8 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C25905"
+			(at 50.8 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 48.26 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 48.26 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 48.26 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dc944558-fb33-401a-be32-a43aa6d5193f")
+		)
+		(pin "2"
+			(uuid "c0f248e3-c947-4830-96e5-f0c239cca7c2")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 48.26 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "ddf4b6d1-2e25-4d01-8016-b274d0845835")
+		(property "Reference" "#PWR75"
+			(at 48.26 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 48.26 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5798e89-5d51-461b-8ef4-8358306e848d")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 48.26 81.28) (xy 48.26 77.47)) (stroke (width 0) (type default)) (uuid "84534d72-32ac-442c-bd06-ae50a93cd6e0"))
+	(label "CC1" (at 48.26 77.47 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f6ce3844-b8c2-466e-87f5-c6ce52a0c3c8"))
+	(symbol
+		(lib_id "Device:R")
+		(at 58.42 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9a69655b-7338-4ef4-8715-f9c0d1cf2d72")
+		(property "Reference" "R53"
+			(at 60.96 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 60.96 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C25905"
+			(at 60.96 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 58.42 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 58.42 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "503c023b-9ec6-4a84-ae16-b4b36bd12bc4")
+		)
+		(pin "2"
+			(uuid "04f35549-75fe-436a-bbc2-b301387fd2aa")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 58.42 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3cecb643-34d2-454b-a70c-b8ecd13f45ab")
+		(property "Reference" "#PWR76"
+			(at 58.42 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 58.42 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd6b6a22-327f-4b07-8752-4d8298e16fc6")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 58.42 81.28) (xy 58.42 77.47)) (stroke (width 0) (type default)) (uuid "6ec9894a-11d6-40bb-bae5-1676585466ac"))
+	(label "CC2" (at 58.42 77.47 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c75c0138-a64e-4dbf-a760-5891c86dae4f"))
+	(symbol (lib_id "Amplifier_Audio:PAM8908") (at 535.94 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "08324b56-3980-40e2-8e35-ab8513fdb9ea")(property "Reference" "U12" (at 541.02 99.06 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "PAM8908" (at 541.02 101.6 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm" (at 535.94 76.2 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://www.diodes.com/assets/Datasheets/PAM8908.pdf" (at 535.94 76.2 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Description" "stereo headphone amp" (at 535.94 76.2 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC" "C33233" (at 535.94 76.2 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "535f489b-dab8-418a-a3d7-a5d0b1237e2e"))(pin "2" (uuid "dc763594-2bd8-4965-ac75-a36967bf89d4"))(pin "3" (uuid "ca78c5bf-8edd-48a2-8541-9f6bdcad43cc"))(pin "4" (uuid "db49844f-d857-4d1e-a297-c6c8de0e477c"))(pin "5" (uuid "b1664649-80d0-44ad-9616-3f9c28dadb19"))(pin "6" (uuid "5e500aca-1616-4be0-bb35-db87a3d61682"))(pin "7" (uuid "11442e38-5dd2-4c3b-9c08-8d610359ca18"))(pin "8" (uuid "34a19a99-24be-47dd-bfce-7cc3f4dfa9ae"))(pin "9" (uuid "abffba1b-3e23-42fd-8cf2-f12862345984"))(pin "10" (uuid "009d916e-5d26-4359-aaf3-85699699c595"))(pin "11" (uuid "7af091a3-4f6a-4816-bab0-95fd5f37e5a6"))(pin "12" (uuid "0e032944-e586-4ee4-8d1e-dfea293fa9c6"))(pin "13" (uuid "0500d238-99f1-41e8-88a3-d76926e26e5a"))(pin "14" (uuid "3a54ef0f-55f2-424d-ac16-6da49c5dd8ea"))(pin "15" (uuid "4df18046-9cb9-486d-9f98-f603394f7969"))(pin "16" (uuid "4f39d251-6f5e-4d6e-a52b-6e31993c34c3"))(pin "17" (uuid "230af678-ed88-43b9-9c99-e17b249e0b97"))(instances (project "catloaf" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "U12") (unit 1)))))
+	(wire (pts (xy 60.96 218.44) (xy 76.2 218.44)) (stroke (width 0) (type default)) (uuid "88984c82-37c9-4790-a18c-d28edeee3d78"))
+	(symbol
+		(lib_id "power:GND")
+		(at 76.2 218.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "394597d2-c3f9-4a9e-85ef-863da7b6673e")
+		(property "Reference" "#PWR910"
+			(at 76.2 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND" (at 76.2 222.25 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 76.2 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a3d2325-eb44-4772-9a5e-e60babac4673")
+		)
+		(instances
+			(project "catloaf"
+				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82"
+					(reference "#PWR910")
+					(unit 1)
+				)
+			)
+		)
 	)
 )

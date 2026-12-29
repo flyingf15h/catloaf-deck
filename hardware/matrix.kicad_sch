@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "LED matrix")
-		(comment 1 "IS31FL3731 12x7 charlieplex, I2C 0x74, row r = anode C?r, cathodes skip the row pin")
+		(comment 1 "IS31FL3731, 12x7 charlieplexed, I2C address 0x74")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -3283,7 +3283,7 @@
 			(uuid "bef834cd-2adb-4baf-90af-88fde6dc6e80")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D101")
 					(unit 1)
@@ -3359,7 +3359,7 @@
 			(uuid "5a246ead-ac83-404c-be8c-ec0c4a014f17")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D207")
 					(unit 1)
@@ -3376,22 +3376,8 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "060ed27a-3932-4a63-8b8e-214734567956")
-		(property "Reference" "U20"
-			(at 60.96 77.51 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "IS31FL3731"
-			(at 60.96 82.51 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
+		(property "Reference" "U20" (at 63.5 108.58 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "IS31FL3731" (at 63.5 111.12 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "LCSC" "C191206"
 			(at 60.96 82.51 0)
 			(effects
@@ -3516,7 +3502,7 @@
 			(uuid "e7abc7d0-0cdb-470a-b82a-ef9e22d98e77")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "U20")
 					(unit 1)
@@ -3592,7 +3578,7 @@
 			(uuid "7d107035-c46f-4f97-a791-ca51194a0375")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D170")
 					(unit 1)
@@ -3668,7 +3654,7 @@
 			(uuid "280e4870-07f3-48fb-86a2-53fccdc724c9")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D181")
 					(unit 1)
@@ -3744,7 +3730,7 @@
 			(uuid "78aa2c93-b902-4ee9-a059-3bfd43c042cf")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D105")
 					(unit 1)
@@ -3820,7 +3806,7 @@
 			(uuid "4af5432b-df9f-40c4-bb88-21541e27d118")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D161")
 					(unit 1)
@@ -3896,7 +3882,7 @@
 			(uuid "9eb2a6ba-9911-4245-8e27-3570885f220c")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D165")
 					(unit 1)
@@ -3972,7 +3958,7 @@
 			(uuid "fe9003f4-ebe3-4a9a-a539-18b6d0a60c41")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D201")
 					(unit 1)
@@ -4048,7 +4034,7 @@
 			(uuid "13d86a0e-caee-43c3-be3b-110db071ba59")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D159")
 					(unit 1)
@@ -4124,7 +4110,7 @@
 			(uuid "b1f810c9-40c4-4fe6-807f-350bf0d80182")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D157")
 					(unit 1)
@@ -4200,7 +4186,7 @@
 			(uuid "71d03737-7a5b-40c6-9289-90e999b650b9")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D122")
 					(unit 1)
@@ -4276,7 +4262,7 @@
 			(uuid "cd1e9fbf-c148-40ba-82fe-f1f983bad191")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D134")
 					(unit 1)
@@ -4302,15 +4288,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 60.96 110.45 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
+		(property "Value" "GND" (at 60.96 111.76 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" ""
 			(at 60.96 107.95 0)
 			(effects
@@ -4342,7 +4320,7 @@
 			(uuid "c4c77268-3920-4c6a-9c37-bd706f794efa")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "#PWR0903")
 					(unit 1)
@@ -4418,7 +4396,7 @@
 			(uuid "99ca37f9-119c-43b7-8ce7-a5793c7ade70")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D168")
 					(unit 1)
@@ -4494,7 +4472,7 @@
 			(uuid "b80c7088-d477-44da-9dd8-8287f9471088")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D119")
 					(unit 1)
@@ -4520,15 +4498,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
-			(at 30.48 68.54 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
+		(property "Value" "+5V" (at 30.48 62.23 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" ""
 			(at 30.48 66.04 0)
 			(effects
@@ -4560,7 +4530,7 @@
 			(uuid "8707dfe3-d9bd-4363-be8c-3a45f0e365e6")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "#PWR0904")
 					(unit 1)
@@ -4636,7 +4606,7 @@
 			(uuid "ab2d3acd-3d59-46ba-9c99-04869d4fc173")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D126")
 					(unit 1)
@@ -4712,7 +4682,7 @@
 			(uuid "6c5ab0d4-6704-4dcd-a6e9-8099ba32679a")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D103")
 					(unit 1)
@@ -4788,7 +4758,7 @@
 			(uuid "601a7f8b-41da-44aa-b021-1290ab9a5ce4")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D192")
 					(unit 1)
@@ -4864,7 +4834,7 @@
 			(uuid "432b82f1-0a8a-4063-8e04-e8f5f9e7764e")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D142")
 					(unit 1)
@@ -4940,7 +4910,7 @@
 			(uuid "7f6d8955-5571-489c-9410-2ac502ac8ca4")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D178")
 					(unit 1)
@@ -5016,7 +4986,7 @@
 			(uuid "2d9224c0-b897-4abd-a424-323156ce00f9")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D125")
 					(unit 1)
@@ -5092,7 +5062,7 @@
 			(uuid "a3f4ed09-5d4b-491e-a12f-56f0a07a82e1")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D190")
 					(unit 1)
@@ -5168,7 +5138,7 @@
 			(uuid "c0266ffd-dee0-4744-ad86-5f3fd3cf8fc4")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D133")
 					(unit 1)
@@ -5244,7 +5214,7 @@
 			(uuid "9b6f6587-96ad-4d6e-b0b2-1dcadc253b5a")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D112")
 					(unit 1)
@@ -5320,7 +5290,7 @@
 			(uuid "1718431d-3f34-4c80-9031-28a88bd1d2d6")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D130")
 					(unit 1)
@@ -5396,7 +5366,7 @@
 			(uuid "d9f5f4dd-07f2-42dd-b12b-abaadbfec782")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D197")
 					(unit 1)
@@ -5472,7 +5442,7 @@
 			(uuid "ae454736-a1cb-4873-bce2-64fe19e1b437")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D129")
 					(unit 1)
@@ -5489,22 +5459,8 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "49564193-3a70-42d6-aac8-51f4184d78a0")
-		(property "Reference" "R50"
-			(at 30.48 67.35 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 30.48 72.35 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
+		(property "Reference" "R50" (at 33.02 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100k" (at 33.02 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "LCSC" "C25741"
 			(at 30.48 72.35 0)
 			(effects
@@ -5548,7 +5504,7 @@
 			(uuid "7d4d12bf-d0f0-4906-bfa0-7b8ed682b213")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "R50")
 					(unit 1)
@@ -5574,15 +5530,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
-			(at 60.96 54.57 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
+		(property "Value" "+5V" (at 60.96 48.26 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" ""
 			(at 60.96 52.07 0)
 			(effects
@@ -5614,7 +5562,7 @@
 			(uuid "110183e9-2b0f-4b85-a389-d01bd60d3dad")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "#PWR0902")
 					(unit 1)
@@ -5690,7 +5638,7 @@
 			(uuid "fa7cd594-eceb-4a68-829a-7dd5fd07a7c5")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D175")
 					(unit 1)
@@ -5766,7 +5714,7 @@
 			(uuid "4c8d0f80-d38f-414f-8f8e-f2d4915280f4")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D141")
 					(unit 1)
@@ -5842,7 +5790,7 @@
 			(uuid "a89b1858-bec4-4a2d-b5a4-63c184ca606e")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D114")
 					(unit 1)
@@ -5918,7 +5866,7 @@
 			(uuid "0a32255d-b508-4801-9a4d-c98e47f866d5")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D113")
 					(unit 1)
@@ -5994,7 +5942,7 @@
 			(uuid "eed3fcac-416a-47a7-9784-c6e4dd17c5a1")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D109")
 					(unit 1)
@@ -6070,7 +6018,7 @@
 			(uuid "7fb26f75-12d8-4f96-b69f-79133683e0bf")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D194")
 					(unit 1)
@@ -6146,7 +6094,7 @@
 			(uuid "0d20ffdd-070b-48b9-b015-835a2c8c6da4")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D160")
 					(unit 1)
@@ -6222,7 +6170,7 @@
 			(uuid "defa1967-e15c-4c0a-96d6-bfa91d3ea641")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D152")
 					(unit 1)
@@ -6298,7 +6246,7 @@
 			(uuid "242e66b7-f3fd-4a3a-bd14-d266ebdeb0fa")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D137")
 					(unit 1)
@@ -6374,7 +6322,7 @@
 			(uuid "ae0b2761-d12e-4730-a9a6-6ef6ace66e73")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D167")
 					(unit 1)
@@ -6450,7 +6398,7 @@
 			(uuid "bc75f04e-99ac-4a3a-bc6a-4724202cd616")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D184")
 					(unit 1)
@@ -6526,7 +6474,7 @@
 			(uuid "cbfa4c70-c0e8-4cd1-9203-f5f2f65a6e33")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D183")
 					(unit 1)
@@ -6552,15 +6500,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
-			(at 90.17 39.33 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
+		(property "Value" "+5V" (at 90.17 33.02 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" ""
 			(at 90.17 36.83 0)
 			(effects
@@ -6592,7 +6532,7 @@
 			(uuid "8a55a648-af16-4c2a-badc-17045f12d19d")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "#PWR0909")
 					(unit 1)
@@ -6668,7 +6608,7 @@
 			(uuid "bc48b054-b776-4a9a-8120-f2baa2473aab")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D135")
 					(unit 1)
@@ -6744,7 +6684,7 @@
 			(uuid "fc81dd3a-0efc-40c6-8e6f-3eabfd179518")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D104")
 					(unit 1)
@@ -6820,7 +6760,7 @@
 			(uuid "01b1eeba-bc1d-4205-aae0-992e3075b070")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D169")
 					(unit 1)
@@ -6896,7 +6836,7 @@
 			(uuid "7ff0950d-b54c-4c61-bda3-f7b411eb39cf")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D209")
 					(unit 1)
@@ -6972,7 +6912,7 @@
 			(uuid "98ae0f70-a0d3-461a-b7da-33067a2eaa54")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D166")
 					(unit 1)
@@ -7048,7 +6988,7 @@
 			(uuid "8a6aa5b8-9711-4569-ba1a-1075f105a480")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D150")
 					(unit 1)
@@ -7074,15 +7014,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 20.32 101.56 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
+		(property "Value" "GND" (at 20.32 102.87 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" ""
 			(at 20.32 99.06 0)
 			(effects
@@ -7114,7 +7046,7 @@
 			(uuid "78376a4b-7abd-468d-95db-7e03873fb01e")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "#PWR0906")
 					(unit 1)
@@ -7140,15 +7072,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 30.48 101.56 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
+		(property "Value" "GND" (at 30.48 102.87 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" ""
 			(at 30.48 99.06 0)
 			(effects
@@ -7180,7 +7104,7 @@
 			(uuid "5424939b-bb53-4d4d-959f-ff194e9ddc8f")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "#PWR0905")
 					(unit 1)
@@ -7256,7 +7180,7 @@
 			(uuid "ca525a30-2e3c-4d68-b6e2-e2625940161a")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D189")
 					(unit 1)
@@ -7332,7 +7256,7 @@
 			(uuid "59a16309-d769-4ca3-a1ab-6669a3ed30f7")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D185")
 					(unit 1)
@@ -7358,15 +7282,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
-			(at 80.01 39.33 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
+		(property "Value" "+5V" (at 80.01 33.02 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" ""
 			(at 80.01 36.83 0)
 			(effects
@@ -7398,7 +7314,7 @@
 			(uuid "cc2b85c5-8827-44cb-9efd-29b60780c69e")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "#PWR0907")
 					(unit 1)
@@ -7474,7 +7390,7 @@
 			(uuid "94419214-70ec-4e49-bc02-56f2670a6287")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D138")
 					(unit 1)
@@ -7550,7 +7466,7 @@
 			(uuid "bd3ac3b4-3a7a-4ecc-9a63-ce777516eac4")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D136")
 					(unit 1)
@@ -7576,15 +7492,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 80.01 46.95 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
+		(property "Value" "GND" (at 80.01 48.26 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" ""
 			(at 80.01 44.45 0)
 			(effects
@@ -7616,7 +7524,7 @@
 			(uuid "9271cda5-f345-4ac6-853d-cfe54eb26df3")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "#PWR0908")
 					(unit 1)
@@ -7692,7 +7600,7 @@
 			(uuid "7eb5a58d-157e-495a-95fe-51b40859d864")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D186")
 					(unit 1)
@@ -7768,7 +7676,7 @@
 			(uuid "98851271-4b4f-47e9-87e2-cd9a92b1d7ff")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D146")
 					(unit 1)
@@ -7844,7 +7752,7 @@
 			(uuid "ea11fbd7-811d-4108-a4fb-192e88b08307")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D110")
 					(unit 1)
@@ -7920,7 +7828,7 @@
 			(uuid "77de1881-5dfe-4fd4-b8ca-7e136585b1af")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D117")
 					(unit 1)
@@ -7996,7 +7904,7 @@
 			(uuid "733e86b5-19e5-47e6-828a-c949b0e96faf")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D149")
 					(unit 1)
@@ -8013,22 +7921,8 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "99a26632-5804-4db0-ac74-3c971f48fde5")
-		(property "Reference" "R51"
-			(at 30.48 92.75 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "20k"
-			(at 30.48 97.75 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
+		(property "Reference" "R51" (at 33.02 93.98 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "20k" (at 33.02 96.52 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "LCSC" "C25765"
 			(at 30.48 97.75 0)
 			(effects
@@ -8072,7 +7966,7 @@
 			(uuid "5f50f84e-fb8c-4c6a-b232-497d56668860")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "R51")
 					(unit 1)
@@ -8148,7 +8042,7 @@
 			(uuid "e8104776-c4e2-4e98-ae1d-94b92162167a")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D158")
 					(unit 1)
@@ -8224,7 +8118,7 @@
 			(uuid "96ef2925-61a2-467f-ad37-9428b96b7d32")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D162")
 					(unit 1)
@@ -8300,7 +8194,7 @@
 			(uuid "3c15eb90-df74-4b43-8fcd-5b83778c85c5")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D206")
 					(unit 1)
@@ -8376,7 +8270,7 @@
 			(uuid "abdf3617-7b78-4401-9a20-d28cc93f1841")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D106")
 					(unit 1)
@@ -8402,15 +8296,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 90.17 46.95 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
+		(property "Value" "GND" (at 90.17 48.26 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" ""
 			(at 90.17 44.45 0)
 			(effects
@@ -8442,7 +8328,7 @@
 			(uuid "6b1f43b0-fa56-4148-b16b-724ebe3ebec8")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "#PWR0910")
 					(unit 1)
@@ -8518,7 +8404,7 @@
 			(uuid "345b1a62-c3fd-4a03-84b5-fd980b00642c")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D120")
 					(unit 1)
@@ -8594,7 +8480,7 @@
 			(uuid "d4ef0e1e-3894-48d2-b2b1-2a44aa9c9905")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D199")
 					(unit 1)
@@ -8670,7 +8556,7 @@
 			(uuid "472c142d-3a84-4291-8136-f2b22d9dba04")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D102")
 					(unit 1)
@@ -8746,7 +8632,7 @@
 			(uuid "5fa373c5-00ba-442b-9e19-52a222d7b77b")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D191")
 					(unit 1)
@@ -8822,7 +8708,7 @@
 			(uuid "ebab5ab7-0dc6-46d2-868d-9804bc6c4fb9")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D145")
 					(unit 1)
@@ -8898,7 +8784,7 @@
 			(uuid "c9a4d682-59a5-4d32-9a8f-84ba7f46685a")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D174")
 					(unit 1)
@@ -8974,7 +8860,7 @@
 			(uuid "21079524-5a01-4cc3-b589-b9dd102906bf")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D121")
 					(unit 1)
@@ -9050,7 +8936,7 @@
 			(uuid "89bea8a8-7705-4571-9374-89c2df4ee699")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D182")
 					(unit 1)
@@ -9067,22 +8953,8 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c7c5c239-da9c-4087-a176-3955e5608371")
-		(property "Reference" "C51"
-			(at 80.01 38.14 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "100n"
-			(at 80.01 43.14 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
+		(property "Reference" "C51" (at 82.55 39.37 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100n" (at 82.55 41.91 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "LCSC" "C1525"
 			(at 80.01 43.14 0)
 			(effects
@@ -9126,7 +8998,7 @@
 			(uuid "d1a0819d-bfb5-4985-bcf1-c117f6fbbf67")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "C51")
 					(unit 1)
@@ -9202,7 +9074,7 @@
 			(uuid "d6c75c52-809b-43e7-a0cd-e6f14ae4bc22")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D144")
 					(unit 1)
@@ -9219,22 +9091,8 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ca5f7b8f-9aee-4dcc-b1f3-4c6aa6dea5fb")
-		(property "Reference" "C50"
-			(at 20.32 92.75 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "100n"
-			(at 20.32 97.75 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
+		(property "Reference" "C50" (at 22.86 93.98 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100n" (at 22.86 96.52 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "LCSC" "C1525"
 			(at 20.32 97.75 0)
 			(effects
@@ -9278,7 +9136,7 @@
 			(uuid "f0ec449d-33ce-4d1a-8a62-689813fe19a1")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "C50")
 					(unit 1)
@@ -9354,7 +9212,7 @@
 			(uuid "f5b41969-b5e7-4bab-8841-8026e8e4c93a")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D153")
 					(unit 1)
@@ -9430,7 +9288,7 @@
 			(uuid "5d8c4a29-cf14-4ef5-8e28-bc3b3be17f67")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D127")
 					(unit 1)
@@ -9506,7 +9364,7 @@
 			(uuid "8b69448a-7d2e-4b09-b2e1-be9b485d0be7")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D205")
 					(unit 1)
@@ -9582,7 +9440,7 @@
 			(uuid "1ecd86e3-b046-43a7-8e6c-3794e49cfb17")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D154")
 					(unit 1)
@@ -9658,7 +9516,7 @@
 			(uuid "28f9e751-41e8-49ce-bca3-88117e33688c")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D208")
 					(unit 1)
@@ -9734,7 +9592,7 @@
 			(uuid "b2d013f4-8025-4bdc-85a9-cb9dd27e778a")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D128")
 					(unit 1)
@@ -9810,7 +9668,7 @@
 			(uuid "3f79d88c-9d93-4b53-b044-ca37a56599f3")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D193")
 					(unit 1)
@@ -9886,7 +9744,7 @@
 			(uuid "a64fe7cf-536c-4250-a6ee-32aba1512c1e")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D143")
 					(unit 1)
@@ -9962,7 +9820,7 @@
 			(uuid "abb2d247-0f83-4ecb-bad3-82e930d67099")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D111")
 					(unit 1)
@@ -10038,7 +9896,7 @@
 			(uuid "230097f8-0e16-4de9-b58c-dbbb83d602d6")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D177")
 					(unit 1)
@@ -10114,7 +9972,7 @@
 			(uuid "bbc56a42-c021-4b63-8b55-ecbc5d725ef6")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D210")
 					(unit 1)
@@ -10124,7 +9982,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 48.26 62.23 0)
+		(at 48.26 62.23 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -10140,15 +9998,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 48.26 64.73 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
+		(property "Value" "GND" (at 43.18 62.23 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" ""
 			(at 48.26 62.23 0)
 			(effects
@@ -10180,7 +10030,7 @@
 			(uuid "c1d88ee0-859b-4134-8d5e-ea8a483ba16c")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "#PWR0901")
 					(unit 1)
@@ -10256,7 +10106,7 @@
 			(uuid "9c6b2c5f-d31c-4b00-a28a-ef9f54a32616")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D118")
 					(unit 1)
@@ -10273,22 +10123,8 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "eb043be4-e2fe-459b-a78f-68abfc8f5cd5")
-		(property "Reference" "C52"
-			(at 90.17 38.14 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "1u"
-			(at 90.17 43.14 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
+		(property "Reference" "C52" (at 92.71 39.37 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1u" (at 92.71 41.91 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "LCSC" "C52923"
 			(at 90.17 43.14 0)
 			(effects
@@ -10332,7 +10168,7 @@
 			(uuid "ce29d03a-0aa9-4ad6-8435-6b4d9afb4b2f")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "C52")
 					(unit 1)
@@ -10408,7 +10244,7 @@
 			(uuid "f1c76bc1-1239-4402-8dd9-e42b6901e380")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D176")
 					(unit 1)
@@ -10484,7 +10320,7 @@
 			(uuid "43006ec5-7e98-4027-bb9b-25e4ad3eb4e6")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D200")
 					(unit 1)
@@ -10560,7 +10396,7 @@
 			(uuid "1f26f5b1-4840-4411-bf2d-fa4f6c810701")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D198")
 					(unit 1)
@@ -10636,7 +10472,7 @@
 			(uuid "c4cc96b2-4b68-4d1a-b5ca-ff2b0d734bb1")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D151")
 					(unit 1)
@@ -10712,7 +10548,7 @@
 			(uuid "a9a0b081-927a-4d62-9135-a7b79587a99d")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D202")
 					(unit 1)
@@ -10788,7 +10624,7 @@
 			(uuid "32ab96c0-88ea-4087-be56-a167acc3508d")
 		)
 		(instances
-			(project "spotify_cat"
+			(project "catloaf"
 				(path "/775dcdbc-9782-40d5-a56d-ee86e79edd82/6c5cb53e-ca7e-4f6c-9066-ffd6f7149758"
 					(reference "D173")
 					(unit 1)

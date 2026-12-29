@@ -19,9 +19,13 @@ The case is an open top tray to contain the electronics beneath the main board. 
 
 ![case](images/case_render.png)
 
+Exploded view:
+
+![exploded view](images/exploded.png)
+
 ## Schematic
 
-The full schematic is in [hardware/spotify_cat.pdf](hardware/spotify_cat.pdf).
+The full schematic is in [hardware/catloaf.pdf](hardware/catloaf.pdf).
 
 USB-C, charger, battery protection and power:
 
@@ -64,6 +68,7 @@ The board is 4 layers with LEDs and controls on the front and everything else on
 - AO3401A x2 + SS34 *sends 5V out of the USB-C port for headphones*
 - MAX98357A *speaker amp*
 - PCM5100A *DAC for the headphone jack*
+- PAM8908 *headphone amp*
 - IS31FL3731 *LED driver*
 - microSD slot
 - ST7789 2" screen
@@ -136,6 +141,7 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | MSK12C02 slide switch | power switch | 1 | 0.06 | [LCSC](https://www.lcsc.com/product-detail/C431540.html) |
 | **Audio** | | | | |
 | PCM5100A | DAC for the headphone jack | 1 | 1.95 | [LCSC](https://www.lcsc.com/product-detail/C131154.html) |
+| PAM8908 | headphone amp | 1 | 0.42 | [LCSC](https://www.lcsc.com/product-detail/C33233.html) |
 | MAX98357A | speaker amp | 1 | 1.33 | [LCSC](https://www.lcsc.com/product-detail/C910544.html) |
 | CUI SJ1-3525N | 3.5mm headphone jack | 1 | 1.58 | [LCSC](https://www.lcsc.com/product-detail/C20182915.html) |
 | 100uF 6.3V 1206 | bulk cap for the amp | 1 | 0.09 | [LCSC](https://www.lcsc.com/product-detail/C15008.html) |
@@ -153,10 +159,10 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | **Passives** | | | | |
 | 100nF 0402 | capacitor | 10 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C1525.html) |
 | 10uF 0805 | capacitor | 6 | 0.41 | [LCSC](https://www.lcsc.com/product-detail/C15850.html) |
-| 1uF 0402 | capacitor | 3 | 0.02 | [LCSC](https://www.lcsc.com/product-detail/C52923.html) |
+| 1uF 0402 | capacitor | 7 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C52923.html) |
 | 22uF 0805 | capacitor | 4 | 0.95 | [LCSC](https://www.lcsc.com/product-detail/C45783.html) |
 | 10nF 0402 | capacitor | 2 | 0.01 | [LCSC](https://www.lcsc.com/product-detail/C15195.html) |
-| 2.2uF 0402 | capacitor | 3 | 0.01 | [LCSC](https://www.lcsc.com/product-detail/C12530.html) |
+| 2.2uF 0402 | capacitor | 7 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C12530.html) |
 | 2.2nF 0402 | capacitor | 2 | 0.01 | [LCSC](https://www.lcsc.com/product-detail/C1531.html) |
 | 2kΩ 0402 | resistor | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C4109.html) |
 | 1kΩ 0402 | resistor | 2 | 0.01 | [LCSC](https://www.lcsc.com/product-detail/C11702.html) |
@@ -182,11 +188,11 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | Economic PCBA setup | JLC places the bottom side | 1 | 8.24 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | stencil |  | 1 | 1.55 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | SMT assembly |  | 1 | 1.50 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| extended part fee |  | 9 | 27.81 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| extended part fee |  | 10 | 30.90 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | nitrogen reflow |  | 1 | 0.86 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| parts for the spare board |  | 1 | 8.73 | JLCPCB |
+| parts for the spare board |  | 1 | 9.20 | JLCPCB |
 | shipping | JLC, Global Standard | 1 | 18.32 | JLCPCB |
 | minimum quantities | parts I solder | 1 | 4.50 | LCSC |
 | shipping | LCSC, to Canada | 1 | 19.89 | LCSC |
 | shipping | AliExpress, only the speaker | 1 | 2.55 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
-| **Total with shipping** | | | **214.57** | |
+| **Total with shipping** | | | **218.60** | |

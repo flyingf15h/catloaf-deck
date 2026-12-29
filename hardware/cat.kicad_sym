@@ -1,5 +1,7 @@
-(kicad_symbol_lib (version 20241209) (generator "kicad_symbol_editor")
-(symbol "TP4056" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(kicad_symbol_lib
+	(version 20241209)
+	(generator "kicad_symbol_editor")
+	(symbol "TP4056" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)
 (property "Reference" "U" (at -7.62 8.89 0) (effects (font (size 1.27 1.27)) (justify left)))
 (property "Value" "TP4056" (at -7.62 -8.89 0) (effects (font (size 1.27 1.27)) (justify left)))
 (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -14,7 +16,7 @@
 (pin passive line (at -5.08 -10.16 90) (length 2.54) (name "PROG" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))
 (pin power_in line (at 2.54 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016)))))
 (pin passive line (at 5.08 -10.16 90) (length 2.54) (name "EP" (effects (font (size 1.016 1.016)))) (number "9" (effects (font (size 1.016 1.016)))))))
-(symbol "TPS61023" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+	(symbol "TPS61023" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)
 (property "Reference" "U" (at -7.62 8.89 0) (effects (font (size 1.27 1.27)) (justify left)))
 (property "Value" "TPS61023" (at -7.62 -8.89 0) (effects (font (size 1.27 1.27)) (justify left)))
 (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -26,7 +28,7 @@
 (pin input line (at 10.16 -5.08 180) (length 2.54) (name "FB" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016)))))
 (pin passive line (at 0 10.16 270) (length 2.54) (name "SW" (effects (font (size 1.016 1.016)))) (number "5" (effects (font (size 1.016 1.016)))))
 (pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.016 1.016)))) (number "4" (effects (font (size 1.016 1.016)))))))
-(symbol "FS8205A" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+	(symbol "FS8205A" (pin_names (offset 0.762)) (exclude_from_sim no) (in_bom yes) (on_board yes)
 (property "Reference" "Q" (at -7.62 6.35 0) (effects (font (size 1.27 1.27)) (justify left)))
 (property "Value" "FS8205A" (at -7.62 -6.35 0) (effects (font (size 1.27 1.27)) (justify left)))
 (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -38,212 +40,66 @@
 (pin passive line (at 2.54 7.62 270) (length 2.54) (name "G2" (effects (font (size 1.016 1.016)))) (number "4" (effects (font (size 1.016 1.016)))))
 (pin passive line (at -2.54 -7.62 90) (length 2.54) (name "D" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))
 (pin passive line (at 2.54 -7.62 90) (length 2.54) (name "D" (effects (font (size 1.016 1.016)))) (number "5" (effects (font (size 1.016 1.016)))))))
-(symbol "SKRHABE010"
-    (in_bom yes)
-    (on_board yes)
-    (property
+	(symbol "SKRHABE010"
+		(in_bom yes)
+		(on_board yes)
+		(property
       "Reference"
       "SW"
       (id 0)
       (at 0 12.70 0)
       (effects (font (size 1.27 1.27) ) )
     )
-    (property
+		(property
       "Value"
       "SKRHABE010"
       (id 1)
       (at 0 -12.70 0)
       (effects (font (size 1.27 1.27) ) )
     )
-    (property
+		(property
       "Footprint"
       "skrh:SW-SMD_SKRHABE010"
       (id 2)
       (at 0 -15.24 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (property
+		(property
       "Datasheet"
       "https://lcsc.com/product-detail/5-way-Tactile-Switchs_ALPS_SKRHABE010_SKRHABE010_C139794.html"
       (id 3)
       (at 0 -17.78 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (property
+		(property
       "Manufacturer"
       "ALPSALPINE(阿尔卑斯阿尔派)"
       (id 4)
       (at 0 -20.32 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (property
+		(property
       "MPN"
       "SKRHABE010"
       (id 5)
       (at 0 -22.86 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (property
+		(property
       "LCSC Part"
       "C139794"
       (id 6)
       (at 0 -25.40 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (property
+		(property
       "ki_keywords"
       "Multi-Directional Switches"
       (id 8)
       (at 0 -27.94 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (symbol "SKRHABE010_0_1"
-      (circle
-        (center 1.02 0.76)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle
-        (center -1.27 0.76)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle
-        (center -4.06 -0.00)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle
-        (center -2.54 -0.00)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle
-        (center 0.00 -0.00)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle
-        (center 1.02 -0.76)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle
-        (center -1.27 -0.76)
-        (radius 0.25)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -5.08 2.54) (xy -3.05 2.54) (xy -1.52 1.02)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 5.08 2.54) (xy 2.79 2.54) (xy 1.27 1.02)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -5.08 -0.00) (xy -4.32 -0.00)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -2.54 0.25) (xy -4.06 1.02)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -2.29 -0.00) (xy 5.08 -0.00)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 0.00 0.25) (xy -1.02 1.52)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -5.08 -2.54) (xy -3.05 -2.54) (xy -1.52 -1.02)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 5.08 -2.54) (xy 2.79 -2.54) (xy 1.27 -1.02)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (pin passive line
-        (at -10.16 2.54 0)
-        (length 5.08)
-        (name "A" (effects (font (size 1.27 1.27))))
-        (number "1" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at -10.16 -0.00 0)
-        (length 5.08)
-        (name "CEN" (effects (font (size 1.27 1.27))))
-        (number "2" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at -10.16 -2.54 0)
-        (length 5.08)
-        (name "C" (effects (font (size 1.27 1.27))))
-        (number "3" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at 10.16 2.54 180)
-        (length 5.08)
-        (name "D" (effects (font (size 1.27 1.27))))
-        (number "4" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at 10.16 -0.00 180)
-        (length 5.08)
-        (name "COM" (effects (font (size 1.27 1.27))))
-        (number "5" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at 10.16 -2.54 180)
-        (length 5.08)
-        (name "B" (effects (font (size 1.27 1.27))))
-        (number "6" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at 0.00 7.62 270)
-        (length 5.08)
-        (name "7" (effects (font (size 1.27 1.27))))
-        (number "7" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line
-        (at 0.00 -7.62 90)
-        (length 5.08)
-        (name "8" (effects (font (size 1.27 1.27))))
-        (number "8" (effects (font (size 1.27 1.27))))
-      )
-    )
-  )
+		(symbol "SKRHABE010_0_1" (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
+		(symbol "SKRHABE010_1_1" (pin passive line (at -10.16 2.54 0) (length 2.54) (name "UP" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 0 0) (length 2.54) (name "PRESS" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -2.54 0) (length 2.54) (name "DOWN" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 2.54 180) (length 2.54) (name "LEFT" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 0 180) (length 2.54) (name "COM" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 -2.54 180) (length 2.54) (name "RIGHT" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 7.62 270) (length 2.54) (name "MP" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -7.62 90) (length 2.54) (name "MP" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))))
+	)
 )
