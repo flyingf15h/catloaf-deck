@@ -2,7 +2,7 @@
 title: "Catloaf Music Player"
 github: "https://github.com/flyingf15h/catloaf-deck"
 created_at: "2026-12-01"
-total_time: "53h"
+total_time: "55h"
 ---
 
 # December 1, 2026: project vision
@@ -346,3 +346,13 @@ I also wrote some code for the LED matrix to have eyes for the cat. I drew the e
 ![](https://fabricate.hackclub-assets.com/3ed7d9e2e5c21ca7de90562369f06e2838befb2ef6f55a3f85c268bb93ec35b7/image-png/image.png)
 
 **Total time spent: 1h 30m**
+
+# December 29, 2026: Final polishing
+
+I forgot using a special color means I can't get the pcb on economic from JLC so I had to switch it back to green... I also switched some components that were out of stock, most notably the speaker from a Dayton CE32A-4 to a random Aliexpress one that I'll just solder directly to the board. I also added missing parts, solder, flux, and tweezers to the BOM since I'll need to solder the 84 leds (yikes).
+
+For last polishing, I cleaned up some labels in the schematic and silkscreen and fixed my electronics in the assembly cad being 20mm below the board in the last save. Everything should finally be ready for submission!
+
+![](images/pcb_back.png)
+
+**Total time spent: 2h**
