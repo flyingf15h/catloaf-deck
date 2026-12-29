@@ -127,7 +127,6 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | PCM5100A | DAC for the headphone jack | 1 | 1.95 | [LCSC](https://www.lcsc.com/product-detail/C131154.html) |
 | MAX98357A | speaker amp | 1 | 1.33 | [LCSC](https://www.lcsc.com/product-detail/C910544.html) |
 | CUI SJ1-3525N | 3.5mm headphone jack | 1 | 1.58 | [LCSC](https://www.lcsc.com/product-detail/C20182915.html) |
-| Molex PicoBlade 53261-0271 | speaker connector | 1 | 0.15 | [LCSC](https://www.lcsc.com/product-detail/C177225.html) |
 | 100uF 6.3V 1206 | bulk cap for the amp | 1 | 0.09 | [LCSC](https://www.lcsc.com/product-detail/C15008.html) |
 | **LED matrix** | | | | |
 | IS31FL3731 | drives the LED matrix | 1 | 1.38 | [LCSC](https://www.lcsc.com/product-detail/C191206.html) |
@@ -163,23 +162,21 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | M2.5 x 6mm self tapping screw | holds the board down in the case | 1 | 2.65 | [AliExpress](https://www.aliexpress.com/item/1005013258767346.html) |
 | Kailh Choc V1 switch | prev / next / play keys | 1 | 5.09 | [AliExpress](https://www.aliexpress.com/item/1005006068060256.html) |
 | Choc V1 keycaps | caps for the 3 keys | 1 | 5.59 | [AliExpress](https://www.aliexpress.com/item/1005009278324475.html) |
-| MX1.25 2 pin cable, 10cm | speaker to the board | 1 | 1.75 | [AliExpress](https://www.aliexpress.com/item/1005007277110532.html) |
 | 32GB microSD card | holds the MP3s | 1 | 8.51 | [AliExpress](https://www.aliexpress.com/item/1005007498167692.html) |
 | **JLC** | | | | |
 | 4 layer PCB | 5 pcs | 1 | 34.50 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | Economic PCBA setup | JLC places the bottom side | 1 | 8.24 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | stencil |  | 1 | 1.55 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | SMT assembly |  | 1 | 1.50 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| extended part fee |  | 11 | 33.99 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
+| extended part fee |  | 9 | 27.81 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | nitrogen reflow |  | 1 | 0.86 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| parts for the spare board |  | 1 | 10.08 | [JLCPCB](https://cart.jlcpcb.com/quote) |
-| shipping | JLC, Global Standard | 1 | 18.79 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| parts for the spare board |  | 1 | 8.73 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| shipping | JLC, Global Standard | 1 | 18.32 | [JLCPCB](https://cart.jlcpcb.com/quote) |
 | coupon |  | 1 | -6.00 | [JLCPCB](https://cart.jlcpcb.com/quote) |
-| minimum quantities | parts I solder | 1 | 3.07 | [LCSC](https://www.lcsc.com/cart) |
-| spare headphone jack | gets rid of the $3 LCSC handling fee | 1 | 1.58 | [LCSC](https://www.lcsc.com/product-detail/C20182915.html) |
-| shipping | LCSC, to Canada | 1 | 19.79 | [LCSC](https://www.lcsc.com/cart) |
+| minimum quantities | parts I solder | 1 | 4.50 | [LCSC](https://www.lcsc.com/cart) |
+| shipping | LCSC, to Canada | 1 | 19.89 | [LCSC](https://www.lcsc.com/cart) |
 | shipping | AliExpress, only the speaker | 1 | 2.55 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
-| **Total with shipping** | | | **206.31** | |
+| **Total with shipping** | | | **196.36** | |
 
 </details>
 

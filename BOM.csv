@@ -20,12 +20,11 @@ USB-C power + battery,,,,,,,,,,
 ,SS34,diodes for the power path and usb-c headphones,2,0.035,0.07,LCSC,C8678,https://www.lcsc.com/product-detail/C8678.html,JLC,
 ,AO3401A,P-MOSFETs for the power switches,4,0.102,0.41,LCSC,C15127,https://www.lcsc.com/product-detail/C15127.html,JLC,
 ,2N7002,turns on 5V for usb-c headphones,1,0.0153,0.02,LCSC,C8545,https://www.lcsc.com/product-detail/C8545.html,JLC,basic part
-,MSK12C02 slide switch,power switch,1,0.062,0.06,LCSC,C431540,https://www.lcsc.com/product-detail/C431540.html,JLC,
+,MSK12C02 slide switch,power switch,1,0.062,0.06,LCSC,C431540,https://www.lcsc.com/product-detail/C431540.html,me,
 Audio,,,,,,,,,,
 ,PCM5100A,DAC for the headphone jack,1,1.95,1.95,LCSC,C131154,https://www.lcsc.com/product-detail/C131154.html,JLC,"same pinout as the PCM5102A in the schematic, which is out of stock"
 ,MAX98357A,speaker amp,1,1.33,1.33,LCSC,C910544,https://www.lcsc.com/product-detail/C910544.html,JLC,
 ,CUI SJ1-3525N,3.5mm headphone jack,1,1.58,1.58,LCSC,C20182915,https://www.lcsc.com/product-detail/C20182915.html,me,LCSC only has ~170
-,Molex PicoBlade 53261-0271,speaker connector,1,0.148,0.15,LCSC,C177225,https://www.lcsc.com/product-detail/C177225.html,JLC,
 ,100uF 6.3V 1206,bulk cap for the amp,1,0.0875,0.09,LCSC,C15008,https://www.lcsc.com/product-detail/C15008.html,JLC,"basic part, replaced the electrolytic"
 LED matrix,,,,,,,,,,
 ,IS31FL3731,drives the LED matrix,1,1.38,1.38,LCSC,C191206,https://www.lcsc.com/product-detail/C191206.html,JLC,
@@ -56,25 +55,23 @@ Passives,,,,,,,,,,
 ,20kΩ 0402,resistor,1,0.001,0.00,LCSC,C25765,https://www.lcsc.com/product-detail/C25765.html,me,top side
 Not on the board,,,,,,,,,,
 ,"LiPo battery 2000mAh, 103450, JST PH 2.0",,1,8.78,8.78,AliExpress,1005008129110763,https://www.aliexpress.com/item/1005008129110763.html,,"C$12.58, check the red wire lines up with + on BT1 before plugging in"
-,"1.25"" full range speaker, 34mm","speaker, 4 ohm 3W",1,9.92,9.92,AliExpress,1005010510904231,https://www.aliexpress.com/item/1005010510904231.html,,"C$14.20, comes as a pair, need 1, 14mm deep"
+,"1.25"" full range speaker, 34mm","speaker, 4 ohm 3W",1,9.92,9.92,AliExpress,1005010510904231,https://www.aliexpress.com/item/1005010510904231.html,,"C$14.20, comes as a pair, need 1, 14mm deep, wires solder straight to J2"
 ,"2"" ST7789 IPS screen module, 240x320, 8 pin",color screen,1,5.93,5.93,AliExpress,1005012615180387,https://www.aliexpress.com/item/1005012615180387.html,,"C$8.49, pins should read GND VCC SCL SDA RES DC CS BLK, J5 is wired for that"
 ,M2.5 x 6mm self tapping screw,holds the board down in the case,1,2.65,2.65,AliExpress,1005013258767346,https://www.aliexpress.com/item/1005013258767346.html,,"100 pack, need 4, pan head, cuts its own thread in the 2.2mm holes in the printed posts"
 ,Kailh Choc V1 switch,prev / next / play keys,1,5.09,5.09,AliExpress,1005006068060256,https://www.aliexpress.com/item/1005006068060256.html,,"C$7.29, 3 pack, brown"
 ,Choc V1 keycaps,caps for the 3 keys,1,5.59,5.59,AliExpress,1005009278324475,https://www.aliexpress.com/item/1005009278324475.html,,"C$8.00, 10 pack, black, need 3"
-,"MX1.25 2 pin cable, 10cm",speaker to the board,1,1.75,1.75,AliExpress,1005007277110532,https://www.aliexpress.com/item/1005007277110532.html,,"C$2.51, 10 pack, same plug as PicoBlade, solder the wires to the speaker"
 ,32GB microSD card,holds the MP3s,1,8.51,8.51,AliExpress,1005007498167692,https://www.aliexpress.com/item/1005007498167692.html,,"C$12.18, SanDisk Ultra"
 JLC,,,,,,,,,,
 ,4 layer PCB,5 pcs,1,34.50,34.50,JLCPCB,,https://cart.jlcpcb.com/quote,,"green, black costs more and needs standard assembly"
 ,Economic PCBA setup,JLC places the bottom side,1,8.24,8.24,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,2 boards is the minimum
 ,stencil,,1,1.55,1.55,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,
 ,SMT assembly,,1,1.50,1.50,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,
-,extended part fee,,11,3.09,33.99,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,"11 extended parts on the bottom, basic and preferred parts are free"
+,extended part fee,,9,3.09,27.81,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,"9 extended parts on the bottom, basic and preferred parts are free"
 ,nitrogen reflow,,1,0.86,0.86,JLCPCB,,https://jlcpcb.com/help/article/pcb-assembly-price,,
-,parts for the spare board,,1,10.08,10.08,JLCPCB,,https://cart.jlcpcb.com/quote,,you pay for parts on both boards
-,shipping,"JLC, Global Standard",1,18.79,18.79,JLCPCB,,https://cart.jlcpcb.com/quote,,
+,parts for the spare board,,1,8.73,8.73,JLCPCB,,https://cart.jlcpcb.com/quote,,you pay for parts on both boards
+,shipping,"JLC, Global Standard",1,18.32,18.32,JLCPCB,,https://cart.jlcpcb.com/quote,,
 ,coupon,,1,-6.00,-6.00,JLCPCB,,https://cart.jlcpcb.com/quote,,
-,minimum quantities,parts I solder,1,3.07,3.07,LCSC,,https://www.lcsc.com/cart,,"resistors, caps and LEDs only come in 50s or 100s"
-,spare headphone jack,gets rid of the $3 LCSC handling fee,1,1.58,1.58,LCSC,C20182915,https://www.lcsc.com/product-detail/C20182915.html,,
-,shipping,"LCSC, to Canada",1,19.79,19.79,LCSC,,https://www.lcsc.com/cart,,
+,minimum quantities,parts I solder,1,4.50,4.50,LCSC,,https://www.lcsc.com/cart,,"resistors, caps and LEDs only come in 50s or 100s, 30 switches gets rid of the $3 handling fee"
+,shipping,"LCSC, to Canada",1,19.89,19.89,LCSC,,https://www.lcsc.com/cart,,
 ,shipping,"AliExpress, only the speaker",1,2.55,2.55,AliExpress,,https://www.aliexpress.com/item/1005010510904231.html,,C$3.65
-Total,,,,,206.31,,,,,
+Total,,,,,196.36,,,,,
