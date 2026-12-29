@@ -5,7 +5,8 @@
 	(uuid "775dcdbc-9782-40d5-a56d-ee86e79edd82")
 	(paper "A2")
 	(title_block
-		(date "2026-12-25")
+		(title "catloaf-deck")
+		(date "2026-12-29")
 		(rev "2")
 		(comment 1 "esp32-s3 player, max98357a mono, 12x7 led matrix, microsd, st7789")
 	)
@@ -9366,7 +9367,7 @@
 		)
 		(uuid "99defb69-9ef5-4ce4-b009-fc8e6b560d96")
 	)
-	(text "3.5 mm DAC (PCM5102A, shares the I2S bus)"
+	(text "3.5 mm DAC (PCM5100A, shares the I2S bus)"
 		(exclude_from_sim no)
 		(at 510.54 31.75 0)
 		(effects
@@ -10864,7 +10865,7 @@
 		(uuid "a2c73f31-b9b3-4061-8733-4800d2a0267b")
 	)
 	(label "VBUS_CONN"
-		(at 485.14 109.22 0)
+		(at 187.96 328.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12261,7 +12262,7 @@
 	)
 	(wire
 		(pts
-			(xy 485.14 109.22) (xy 487.68 109.22)
+			(xy 187.96 328.93) (xy 190.5 328.93)
 		)
 		(stroke
 			(width 0)
@@ -13181,7 +13182,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 55.88) (xy 162.56 55.88)
+			(xy 134.62 55.88) (xy 160.02 55.88)
 		)
 		(stroke
 			(width 0)
@@ -14410,7 +14411,7 @@
 		(uuid "3f64216a-cf70-4a0f-93f1-ad954dc972d9")
 	)
 	(label "~{CHRG}"
-		(at 162.56 55.88 0)
+		(at 160.02 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14440,7 +14441,7 @@
 		(uuid "4da61826-41ab-46f8-9d62-ac07d1bb8cf9")
 	)
 	(label "LCD_RST"
-		(at 60.96 119.38 0)
+		(at 63.5 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16683,7 +16684,7 @@
 		(dnp no)
 		(uuid "2834a09a-41fb-4113-bfb9-1c476d560393")
 		(property "Reference" "R13"
-			(at 63.5 114.3 0)
+			(at 63.5 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16692,7 +16693,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 63.5 116.84 0)
+			(at 63.5 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17804,7 +17805,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 487.68 113.03 0)
+		(at 190.5 332.74 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17812,7 +17813,7 @@
 		(dnp no)
 		(uuid "400c764c-a838-4480-9260-ffc5cbe24010")
 		(property "Reference" "C36"
-			(at 485.09 112.4 0)
+			(at 187.91 332.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17821,7 +17822,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 485.09 114.94 0)
+			(at 187.91 334.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17830,7 +17831,7 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 485.09 114.94 0)
+			(at 187.91 334.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17839,7 +17840,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 487.68 113.03 0)
+			(at 190.5 332.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17848,7 +17849,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 487.68 113.03 0)
+			(at 190.5 332.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17857,7 +17858,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 487.68 113.03 0)
+			(at 190.5 332.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17889,19 +17890,21 @@
 		(dnp no)
 		(uuid "4331e1dc-ae68-4f2d-bf44-1da697b3ac48")
 		(property "Reference" "SW1"
-			(at 337.82 24.13 0)
+			(at 346.71 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "MSK12C02 power"
-			(at 337.82 26.67 0)
+			(at 346.71 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "LCSC" "C431540"
@@ -18168,7 +18171,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 487.68 116.84 0)
+		(at 190.5 336.55 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -18176,7 +18179,7 @@
 		(dnp no)
 		(uuid "4aa8e985-23e7-4b07-87f0-18770cfb3a9c")
 		(property "Reference" "#PWR97"
-			(at 487.68 123.19 0)
+			(at 190.5 342.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18185,7 +18188,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 487.68 120.65 0)
+			(at 190.5 340.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18193,7 +18196,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 487.68 116.84 0)
+			(at 190.5 336.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18202,7 +18205,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 487.68 116.84 0)
+			(at 190.5 336.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18211,7 +18214,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 487.68 116.84 0)
+			(at 190.5 336.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20189,21 +20192,21 @@
 		(dnp no)
 		(uuid "7f44358d-aecd-43cf-85bd-e01e59eae4f1")
 		(property "Reference" "C1"
-			(at 101.6 55.88 0)
+			(at 106.68 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "10u"
-			(at 101.6 58.42 0)
+			(at 106.68 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
@@ -20351,7 +20354,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PCM5102A"
+		(property "Value" "PCM5100A"
 			(at 525.78 86.36 0)
 			(effects
 				(font
@@ -20360,7 +20363,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C107671"
+		(property "LCSC" "C131154"
 			(at 525.78 86.36 0)
 			(effects
 				(font
@@ -26295,7 +26298,7 @@
 		(at 193.04 144.78 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "fbc48327-0b84-40e9-b3af-246ed2798074")
@@ -26308,7 +26311,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SPK Dayton CE32A-4"
+		(property "Value" "speaker 4 ohm"
 			(at 190.5 149.86 0)
 			(effects
 				(font
@@ -26335,7 +26338,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C177225"
+		(property "LCSC" ""
 			(at 193.04 144.78 0)
 			(effects
 				(font
@@ -26386,7 +26389,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 345.44 100.33 0)
+			(at 349.25 98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26557,22 +26560,82 @@
 			)
 		)
 	)
-	(symbol (lib_id "cat:SKRHABE010") (at 50.8 203.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c6fbc232-6d7c-432a-8aa7-da1270c54e3e")(property "Reference" "SW9" (at 50.8 193.2 0) (effects (font (size 1.27 1.27))))(property "Value" "SKRHABE010 joystick" (at 50.8 213.2 0) (effects (font (size 1.27 1.27))))(property "LCSC" "C139794" (at 50.8 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Footprint" "cat:SW_Alps_SKRHABE010" (at 50.8 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "5-way navigation switch" (at 50.8 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "634aeb0a-04a4-4a95-aa69-e27e7eed311b"))(pin "2" (uuid "8bba7f67-832b-4ba2-b54e-4302924fbb2f"))(pin "3" (uuid "7422cda9-2e8a-447b-8ac3-db45f04e53de"))(pin "4" (uuid "9f29e416-c3fd-4620-8399-b2bb06cdf24d"))(pin "5" (uuid "bafb28cf-bff6-4c67-814b-9d0b6e27f97c"))(pin "6" (uuid "ce6febce-7a74-49d1-84bd-295f89442e2f"))(pin "7" (uuid "05aaddf4-2ea4-4270-b0e6-3a4ac4132caa"))(pin "8" (uuid "0d13b1c7-5cd9-406e-8ae5-44e08942d066"))(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "SW9") (unit 1)))))
-(label "KEY_UP" (at 40.64 200.66 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "86abb78a-3f5b-4ed1-a3af-6f4c76f85454"))
-(label "KEY_PLAY" (at 40.64 203.20 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bdc2d9b8-e7cc-4808-8778-9c2dc1d0d49d"))
-(label "KEY_DOWN" (at 40.64 205.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "df4553ae-5996-4ff2-a966-d7093122189a"))
-(label "KEY_LEFT" (at 60.96 200.66 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "47ddb3fc-aaa6-4f3f-b2b9-b3563ec00597"))
-(label "KEY_RIGHT" (at 60.96 205.74 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "317677e2-b637-4bdf-9ba5-ebcfb2d2a402"))
-(symbol (lib_id "power:GND") (at 60.96 203.20 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "969ec550-2120-4e94-860f-5d05091c83fa")(property "Reference" "#PWR095003" (at 60.959999999999994 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 60.959999999999994 206.2 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 60.959999999999994 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 60.959999999999994 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 60.959999999999994 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "1b7b9728-6e38-45b9-8a3e-85900fb8041e"))(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR095003") (unit 1)))))
-(symbol (lib_id "power:GND") (at 50.80 210.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8f4b0d9c-2298-4bab-8f59-d8eeaf7e9023")(property "Reference" "#PWR095000" (at 50.8 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 50.8 213.82 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 50.8 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 50.8 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "07fd41de-ef34-4380-8743-b5b81ab93ad8"))(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR095000") (unit 1)))))
-(wire (pts (xy 50.8 195.57999999999998) (xy 55.879999999999995 195.57999999999998)) (stroke (width 0) (type default)) (uuid "777f62eb-3f0f-48d6-ae14-44ffce777daf"))
-(wire (pts (xy 55.879999999999995 195.57999999999998) (xy 55.879999999999995 203.2)) (stroke (width 0) (type default)) (uuid "3dd1b578-af7a-4c5e-b73d-2b2d57235892"))
-(wire (pts (xy 55.879999999999995 203.2) (xy 60.959999999999994 203.2)) (stroke (width 0) (type default)) (uuid "ea6ff63c-2606-43eb-a4be-9cf2d9427252"))
-(junction (at 55.879999999999995 203.2) (diameter 0) (color 0 0 0 0) (uuid "0152bd16-395b-45e7-a897-91c7d55cd86b"))
+	(symbol (lib_id "cat:SKRHABE010") (at 50.8 218.44 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c6fbc232-6d7c-432a-8aa7-da1270c54e3e")(property "Reference" "SW9" (at 50.8 204.47 0) (effects (font (size 1.27 1.27))))(property "Value" "SKRHABE010 joystick" (at 50.8 207.01 0) (effects (font (size 1.27 1.27))))(property "LCSC" "C139794" (at 50.8 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Footprint" "cat:SW_Alps_SKRHABE010" (at 50.8 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "5-way navigation switch" (at 50.8 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "634aeb0a-04a4-4a95-aa69-e27e7eed311b"))(pin "2" (uuid "8bba7f67-832b-4ba2-b54e-4302924fbb2f"))(pin "3" (uuid "7422cda9-2e8a-447b-8ac3-db45f04e53de"))(pin "4" (uuid "9f29e416-c3fd-4620-8399-b2bb06cdf24d"))(pin "5" (uuid "bafb28cf-bff6-4c67-814b-9d0b6e27f97c"))(pin "6" (uuid "ce6febce-7a74-49d1-84bd-295f89442e2f"))(pin "7" (uuid "05aaddf4-2ea4-4270-b0e6-3a4ac4132caa"))(pin "8" (uuid "0d13b1c7-5cd9-406e-8ae5-44e08942d066"))(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "SW9") (unit 1)))))
+(label "KEY_UP" (at 40.64 215.9 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "86abb78a-3f5b-4ed1-a3af-6f4c76f85454"))
+(label "KEY_PLAY" (at 40.64 218.44 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bdc2d9b8-e7cc-4808-8778-9c2dc1d0d49d"))
+(label "KEY_DOWN" (at 40.64 220.98 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "df4553ae-5996-4ff2-a966-d7093122189a"))
+(label "KEY_LEFT" (at 60.96 215.9 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "47ddb3fc-aaa6-4f3f-b2b9-b3563ec00597"))
+(label "KEY_RIGHT" (at 60.96 220.98 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "317677e2-b637-4bdf-9ba5-ebcfb2d2a402"))
+(symbol (lib_id "power:GND") (at 55.88 210.82 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "969ec550-2120-4e94-860f-5d05091c83fa")(property "Reference" "#PWR095003" (at 60.96 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 60.5 209.2 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 60.96 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 60.96 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 60.96 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "1b7b9728-6e38-45b9-8a3e-85900fb8041e"))(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR095003") (unit 1)))))
+(symbol (lib_id "power:GND") (at 50.8 226.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8f4b0d9c-2298-4bab-8f59-d8eeaf7e9023")(property "Reference" "#PWR095000" (at 50.8 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 50.8 229.06 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 50.8 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 50.8 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "07fd41de-ef34-4380-8743-b5b81ab93ad8"))(instances (project "spotify_cat" (path "/775dcdbc-9782-40d5-a56d-ee86e79edd82" (reference "#PWR095000") (unit 1)))))
+(wire (pts (xy 50.8 210.82) (xy 55.88 210.82)) (stroke (width 0) (type default)) (uuid "777f62eb-3f0f-48d6-ae14-44ffce777daf"))
+(wire (pts (xy 55.88 210.82) (xy 55.88 218.44)) (stroke (width 0) (type default)) (uuid "3dd1b578-af7a-4c5e-b73d-2b2d57235892"))
+(wire (pts (xy 55.88 218.44) (xy 60.96 218.44)) (stroke (width 0) (type default)) (uuid "ea6ff63c-2606-43eb-a4be-9cf2d9427252"))
+(junction (at 55.88 218.44) (diameter 0) (color 0 0 0 0) (uuid "0152bd16-395b-45e7-a897-91c7d55cd86b"))
 (sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
 	(embedded_fonts no)
+	(rectangle
+		(start 12.7 199.39)
+		(end 87.63 275.59)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 1dc172ac-d87f-48f5-8e28-d3ad2ba2efa9)
+	)
+	(rectangle
+		(start 90.17 199.39)
+		(end 168.91 275.59)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 1dc172ac-d87f-48f5-8e28-d3ad2ba2efa9)
+	)
+	(rectangle
+		(start 171.45 199.39)
+		(end 226.06 275.59)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 1dc172ac-d87f-48f5-8e28-d3ad2ba2efa9)
+	)
+	(rectangle
+		(start 228.6 199.39)
+		(end 302.26 275.59)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 1dc172ac-d87f-48f5-8e28-d3ad2ba2efa9)
+	)
+	(rectangle
+		(start 12.7 278.13)
+		(end 67.31 351.79)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 1dc172ac-d87f-48f5-8e28-d3ad2ba2efa9)
+	)
 )

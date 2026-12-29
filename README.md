@@ -61,7 +61,7 @@ The board is 4 layers with LEDs and controls on the front and everything else on
 - TPS61023 *5V boost for the amp and LEDs*
 - AO3401A x2 + SS34 *sends 5V out of the USB-C port for headphones*
 - MAX98357A *speaker amp*
-- PCM5102A *DAC for the headphone jack*
+- PCM5100A *DAC for the headphone jack*
 - IS31FL3731 *LED driver*
 - microSD slot
 - ST7789 2" screen
@@ -78,6 +78,8 @@ Screen, battery and speaker are off the board
 
 [WIP firmware](firmware/catloaf). Currently you can play songs from the microSD card, use the keys and volume knob for playback and volume control, view the current song and play time on the screen, and connect USB-C headphones. It also drives the LED matrix (just shows eyes right now) and allows you to upload songs to the microSD card via USB drive from a computer.
 
+I will add joystick up/down, the push button on the volume knob and the battery level, which are wired up on the board but not in the code yet.
+
 ## Libraries and references
 
 - ESP32-audioI2S schreibfaul1 - https://github.com/schreibfaul1/ESP32-audioI2S
@@ -91,6 +93,10 @@ Screen, battery and speaker are off the board
 ## Journal
 
 The full journal is in [JOURNAL.md](JOURNAL.md).
+
+## AI assistance
+
+AI assistance was used in code and debugging.
 
 ## BOM
 
@@ -135,10 +141,10 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | 1x8 female header 2.54mm | screen plugs in here | 1 | 0.23 | [LCSC](https://www.lcsc.com/product-detail/C5159938.html) |
 | Hirose DM3AT microSD slot | music storage | 1 | 1.40 | [LCSC](https://www.lcsc.com/product-detail/C114218.html) |
 | **Controls** | | | | |
-| Kailh Choc hotswap socket | prev / next / play keys | 1 | 3.16 | [AliExpress](https://www.aliexpress.com/item/1005011887359428.html) |
+| Kailh Choc hotswap socket | prev / next / play keys | 1 (5 pack) | 3.16 | [AliExpress](https://www.aliexpress.com/item/1005011887359428.html) |
 | Alps SKRHABE010 | 5 way joystick | 1 | 0.78 | [LCSC](https://www.lcsc.com/product-detail/C139794.html) |
 | EC11E encoder with push switch | volume encoder | 1 | 2.55 | [LCSC](https://www.lcsc.com/product-detail/C370986.html) |
-| Plastic encoder knob, D-shaft | fits on the volume encoder | 1 | 4.27 | [AliExpress](https://www.aliexpress.com/item/1005004430070602.html) |
+| Plastic encoder knob, D-shaft | fits on the volume encoder | 1 (10 pack) | 4.27 | [AliExpress](https://www.aliexpress.com/item/1005004430070602.html) |
 | **Passives** | | | | |
 | 100nF 0402 | capacitor | 10 | 0.04 | [LCSC](https://www.lcsc.com/product-detail/C1525.html) |
 | 10uF 0805 | capacitor | 6 | 0.41 | [LCSC](https://www.lcsc.com/product-detail/C15850.html) |
@@ -157,31 +163,27 @@ Prices are in USD. The full version with part numbers and notes is in [BOM.csv](
 | 20kΩ 0402 | resistor | 1 | 0.00 | [LCSC](https://www.lcsc.com/product-detail/C25765.html) |
 | **Not on the board** | | | | |
 | LiPo battery 2000mAh, 103450, JST PH 2.0 |  | 1 | 8.78 | [AliExpress](https://www.aliexpress.com/item/1005008129110763.html) |
-| 1.25" full range speaker, 34mm | speaker, 4 ohm 3W | 1 | 9.92 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
+| 1.25" full range speaker, 34mm | speaker, 4 ohm 3W | 1 (pair) | 9.92 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
 | 2" ST7789 IPS screen module, 240x320, 8 pin | color screen | 1 | 5.93 | [AliExpress](https://www.aliexpress.com/item/1005012615180387.html) |
-| M2.5 x 6mm self tapping screw | holds the board down in the case | 1 | 2.65 | [AliExpress](https://www.aliexpress.com/item/1005013258767346.html) |
-| Kailh Choc V1 switch | prev / next / play keys | 1 | 5.09 | [AliExpress](https://www.aliexpress.com/item/1005006068060256.html) |
-| Choc V1 keycaps | caps for the 3 keys | 1 | 5.59 | [AliExpress](https://www.aliexpress.com/item/1005009278324475.html) |
+| M2.5 x 6mm self tapping screw | holds the board down in the case | 1 (100 pack) | 2.65 | [AliExpress](https://www.aliexpress.com/item/1005013258767346.html) |
+| Kailh Choc V1 switch | prev / next / play keys | 1 (3 pack) | 5.09 | [AliExpress](https://www.aliexpress.com/item/1005006068060256.html) |
+| Choc V1 keycaps | caps for the 3 keys | 1 (10 pack) | 5.59 | [AliExpress](https://www.aliexpress.com/item/1005009278324475.html) |
 | 32GB microSD card | holds the MP3s | 1 | 8.51 | [AliExpress](https://www.aliexpress.com/item/1005007498167692.html) |
 | Solder wire 0.6mm | 63/37 rosin core, 50g | 1 | 5.23 | [AliExpress](https://www.aliexpress.com/item/32889029087.html) |
 | No clean flux 10cc | for the LEDs and ESP32 | 1 | 4.05 | [AliExpress](https://www.aliexpress.com/item/1005013542671341.html) |
 | ESD-11 tweezers | placing the LEDs | 1 | 2.93 | [AliExpress](https://www.aliexpress.com/item/4000998904611.html) |
 | **JLC** | | | | |
-| 4 layer PCB | 5 pcs | 1 | 34.50 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| 4 layer PCB | 5 pcs | 1 | 34.50 | JLCPCB |
 | Economic PCBA setup | JLC places the bottom side | 1 | 8.24 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | stencil |  | 1 | 1.55 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | SMT assembly |  | 1 | 1.50 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | extended part fee |  | 9 | 27.81 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
 | nitrogen reflow |  | 1 | 0.86 | [JLCPCB](https://jlcpcb.com/help/article/pcb-assembly-price) |
-| parts for the spare board |  | 1 | 8.73 | [JLCPCB](https://cart.jlcpcb.com/quote) |
-| shipping | JLC, Global Standard | 1 | 18.32 | [JLCPCB](https://cart.jlcpcb.com/quote) |
-| minimum quantities | parts I solder | 1 | 4.50 | [LCSC](https://www.lcsc.com/cart) |
-| shipping | LCSC, to Canada | 1 | 19.89 | [LCSC](https://www.lcsc.com/cart) |
+| parts for the spare board |  | 1 | 8.73 | JLCPCB |
+| shipping | JLC, Global Standard | 1 | 18.32 | JLCPCB |
+| minimum quantities | parts I solder | 1 | 4.50 | LCSC |
+| shipping | LCSC, to Canada | 1 | 19.89 | LCSC |
 | shipping | AliExpress, only the speaker | 1 | 2.55 | [AliExpress](https://www.aliexpress.com/item/1005010510904231.html) |
 | **Total with shipping** | | | **214.57** | |
 
 </details>
-
-## AI assistance
-
-AI assistance was used in code and debugging.
