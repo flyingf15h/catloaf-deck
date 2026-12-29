@@ -2,26 +2,13 @@
 
 A cat-shaped music player and speaker built around a custom 4-layer PCB which the ESP32-S3, battery charger + protection, 3V3 regulator, 5V boost converter, speaker amp, headphone DAC and LED matrix driver are wired to.
 
+
 The music player plays MP3s from a microSD card through its speaker or wired headphones using either USB-C or a headphone jack. The front has a 2-inch screen, an 84-LED matrix, three mechanical keys, a joystick and a volume knob. The components on the back are contained inside a custom case beneath the board.
+
 
 I made this because I wanted a portable multiuse music player x macropad that I could repurpose for other functions if I ever got tired of a music player. The board outline is shaped after Pusheen.
 
-![full assembly](images/assembly.png)
-
-## CAD
-
-The case is an open top tray to contain the electronics beneath the main board. The board screws onto four posts, and there are cutouts for USB-C, the power switch and the microSD card. The speaker and battery will be held in place with foam tape.
-
-- FreeCAD source: [CAD/case.FCStd](CAD/case.FCStd)
-- Full assembly: [CAD/assembly.step](CAD/assembly.step)
-- Case only: [CAD/case.step](CAD/case.step), [CAD/case.stl](CAD/case.stl)
-- Joystick cap: [CAD/joystick_cap.FCStd](CAD/joystick_cap.FCStd), [CAD/joystick_cap.step](CAD/joystick_cap.step), [CAD/joystick_cap.stl](CAD/joystick_cap.stl)
-
-![case](images/case_render.png)
-
-Exploded view:
-
-![exploded view](images/exploded.png)
+<img src="images/assembly.png" alt="full assembly" width="60%">
 
 ## Schematic
 
@@ -51,25 +38,28 @@ LED matrix:
 
 ## PCB
 
-KiCad files and [gerbers](hardware/gerbers.zip) are in [hardware](hardware).
+KiCad files and gerbers are in [hardware](hardware). The board is 4 layers with LEDs and controls on the front and everything else on the back. 
 
-![pcb front](images/pcb_front.png)
-![pcb back](images/pcb_back.png)
+<img src="images/pcb_front.png" alt="pcb front" width="48%">
+<img src="images/pcb_back.png" alt="pcb back" width="48%">
 
-The board is 4 layers with LEDs and controls on the front and everything else on the back. 
+Layout:
+
+<img src="images/layout_front.png" alt="front layout in KiCad" width="48%">
+<img src="images/layout_back.png" alt="back layout in KiCad" width="48%">
 
 **Components**
-- ESP32-S3-WROOM-1 (N8R2) *main chip*
-- TP4056 *charges the battery from USB-C*
-- DW01A + HJ8205 *battery protection*
-- SRV05-4 *ESD protection on USB*
-- ME6211 *3.3V regulator*
-- TPS61023 *5V boost for the amp and LEDs*
-- AO3401A x2 + SS34 *sends 5V out of the USB-C port for headphones*
-- MAX98357A *speaker amp*
-- PCM5100A *DAC for the headphone jack*
-- PAM8908 *headphone amp*
-- IS31FL3731 *LED driver*
+- ESP32-S3-WROOM-1 (N8R2), main chip
+- TP4056, charges the battery from USB-C
+- DW01A + HJ8205, battery protection
+- SRV05-4, ESD protection on USB
+- ME6211, 3.3V regulator
+- TPS61023, 5V boost for the amp and LEDs
+- AO3401A x2 + SS34, sends 5V out of the USB-C port for headphones
+- MAX98357A, speaker amp
+- PCM5100A, DAC for the headphone jack
+- PAM8908, headphone amp
+- IS31FL3731, LED driver
 - microSD slot
 - ST7789 2" screen
 - previous, play, next keys
@@ -79,13 +69,28 @@ The board is 4 layers with LEDs and controls on the front and everything else on
 
 Screen, battery and speaker are off the board
 
-![wiring diagram](images/wiring.png)
+<img src="images/wiring.png" alt="wiring diagram" width="60%">
+
+## CAD
+
+The case is an open top tray to contain the electronics beneath the main board. The board screws onto four posts, and there are cutouts for USB-C, the power switch and the microSD card. The speaker and battery will be held in place with foam tape.
+
+- FreeCAD source: [CAD/case.FCStd](CAD/case.FCStd)
+- Full assembly: [CAD/assembly.step](CAD/assembly.step)
+- Case only: [CAD/case.step](CAD/case.step), [CAD/case.stl](CAD/case.stl)
+- Joystick cap: [CAD/joystick_cap.FCStd](CAD/joystick_cap.FCStd), [CAD/joystick_cap.step](CAD/joystick_cap.step), [CAD/joystick_cap.stl](CAD/joystick_cap.stl)
+
+<img src="images/case_render.png" alt="case" width="60%">
+
+Exploded view:
+
+<img src="images/exploded.png" alt="exploded view" width="60%">
 
 ## Firmware
 
-[WIP firmware](firmware/catloaf) (unfinished: joystick up/down, battery level, better screen graphics, sound wave visualization on led matrix). Currently you can play songs from the microSD card, use the keys and volume knob for playback and volume control, view the current song and play time on the screen, and connect USB-C headphones. It also drives the LED matrix (just shows eyes right now) and allows you to upload songs to the microSD card via USB drive from a computer.
+WIP firmware is in [firmware](firmware/catloaf). Currently you can play songs from the microSD card, use the keys and volume knob for playback and volume control, view the current song and play time on the screen, and connect USB-C headphones. It also drives the LED matrix (currently just makes eyes) and allows you to upload songs to the microSD card via USB drive from a computer.
 
-Joystick up/down and the battery level are wired up on the board but not in the code yet.
+Unfinished: joystick up/down, battery level, better screen graphics, sound wave visualization on led matrix
 
 ## Libraries and references
 
@@ -101,7 +106,7 @@ Joystick up/down and the battery level are wired up on the board but not in the 
 
 ## Journal
 
-The full journal is in [JOURNAL.md](JOURNAL.md).
+The journal is in [JOURNAL.md](JOURNAL.md).
 
 ## AI assistance
 
@@ -113,7 +118,7 @@ AI assistance was used in code and debugging.
 
 ## BOM
 
-Prices are in USD. The full version with part numbers and notes is in [BOM.csv](BOM.csv).
+Prices are in USD. The full version is in [BOM.csv](BOM.csv).
 
 | Part | For | Qty | Total (USD) | Link |
 |---|---|---|---|---|
