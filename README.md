@@ -78,9 +78,9 @@ Screen, battery and speaker are off the board
 
 ## Firmware
 
-[WIP firmware](firmware/catloaf). Currently you can play songs from the microSD card, use the keys and volume knob for playback and volume control, view the current song and play time on the screen, and connect USB-C headphones. It also drives the LED matrix (just shows eyes right now) and allows you to upload songs to the microSD card via USB drive from a computer.
+[WIP firmware](firmware/catloaf) (unfinished: joystick up/down, battery level, better screen graphics, sound wave visualization on led matrix). Currently you can play songs from the microSD card, use the keys and volume knob for playback and volume control, view the current song and play time on the screen, and connect USB-C headphones. It also drives the LED matrix (just shows eyes right now) and allows you to upload songs to the microSD card via USB drive from a computer.
 
-I will add joystick up/down, the push button on the volume knob and the battery level, which are wired up on the board but not in the code yet.
+Joystick up/down and the battery level are wired up on the board but not in the code yet.
 
 ## Libraries and references
 
@@ -91,6 +91,8 @@ I will add joystick up/down, the push button on the volume knob and the battery 
 - SD2USBMSC example Espressif - https://github.com/espressif/arduino-esp32/blob/master/libraries/SD_MMC/examples/SD2USBMSC/SD2USBMSC.ino
 - usb_host_uac Espressif - https://components.espressif.com/components/espressif/usb_host_uac
 - keyswitch-kicad-library perigoso - https://github.com/perigoso/keyswitch-kicad-library
+- KEA Choc keycaps Kea Workshop (keycap model in the assembly, CC BY-NC 4.0) - https://github.com/klouderone/KEA-choc-keycaps
+- SparkFun KiCad Libraries SparkFun (microSD card model in the assembly) - https://github.com/sparkfun/SparkFun-KiCad-Libraries
 
 ## Journal
 
@@ -99,6 +101,10 @@ The full journal is in [JOURNAL.md](JOURNAL.md).
 ## AI assistance
 
 AI assistance was used in code and debugging.
+
+## License
+
+[MIT](LICENSE), except for the third party files and models listed above, which keep their own licenses.
 
 ## BOM
 
