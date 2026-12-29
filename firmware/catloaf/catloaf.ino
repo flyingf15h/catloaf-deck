@@ -1,5 +1,6 @@
 // mp3 player for the cat board
 // USB Mode: USB-OTG, USB CDC On Boot: Disabled, PSRAM: QSPI
+// needs ESP32-audioI2S 3.4.2, usb-c headphones are silent on newer ones
 
 #include <SD_MMC.h>
 #include <SPI.h>

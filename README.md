@@ -12,13 +12,21 @@ I made this because I wanted a portable multiuse music player x macropad that I 
 
 The full schematic is in [hardware/catloaf.pdf](hardware/catloaf.pdf).
 
-USB-C, charger, battery protection and power:
+USB-C, charger and battery protection:
 
-![power schematic](images/schematic_power.png)
+![USB-C, charger and battery schematic](images/schematic_power.png)
 
-ESP32-S3, speaker amp and microSD:
+Power switch, 3.3V regulator and 5V boost:
 
-![ESP32, amp and microSD schematic](images/schematic_esp32.png)
+![regulator schematic](images/schematic_regulators.png)
+
+ESP32-S3:
+
+![ESP32 schematic](images/schematic_esp32.png)
+
+Speaker amp and microSD:
+
+![speaker amp and microSD schematic](images/schematic_audio.png)
 
 \* The speaker has no connector, its wires solder straight to the J2 pads on the back of the board.
 
@@ -90,7 +98,7 @@ Unfinished: joystick up/down, battery level, better screen graphics, sound wave 
 
 ## Libraries and references
 
-- ESP32-audioI2S schreibfaul1 - https://github.com/schreibfaul1/ESP32-audioI2S
+- ESP32-audioI2S 3.4.2 schreibfaul1 (newer versions don't work with the USB-C headphones) - https://github.com/schreibfaul1/ESP32-audioI2S
 - Adafruit ST7735 and ST7789 Library Adafruit - https://github.com/adafruit/Adafruit-ST7735-Library
 - Adafruit GFX Library Adafruit - https://github.com/adafruit/Adafruit-GFX-Library
 - Arduino core for the ESP32 (SD_MMC, SPI, USB, USBMSC) Espressif - https://github.com/espressif/arduino-esp32
